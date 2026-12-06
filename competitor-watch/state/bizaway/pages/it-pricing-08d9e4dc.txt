@@ -1,0 +1,126 @@
+Soluzioni
+Prodotto
+PrezziClienti
+Azienda
+Accedi
+Prenota una demo
+Accedi
+Prenota una demo
+Scegli il piano più adatto
+alla tua azienda
+Paga solo quando viaggi. Nessun abbonamento, nessuna commissione nascosta: solo un modello di prezzi flessibile progettato per darti il pieno controllo sui costi, pur supportando anche le operazioni di viaggio più complesse.
+Sempre incluso
+Indipendentemente dal piano
+Modello di pagamento per prenotazione, senza costi di abbonamento
+Accesso alla piattaforma completa di prenotazione viaggi
+Prezzi trasparenti senza costi nascosti
+Aggiornamenti e miglioramenti continui della piattaforma
+Supporto multilingue dedicato
+Infrastruttura sicura e conforme
+Vedi l'elenco completo delle funzionalità
+Viaggia in tutta tranquillità!
+Advanced
+Più popolare
+Commissione fissa
+/ prenotazione
+Ideale per:
+Aziende in crescita che necessitano di maggiore controllo ed efficienza
+Gestione degli accordi con i fornitori
+Gestione dei campi personalizzati
+Implementazione di policy di viaggio e flussi di approvazione
+Disponibilità di diversi sistemi di pagamento
+Travel risk management (ISOS e Crisis 24)
+Richiedi una demo
+Enterprise
+Parliamone!
+Ideale per:
+Organizzazioni che gestiscono operazioni di viaggio complesse e multi-entità
+Ottieni un piano completamente personalizzato per la tua azienda
+Integrazione con i sistemi finanziari e HR esistenti
+Accedi a supporto dedicato e soluzioni personalizzate
+Richiedi una demo
+Elenco completo delle funzionalità
+Advanced
+Enterprise
+Prenotazione
+Orari Servizio TED
+Giorni lavorativi: dal lunedì al venerdì
+TED è il nostro servizio interno di assistenza umana locale per ogni tipo di prenotazione e per il supporto sulla piattaforma.
+La disponibilità dei servizi TED dipende dal piano TED associato al tuo account.
+Servizio emergency
+Disponibile 24/7
+Canali di assistenza
+API Standard Enterprise
+Con il sistema API di BizAway, puoi creare integrazioni native con i tuoi sistemi ERP, HCM e altri. Si prega di notare che qualsiasi integrazione comporterà un costo aggiuntivo.
+Servizio VIP
+A personalized travel experience with dedicated communication channels and Travel Experts who anticipate your needs and provide comprehensive support throughout your journey.
+Servizio TED fuori orario
+Assistenza per richieste di viaggio non urgenti al di fuori degli orari operativi di Advance TED, se prevista dal tuo piano. Potrebbero essere applicati costi aggiuntivi in base agli accordi con la tua azienda.
+Gestione accordi corporate
+Hotel
+Tariffe custom
+Pagamento in hotel
+BizzyFlex
+Treni
+Carnet Trenitalia
+I Carnet Trenitalia sono pacchetti prepagati di viaggi in treno che possono essere prenotati e utilizzati facilmente direttamente dalla piattaforma, senza alcun pagamento aggiuntivo al momento della prenotazione.
+BizzyFlex
+Voli
+Tariffe NDC
+Le tariffe NDC (New Distribution Capability) sono tariffe esclusive offerte dalle compagnie aeree sui propri siti web e non universalmente accessibili da tutti i sistemi di prenotazione. BizAway ti consente di accedere a questo inventario globale esclusivo.
+Inventario GDS
+Compagnie Low Cost
+Pagamento diretto alla compagnia
+Tariffe voli intermediate
+International SOS
+Crisis 24
+BizzyFlex
+Noleggio auto
+Tariffe pubbliche prepagate
+Voucher Full credit
+Full-Credit rates provide several advantages to the company, including exclusive fare and not having to leave a credit card as a guarantee when picking up the vehicle.
+The inclusion of Full Credit rates can be requested by offering specific contractual guarantees.
+BizzyFlex
+Generale
+Prenotazioni personali
+BizzyFlex Always On
+Pagamento differito (bonifico o SDD)
+PayPal
+Carte di credito
+Carte di credito personali
+AMEX BTA
+Sistema di pagamento centralizzato che consente una corretta riconciliazione delle spese.
+Airplus Company Account
+Sistema di pagamento centralizzato che consente una corretta riconciliazione delle spese.
+Single Sign-On (SSO)
+Integrazioni avanzate con sistemi HRMS
+Integrazioni con sistemi ERP
+Entità legali illimitate
+Ruoli e permessi
+I ruoli personalizzati consentono un accesso configurabile per limitare la visibilità di determinate sezioni della piattaforma a utenti specifici. Ad esempio, la creazione di un ruolo &quot;Contabilità&quot; con accesso solo alle fatture.
+Policy aziendali
+Campi personalizzati
+I campi personalizzati sono campi configurabili in modo indipendente, che consentono un tracciamento accurato delle prenotazioni e una reportistica dettagliata, come centri di costo, progetti, numeri d'ordine, ecc.
+Fatturazione consolidata periodica
+Report di fatturazione
+Gestione delle policy di viaggio
+Flussi di approvazione avanzati
+Duty of care
+Travel risk management
+Il Travel Risk Management è un sistema sviluppato in collaborazione con Riskline, che consente il controllo in tempo reale del rischio paese a livello globale (sia durante la prenotazione che durante il viaggio). Inoltre, è possibile visualizzare la posizione dei viaggiatori su una mappa dinamica basata sui dati di viaggio.
+Report in tempo reale
+Reportistica avanzata
+Funzionalità AI
+AI Assistant
+Connettore MCP
+Giorni lavorativi dalle 8:00 alle 22:00
+Telefono, Chat
+A pagamento
+With guarantee
+Custom
+Phone, Chat, Whatsapp
+Custom
+Pro
+Pronto a prenotare una demo?
+Tutto ciò di cui la tua azienda ha bisogno per gestire i viaggi d'affari in un unico posto.
+Richiedi una demo

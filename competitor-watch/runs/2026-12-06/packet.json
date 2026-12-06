@@ -1,0 +1,3249 @@
+{
+ "appendix": {
+  "T0_count": 0,
+  "T3": []
+ },
+ "claims": [
+  {
+   "as_of": "2026-12-05",
+   "claim": "Headline: \"Your travel partner, wherever business takes you\". Section heading: \"Software alone can't fix a canceled flight at 2 AM, people can.\"",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "Solutions / Product / PricingClients / Company / Login / Book a demo / Login / Book a demo / Your travel partner, / wherever business takes you / Manage business travel in one platform powered by …",
+       "url": "https://www.bizaway.com/en"
+      },
+      {
+       "snippet": "Solutions / Product / PricingClients / Company / Login / Book a demo / Login / Book a demo / Your travel partner, / wherever business takes you / Manage business travel in one platform powered by …",
+       "url": "https://www.bizaway.com/en/soporte-viajes-corporativos"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "Your travel partner"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…tters. / Book a demo / Trusted by 2,500+ / companies traveling worldwide / Meet BizAway / Software alone can’t fix a canceled flight at 2 AM, people can / 24/7 emergency support / Multilingual / in-ho…",
+       "url": "https://www.bizaway.com/en"
+      },
+      {
+       "snippet": "…tters. / Book a demo / Trusted by 2,500+ / companies traveling worldwide / Meet BizAway / Software alone can’t fix a canceled flight at 2 AM, people can / 24/7 emergency support / Multilingual / in-ho…",
+       "url": "https://www.bizaway.com/en/soporte-viajes-corporativos"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "Software alone can.t fix"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ling worldwide / Meet BizAway / Software alone can’t fix a canceled flight at 2 AM, people can / 24/7 emergency support / Multilingual / in-house service / Instant / chat / Local experti…",
+       "url": "https://www.bizaway.com/en"
+      },
+      {
+       "snippet": "…ling worldwide / Meet BizAway / Software alone can’t fix a canceled flight at 2 AM, people can / 24/7 emergency support / Multilingual / in-house service / Instant / chat / Local experti…",
+       "url": "https://www.bizaway.com/en/soporte-viajes-corporativos"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "people can"
+    }
+   ],
+   "id": "BIZ-POS-01",
+   "pages_crawled": 200,
+   "section": "Positioning",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-05",
+   "claim": "\"24/7 human support for every stage of the trip\", \"fully in-house\" and trained in business travel; phone, chat and email; a dedicated account manager for every client.",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "Solutions / Product / PricingClients / Company / Login / Book a demo / Login / Book a demo / 24/7 human support for every stage of the trip / From booking changes to urgent travel situations, s…",
+       "url": "https://www.bizaway.com/en/product/corporate-travel-support"
+      },
+      {
+       "snippet": "…siness travel management / BizAway combines powerful booking management tech with 24/7 human support so your team has the peace of mind to get the business done. / Without BizAway / Fr…",
+       "url": "https://www.bizaway.com/en"
+      },
+      {
+       "snippet": "…le acquired platforms (Egencia, Neo, ex-CWT) / Support Costs / Booking fee includes 24/7 human support for emergencies and live trips, no surcharges / Offline surcharges for every inte…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "…ith coordination across multiple travelers, schedules, and travel requirements. / 24/7 human support / In-house human support at any time, before, during, and after your travel. / Trav…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-bcdtravel"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 16,
+     "pattern": "24/7 human support"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ations, support is available by phone, chat, or email whenever it’s needed. / Our in-house support team is available 24/7 to help travelers and teams across every stage o…",
+       "url": "https://www.bizaway.com/en/product/corporate-travel-support"
+      },
+      {
+       "snippet": "…t fix a canceled flight at 2 AM, people can / 24/7 emergency support / Multilingual / in-house service / Instant / chat / Local expertise / The platform that simplifies business trav…",
+       "url": "https://www.bizaway.com/en"
+      },
+      {
+       "snippet": "…l offline presence, physical offices and dedicated charters / Invoicing & Finance / In-house European finance team, accurate SDI invoicing / Offshored finance teams, possible…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "…till partial across the legacy customer base / Operational Agility / Direct line to in-house support for quick changes / Layered organisational structure, slower response tim…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-bcdtravel"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 46,
+     "pattern": "in-house"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…upport included in all BizAway plans, or is it an add-on? / Do we get a dedicated Account Manager, or is support handled by whoever is available? / How does BizAway handle situati…",
+       "url": "https://www.bizaway.com/en/product/corporate-travel-support"
+      },
+      {
+       "snippet": "… understand the situation and act quickly to find the right solution. / Dedicated Account Manager / From the implementation stage onward, your dedicated Account Manager understand…",
+       "url": "https://www.bizaway.com/en"
+      },
+      {
+       "snippet": "… by country, route, class, seniority / Policy setup typically handled through TMC account managers, less self-service flexibility / VIP / Executive Travel / Dedicated VIP travel ser…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-cwt"
+      },
+      {
+       "snippet": "…, trains, and hotels had become really unsustainable,” continues Danae Magurno, Account Manager APAC at WeRoad. / Thanks to BizAway, WeRoad has been able to maintain strong cont…",
+       "url": "https://www.bizaway.com/en/case-studies/weroad"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 23,
+     "pattern": "Account Manager"
+    }
+   ],
+   "id": "BIZ-SUP-01",
+   "pages_crawled": 200,
+   "section": "Support model",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/product/corporate-travel-support",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Emergency line: callers \"connected with a specialist in an average of 35 seconds\"; \"94% customer satisfaction score\".",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…ers calling our Emergency Line are connected with a specialist in an average of 35 seconds, helping them get support quickly during urgent situations. / Groups and complex …",
+       "url": "https://www.bizaway.com/en/product/corporate-travel-support"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "35 seconds"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "… para que los viajeros reciban la ayuda que necesitan sin esperas innecesarias. / 35 segundos de tiempo medio de respuesta en emergencias / Los viajeros que contactan con nues…",
+       "url": "https://www.bizaway.com/es/product/corporate-travel-support"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 1,
+     "pattern": "35 segundos"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…no bisogno senza ritardi inutili. / Tempo medio di risposta in caso di emergenza: 35 secondi / I viaggiatori che chiamano la nostra Linea di Emergenza vengono messi in contat…",
+       "url": "https://www.bizaway.com/it/product/corporate-travel-support"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 1,
+     "pattern": "35 secondi"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…odsituaties: 35 sec / Reizigers die onze noodlijn bellen, worden gemiddeld binnen 35 seconden verbonden met een specialist, waardoor ze snel ondersteuning krijgen in urgente…",
+       "url": "https://www.bizaway.com/nl/product/corporate-travel-support"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 1,
+     "pattern": "35 seconden"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…m helps manage the parts of business travel that platforms alone cannot handle. / 94% customer satisfaction score / Our support team handles travel changes and unexpec…",
+       "url": "https://www.bizaway.com/en/product/corporate-travel-support"
+      },
+      {
+       "snippet": "…e da sole non possono gestire. / Punteggio di soddisfazione media / del cliente del 94% / Il nostro team di supporto gestisce cambiamenti di viaggio e situazioni imprevi…",
+       "url": "https://www.bizaway.com/it/product/corporate-travel-support"
+      },
+      {
+       "snippet": "…bij het beheren van de aspecten van zakenreizen die je liever uit handen geeft. / 94% klanttevredenheidsscore / Ons supportteam behandelt reiswijzigingen en onverwacht…",
+       "url": "https://www.bizaway.com/nl/product/corporate-travel-support"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 3,
+     "pattern": "94%"
+    }
+   ],
+   "id": "BIZ-SUP-02",
+   "pages_crawled": 200,
+   "section": "Support proof",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/product/corporate-travel-support",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-05",
+   "claim": "Pricing page: routine human support (TED) on working days, Monday to Friday; Emergency Service 24/7; extended out-of-hours support when included in the plan, with possible extra charges.",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…olutions / Get your quote / Full feature list / Advanced / Enterprise / Booking / TED hours / Working days: from Monday to Friday / TED is our local in-house human support service for all kinds of bookings, and …",
+       "url": "https://www.bizaway.com/en/pricing"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "Working days: from Monday to Friday"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "… / The TED services are available based on the TED service plans of your account. / Emergency Service / Available 24/7 / Channels / Enterprise Standard API / With BizAway's API system, you …",
+       "url": "https://www.bizaway.com/en/pricing"
+      },
+      {
+       "snippet": "…s to help you navigate your trip / Personal assistance via phone, email, and chat / Emergency service for any kind of disruption / Business travel, right at your fingertips / Whether yo…",
+       "url": "https://www.bizaway.com/en/solutions/traveler"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "Emergency Service"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ravel requests outside Advance TED operating hours, when included in your plan. Additional charges may apply depending on your company’s agreement. / Direct agreements acceptance / Accommodati…",
+       "url": "https://www.bizaway.com/en/pricing"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "Additional charges may apply"
+    }
+   ],
+   "id": "BIZ-SUP-03",
+   "pages_crawled": 200,
+   "section": "Support model",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/pricing",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Bizzy: an AI assistant that helps travelers search and book more efficiently. No public claim that it handles rebooking or disruption.",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…th AI-powered assistance and 24/7 human support always within reach. / Learn more / Bizzy AI Assistant / An AI assistant that helps you search and book more efficiently. U…",
+       "url": "https://www.bizaway.com/en/platform"
+      },
+      {
+       "snippet": "…aged via consultants/SI integrators across multiple legacy systems / Cancellation / BizzyFlex: 80% refund up to 3h before departure / FlexiPerk enables trip cancellation f…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "…supporting inventory / Strong global inventory backed by US presence / Cancellation / BizzyFlex: 80% refund before departure / Standardised workflow, with occasional delays / …",
+       "url": "https://www.bizaway.com/en/bizaway-vs-navan"
+      },
+      {
+       "snippet": "…elf-service sign-up, geared toward smaller and simpler team setups / Cancellation / BizzyFlex: 80% refund up to 3h before departure / FlexiPerk enables trip cancellation f…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-perk"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 68,
+     "pattern": "Bizzy"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…powered assistance and 24/7 human support always within reach. / Learn more / Bizzy AI Assistant / An AI assistant that helps you search and book more efficiently. Use smart filt…",
+       "url": "https://www.bizaway.com/en/platform"
+      },
+      {
+       "snippet": "…s / Product / PricingClients / Company / Login / Book a demo / Login / Book a demo / Bizzy: the AI assistant that transforms your business travel / Organizing business trips has never been e…",
+       "url": "https://www.bizaway.com/en/bizzy"
+      },
+      {
+       "snippet": "…ic map based on travel data. / Real time reporting / Advanced reporting / AI Features / AI Assistant / MCP connector / Working days 8 am - 10 pm / Phone, Chat / Paid service / With guarantee…",
+       "url": "https://www.bizaway.com/en/pricing"
+      },
+      {
+       "snippet": "…stay directly in the platform, depending on the selected fare conditions. / Bizzy AI assistant / Bizzy AI helps you find the right options faster, with smart filters and sugges…",
+       "url": "https://www.bizaway.com/en/product/accommodations"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 7,
+     "pattern": "AI assistant"
+    }
+   ],
+   "id": "BIZ-AI-01",
+   "pages_crawled": 200,
+   "section": "AI role",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/platform",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "Pay-per-booking: \"Only a fixed fee / booking\" (no amount shown), \"no subscription fees\". Enterprise plan on custom quote.",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…ing even the most complex travel operations. / Always included / No matter the plan / Pay-per-booking model, no subscription fees / Access to the full travel booking platform / Transparent pricing with no hidden c…",
+       "url": "https://www.bizaway.com/en/pricing"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "Pay-per-booking model, no subscription fees"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…e / See full feature list / Travel with peace of mind! / Advanced / Most popular / Only a fixed fee / / booking / Best for: / Growing companies that need more control and efficiency / Sup…",
+       "url": "https://www.bizaway.com/en/pricing"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "fixed fee"
+    }
+   ],
+   "id": "BIZ-PRC-01",
+   "pages_crawled": 200,
+   "section": "Pricing model",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/pricing",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "BizzyFlex: cancel up to 3 hours before departure and get an 80% refund.",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "Solutions / Product / PricingClients / Company / Login / Book a demo / Login / Book a demo / BizzyFlex: stay flexible, / when plans change / Add BizzyFlex to your booking and cancel up t…",
+       "url": "https://www.bizaway.com/en/bizzyflex"
+      },
+      {
+       "snippet": "…aged via consultants/SI integrators across multiple legacy systems / Cancellation / BizzyFlex: 80% refund up to 3h before departure / FlexiPerk enables trip cancellation for p…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "…supporting inventory / Strong global inventory backed by US presence / Cancellation / BizzyFlex: 80% refund before departure / Standardised workflow, with occasional delays / Data…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-navan"
+      },
+      {
+       "snippet": "…elf-service sign-up, geared toward smaller and simpler team setups / Cancellation / BizzyFlex: 80% refund up to 3h before departure / FlexiPerk enables trip cancellation for p…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-perk"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 52,
+     "pattern": "BizzyFlex"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…your booking and cancel up to 3 hours before departure. No questions asked. Get 80% of your trip cost back when plans don’t go as expected. / Book a demo / How it work…",
+       "url": "https://www.bizaway.com/en/bizzyflex"
+      },
+      {
+       "snippet": "…nsultants/SI integrators across multiple legacy systems / Cancellation / BizzyFlex: 80% refund up to 3h before departure / FlexiPerk enables trip cancellation for partia…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "…inventory / Strong global inventory backed by US presence / Cancellation / BizzyFlex: 80% refund before departure / Standardised workflow, with occasional delays / Data Resi…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-navan"
+      },
+      {
+       "snippet": "… sign-up, geared toward smaller and simpler team setups / Cancellation / BizzyFlex: 80% refund up to 3h before departure / FlexiPerk enables trip cancellation for partia…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-perk"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 32,
+     "pattern": "80%"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…stay flexible, / when plans change / Add BizzyFlex to your booking and cancel up to 3 hours before departure. No questions asked. Get 80% of your trip cost back when plans…",
+       "url": "https://www.bizaway.com/en/bizzyflex"
+      },
+      {
+       "snippet": "…exible bookings / Option to cancel your reservation, no questions asked, up until 3 hours before check-in/departure (additional cost upon activation). / Group travel and c…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "…exible bookings / Option to cancel your reservation, no questions asked, up until 3 hours before check-in/departure (additional cost upon activation). / Group travel and c…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-bcdtravel"
+      },
+      {
+       "snippet": "…exible bookings / Option to cancel your reservation, no questions asked, up until 3 hours before check-in/departure (additional cost upon activation). / Group travel and c…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-cwt"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 8,
+     "pattern": "3 hours"
+    }
+   ],
+   "id": "BIZ-FLEX-01",
+   "pages_crawled": 200,
+   "section": "Flexible cancellation",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/bizzyflex",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Localised sites in Italian, Spanish, French, Portuguese, Dutch, German and English. Acquired Uniglobe Alliance Travel (Netherlands), effective 1 July 2026.",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…Protect your travel schedule and budget even when plans shift. / BizAway acquires Uniglobe Alliance Travel to strengthen its position in the Netherlands / BizAway continues…",
+       "url": "https://www.bizaway.com/en"
+      },
+      {
+       "snippet": "…Protect your travel schedule and budget even when plans shift. / BizAway acquires Uniglobe Alliance Travel to strengthen its position in the Netherlands / BizAway continues…",
+       "url": "https://www.bizaway.com/en/soporte-viajes-corporativos"
+      },
+      {
+       "snippet": "…o de viaje y tu presupuesto incluso cuando los planes cambian. / BizAway adquiere Uniglobe Alliance Travel para reforzar su presencia en los Países Bajos / BizAway continúa…",
+       "url": "https://www.bizaway.com/es"
+      },
+      {
+       "snippet": "…ma di viaggio e il tuo budget anche quando i piani cambiano. / BizAway acquisisce Uniglobe Alliance Travel e rafforza la propria posizione nei Paesi Bassi / BizAway prosegu…",
+       "url": "https://www.bizaway.com/it"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 7,
+     "pattern": "Uniglobe"
+    }
+   ],
+   "id": "BIZ-MKT-01",
+   "pages_crawled": 200,
+   "section": "Markets and localisation",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "B Corp certified since 2022; ISO 27001; enterprise page also cites ISO 9001, PCI-DSS, GDPR and IATA accreditation.",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…-level travel management consulting / Sustainability / Real-time Squake calculator, B Corp governance / CO2 tracking that requires supplementary extractions/analytics / Group…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-bcdtravel"
+      },
+      {
+       "snippet": "…mpany the tools to take meaningful steps towards a lower-impact travel program. / B Corp certified / BizAway was the first business travel TMC in the world to become B Co…",
+       "url": "https://www.bizaway.com/en/product/accommodations"
+      },
+      {
+       "snippet": "…data to lower-emission options, you can travel green without adding complexity. / B Corp certified / BizAway was the first business travel TMC in the world to become B Co…",
+       "url": "https://www.bizaway.com/en/product/corporate-car-rental"
+      },
+      {
+       "snippet": "…, BizAway helps you turn sustainability from a goal into a measurable practice. / B Corp certified / BizAway was the first business travel TMC in the world to become B Co…",
+       "url": "https://www.bizaway.com/en/product/corporate-rail"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 25,
+     "pattern": "B ?Corp"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "… to meet strict security and compliance standards, including GDPR, PCI-DSS, and ISO 27001. Integrate seamlessly with your existing accounting and expense tools to keep d…",
+       "url": "https://www.bizaway.com/en/solutions/for-enteprise"
+      },
+      {
+       "snippet": "…ou secure while you grow. / Security and GDPR / We maintain full GDPR, PCI-DSS, and ISO 27001 compliance, keeping your company and employee information safe with strict secu…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "…ou secure while you grow. / Security and GDPR / We maintain full GDPR, PCI-DSS, and ISO 27001 compliance, keeping your company and employee information safe with strict secu…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-bcdtravel"
+      },
+      {
+       "snippet": "…ou secure while you grow. / Security and GDPR / We maintain full GDPR, PCI-DSS, and ISO 27001 compliance, keeping your company and employee information safe with strict secu…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-cwt"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 36,
+     "pattern": "ISO[\\s/-]?(IEC\\s?)?27001"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…he protection of personal data in cloud environments. / BizAway has also obtained ISO 9001 certification for quality management, supporting continuous improvement and con…",
+       "url": "https://www.bizaway.com/en/security"
+      },
+      {
+       "snippet": "…datos personales en entornos cloud. / BizAway también cuenta con la certificación ISO 9001 para la gestión de calidad, respaldando la mejora continua y la consistencia de…",
+       "url": "https://www.bizaway.com/es/security"
+      },
+      {
+       "snippet": "…i personali negli ambienti cloud. / BizAway ha inoltre ottenuto la certificazione ISO 9001 per la gestione della qualità, a supporto del miglioramento continuo e della co…",
+       "url": "https://www.bizaway.com/it/security"
+      },
+      {
+       "snippet": "…ing van persoonsgegevens in cloud omgevingen weerspiegelt. / BizAway heeft ook de ISO 9001-certificering voor kwaliteitsbeheer behaald, ter ondersteuning van continue ver…",
+       "url": "https://www.bizaway.com/nl/security"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 4,
+     "pattern": "ISO\\s?9001"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…latform built to meet strict security and compliance standards, including GDPR, PCI-DSS, and ISO 27001. Integrate seamlessly with your existing accounting and expense …",
+       "url": "https://www.bizaway.com/en/solutions/for-enteprise"
+      },
+      {
+       "snippet": "…l and keeps you secure while you grow. / Security and GDPR / We maintain full GDPR, PCI-DSS, and ISO 27001 compliance, keeping your company and employee information safe w…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "…l and keeps you secure while you grow. / Security and GDPR / We maintain full GDPR, PCI-DSS, and ISO 27001 compliance, keeping your company and employee information safe w…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-bcdtravel"
+      },
+      {
+       "snippet": "…l and keeps you secure while you grow. / Security and GDPR / We maintain full GDPR, PCI-DSS, and ISO 27001 compliance, keeping your company and employee information safe w…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-cwt"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 35,
+     "pattern": "PCI[\\s-]?DSS"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ver your operations. / Global travel inventory / Everything in just one integration / IATA-certified access / Profit margin management / Everything in one single integration / …",
+       "url": "https://www.bizaway.com/en/global-travel-api"
+      },
+      {
+       "snippet": "…antemente datos en directo de múltiples operadores ferroviarios y te envía inmediatamente notificaciones sobre retrasos, cambios de andén o cancelaciones. / Ya no ten…",
+       "url": "https://www.bizaway.com/es/bizzy"
+      },
+      {
+       "snippet": "…en relación a las reservas para todos los equipos. Conseguimos información inmediata sobre quién reserva, qué días, a qué precio y sobre todo vemos muy rápidamente …",
+       "url": "https://www.bizaway.com/es/case-studies/adsmurai"
+      },
+      {
+       "snippet": "…la: carga de los datos, envío del enlace a los usuarios y puesta en marcha inmediata. Los empleados empezaron a reservar de forma autónoma desde el primer momento, …",
+       "url": "https://www.bizaway.com/es/case-studies/gruppo-sella"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 19,
+     "pattern": "IATA"
+    }
+   ],
+   "id": "BIZ-CMP-01",
+   "pages_crawled": 200,
+   "section": "Compliance",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/solutions/for-enteprise",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Customer count: \"2,500+ companies\" on the homepage. Other BizAway pages say \"2,000+\".",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…nology and supported by real people whenever it matters. / Book a demo / Trusted by 2,500+ / companies traveling worldwide / Meet BizAway / Software alone can’t fix a canceled …",
+       "url": "https://www.bizaway.com/en"
+      },
+      {
+       "snippet": "…ook autonomously by accessing exclusive rates from our international providers. / 2,500+ / companies / A growing number of companies from all over the world have appreciate…",
+       "url": "https://www.bizaway.com/en/clients"
+      },
+      {
+       "snippet": "…ook autonomously by accessing exclusive rates from our international inventory. / 2,500+ / Clients / A growing number of companies from all over the world have appreciated …",
+       "url": "https://www.bizaway.com/en/product/accommodations"
+      },
+      {
+       "snippet": "…ook autonomously by accessing exclusive rates from our international inventory. / 2,500+ / Clients / A growing number of companies from all over the world have appreciated …",
+       "url": "https://www.bizaway.com/en/product/flights"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 28,
+     "pattern": "2[,.]?500\\+"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…stems. / Responsible / AI use / Internal / security / Safe providers selection / Trusted by 2,000+ / companies traveling worldwide / Real support when plans change / Business travel ca…",
+       "url": "https://www.bizaway.com/en/bizzy"
+      },
+      {
+       "snippet": "…and risk protection / Quick management of expense management processes / Trusted by 2,000+ / companies traveling worldwide / Real support, whenever you need it / When a train i…",
+       "url": "https://www.bizaway.com/en/bizzypay"
+      },
+      {
+       "snippet": "…vings / 19% / Average savings / 26% / Average savings / 18.000 / Annual bookings / Trusted by 2,000+ / companies traveling worldwide / Featured case studies / 38000 / Annual bookings / Banki…",
+       "url": "https://www.bizaway.com/en/clients"
+      },
+      {
+       "snippet": "…anteed competitiveness: dynamic fare adjustment to stay competitive. / Trusted by 2,000+ / companies traveling worldwide / A Successful Integration: Telepass & BizAway / Tele…",
+       "url": "https://www.bizaway.com/en/global-travel-api"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 9,
+     "pattern": "2[,.]?000\\+"
+    }
+   ],
+   "id": "BIZ-PROOF-01",
+   "pages_crawled": 200,
+   "section": "Scale and proof",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "BizAway vs Navan page: BizAway has \"100% in-house human experts, average emergency response 35s\"; Navan's \"First-level support [is] run by chatbot or outsourced desks\".",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…-house human experts, average emergency response 35s / First-level support run by chatbot or outsourced desks / Expense Management / API integration with leading EMT solutions / Integrated propri…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-navan"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "chatbot or outsourced desks"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…Amex BTA, AirPlus / Functionality tied to adoption of Navan cards / Support Quality / 100% in-house human experts, average emergency response 35s / First-level support run by chatbot or outsource…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-navan"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "100% in-house human experts"
+    }
+   ],
+   "id": "BIZ-CMPR-01",
+   "pages_crawled": 200,
+   "section": "Support model",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/bizaway-vs-navan",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "BizAway vs Perk page: BizAway is a \"Flat fee €5 per booking, zero monthly fee\"; Perk is a \"Monthly fee ($99-$299) + 3-5% commission per booking\".",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…st. / Book a demo / Why choose BizAway? / Feature / Aspect / BizAway / Perk / Pricing Model / Flat fee €5 per booking, zero monthly fee / Monthly fee ($99-$299) + 3-5% commission per booking / Customer…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-perk"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "Flat fee €5 per booking"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ricing Model / Flat fee €5 per booking, zero monthly fee / Monthly fee ($99-$299) + 3-5% commission per booking / Customer Support / 24/7 in-house human support, multilingual across 4 channels / He…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-perk"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "3-5% commission per booking"
+    }
+   ],
+   "id": "BIZ-CMPR-02",
+   "pages_crawled": 200,
+   "section": "Pricing model",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/bizaway-vs-perk",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "BizAway vs Perk page: Perk has \"Heavy AI automation, limited support in local languages\".",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…4/7 in-house human support, multilingual across 4 channels / Heavy AI automation, limited support in local languages / Invoicing & Tax / Fully compliant EU/SDI (Verifactu in ES) invoices, full VAT rec…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-perk"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "limited support in local languages"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ng / Customer Support / 24/7 in-house human support, multilingual across 4 channels / Heavy AI automation, limited support in local languages / Invoicing & Tax / Fully compliant EU/SDI (Ver…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-perk"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "Heavy AI automation"
+    }
+   ],
+   "id": "BIZ-CMPR-03",
+   "pages_crawled": 200,
+   "section": "Support model",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/bizaway-vs-perk",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "BizAway vs Perk page: \"FlexiPerk enables trip cancellation for partial platform refund\".",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…impler team setups / Cancellation / BizzyFlex: 80% refund up to 3h before departure / FlexiPerk enables trip cancellation for partial platform refund / A platform built around y…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-perk"
+      },
+      {
+       "snippet": "…ple legacy systems / Cancellation / BizzyFlex: 80% refund up to 3h before departure / FlexiPerk enables trip cancellation for partial platform refund / A platform built around y…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "…sistemas heredados / Cancellation / BizzyFlex: 80% refund up to 3h before departure / FlexiPerk enables trip cancellation for partial platform refund / Una plataforma diseñada p…",
+       "url": "https://www.bizaway.com/es/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "… sencillos / Cancelación / BizzyFlex: reembolso del 80% hasta 3h antes de la salida / FlexiPerk permite cancelar viajes con reembolso parcial / Una plataforma diseñada para tus …",
+       "url": "https://www.bizaway.com/es/bizaway-vs-perk"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 8,
+     "pattern": "FlexiPerk"
+    }
+   ],
+   "id": "BIZ-CMPR-04",
+   "pages_crawled": 200,
+   "section": "Flexible cancellation",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en/bizaway-vs-perk",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "Inventory: homepage says 900+ airlines; the comparison pages say 500+ airlines. Both list 1.4M stays, 25+ rail carriers, 300+ rental agencies.",
+   "competitor": "bizaway",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…d control. / Learn more / Full inventory for every travel need / 1.4 M / Accommodations / 900+ / Airlines / 25+ / Carriers / 300+ / Rental agencies / Smart features that / simplify complex business…",
+       "url": "https://www.bizaway.com/en"
+      },
+      {
+       "snippet": "… of the widest selections of flights, accommodations, and transport. / 1.4M / Stays / 900+ / Airlines / 25+ / Carriers / 300+ / Rental agencies / Book a demo / A platform built around your trav…",
+       "url": "https://www.bizaway.com/en/platform"
+      },
+      {
+       "snippet": "…w-cost carriers, your team can always find the right flight at the right price. / 900+ / Airlines / Low-cost and Premium airlines / Choose between premium and low-cost carriers depe…",
+       "url": "https://www.bizaway.com/en/product/flights"
+      },
+      {
+       "snippet": "…d control. / Learn more / Full inventory for every travel need / 1.4 M / Accommodations / 900+ / Airlines / 25+ / Carriers / 300+ / Rental agencies / Smart features that / simplify complex business…",
+       "url": "https://www.bizaway.com/en/soporte-viajes-corporativos"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 4,
+     "pattern": "900\\+\\s+Airlines"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "… of the widest selections of flights, accommodations, and transport. / 1.4M / Stays / 500+ / Airlines / 25+ / Carriers / 300+ / Rental agencies / Book a demo / Built to support your / business, a…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt"
+      },
+      {
+       "snippet": "… of the widest selections of flights, accommodations, and transport. / 1.4M / Stays / 500+ / Airlines / 25+ / Carriers / 300+ / Rental agencies / Book a demo / Built to support your / business, a…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-bcdtravel"
+      },
+      {
+       "snippet": "… of the widest selections of flights, accommodations, and transport. / 1.4M / Stays / 500+ / Airlines / 25+ / Carriers / 300+ / Rental agencies / Book a demo / Built to support your / business, a…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-cwt"
+      },
+      {
+       "snippet": "… of the widest selections of flights, accommodations, and transport. / 1.4M / Stays / 500+ / Airlines / 25+ / Carriers / 300+ / Rental agencies / Book a demo / Built to support your / business, a…",
+       "url": "https://www.bizaway.com/en/bizaway-vs-navan"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 6,
+     "pattern": "500\\+\\s+Airlines"
+    }
+   ],
+   "id": "BIZ-INV-01",
+   "pages_crawled": 200,
+   "section": "Scale and proof",
+   "site_seen": true,
+   "source": "https://www.bizaway.com/en",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Headline: \"Business travel & expense management. Solved.\" Sells travel and expense as one AI-powered platform.",
+   "competitor": "navan",
+   "counter": "Navan sells software first. BizAway sells a travel partner: technology plus in-house people who own the problem when a trip goes wrong.",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "Log In / Log InLog In / 4.7out of5|9K+ reviews / Business travel & expense management. Solved. / Welcome back to Navan / What would you like to do with Navan? / Manage business tr…",
+       "url": "https://navan.com/"
+      },
+      {
+       "snippet": "Log In / Log InLog In / 4.7out of5|9K+ reviews / Corporate travel & expense management. Solved. / Welcome back to Navan / What would you like to do with Navan? / Manage business tr…",
+       "url": "https://navan.com/nl"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "(business|corporate) travel\\s*(&|and)\\s*expense management\\.\\s*solved"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "… started / Watch a demo video / Go to Navan → / Trusted by thousands of companies / The AI-powered business travel and expense platform / From team offsites to deal-closing dinners, make business travel effortless for…",
+       "url": "https://navan.com/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "AI-powered business travel and expense platform"
+    }
+   ],
+   "id": "NAV-POS-01",
+   "pages_crawled": 121,
+   "section": "Positioning",
+   "site_seen": true,
+   "source": "https://navan.com/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": "Navan leads with people or a named human service in its headline."
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Support is AI and human together: \"Instant help from our 24/7 AI and human support agents\". AI handles routine changes and disruptions first.",
+   "competitor": "navan",
+   "counter": "With Navan the AI answers first. With BizAway an in-house person is on the emergency line, and we publish how fast.",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…oyalty accumulation / Easily change travel on your own with instant help from our 24/7 AI and human support agents / Earn Navan Rewards toward your personal travel / Learn more about Executiv…",
+       "url": "https://navan.com/"
+      },
+      {
+       "snippet": "…oyalty accumulation / Easily change travel on your own with instant help from our 24/7 AI and human support agents / Earn Navan Rewards toward your personal travel / Finance & Accounting / Auto…",
+       "url": "https://navan.com/nl"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "24/7 AI and human support"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…y accumulation / Easily change travel on your own with instant help from our 24/7 AI and human support agents / Earn Navan Rewards toward your personal travel / Learn more about Executive Assis…",
+       "url": "https://navan.com/"
+      },
+      {
+       "snippet": "…y accumulation / Easily change travel on your own with instant help from our 24/7 AI and human support agents / Earn Navan Rewards toward your personal travel / Finance & Accounting / Automatical…",
+       "url": "https://navan.com/nl"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "AI and human support agents"
+    }
+   ],
+   "id": "NAV-SUP-01",
+   "pages_crawled": 121,
+   "section": "Support model",
+   "site_seen": true,
+   "source": "https://navan.com/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": "Navan drops AI-first support or publishes a human response-time commitment."
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Support page: \"AI where it helps, humans where it matters\". AI assistant Ava handles routine changes and managing disruptions; human agents escalate.",
+   "competitor": "navan",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "… and reduce resolution times. / Ava: The AI assistant empowering agent excellence / AI where it helps — humans where it matters / Navan’s virtual assistant, Ava, prioritizes and handl…",
+       "url": "https://navan.com/travel-support"
+      },
+      {
+       "snippet": "…gy, TravelXen, to instantly access traveler details and deliver fast solutions. / AI where it helps — humans where it matters / Our virtual assistant, Ava, takes care of routine req…",
+       "url": "https://navan.com/solutions/enterprise"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "AI where it helps"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ime zone. / Get started / 0+ / CSAT for our human agents / 0 / chats handled per month by Ava / 0 / second response time by Ava / Based on Navan platform data from calendar year 2…",
+       "url": "https://navan.com/travel-support"
+      },
+      {
+       "snippet": "…t solutions. / AI where it helps — humans where it matters / Our virtual assistant, Ava, takes care of routine requests, freeing up expert agents to provide high-touch…",
+       "url": "https://navan.com/solutions/enterprise"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "\\bAva\\b"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…on times. / Ava: The AI assistant empowering agent excellence / AI where it helps — humans where it matters / Navan’s virtual assistant, Ava, prioritizes and handles routine requests like c…",
+       "url": "https://navan.com/travel-support"
+      },
+      {
+       "snippet": "…stantly access traveler details and deliver fast solutions. / AI where it helps — humans where it matters / Our virtual assistant, Ava, takes care of routine requests, freeing up expert a…",
+       "url": "https://navan.com/solutions/enterprise"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "humans where it matters"
+    }
+   ],
+   "id": "NAV-SUP-02",
+   "pages_crawled": 121,
+   "section": "Support model",
+   "site_seen": true,
+   "source": "https://navan.com/travel-support",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Premium human service is a paid tier: \"Reed & Mackay agents are available with Navan Pro\".",
+   "competitor": "navan",
+   "counter": "At Navan, senior human agents are an upgrade. At BizAway every client gets in-house support and a dedicated account manager.",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "… crisis. Want a premium, high-touch service for your travel needs? Our seasoned Reed & Mackay agents are available with Navan Pro. / From small businesses to global enterprise…",
+       "url": "https://navan.com/"
+      },
+      {
+       "snippet": "…zada de primera para tus viajes? Con Navan Pro te atenderá el equipo experto de Reed & Mackay. / Desde pequeñas empresas hasta multinacionales: todas ahorran con Navan / «Desde …",
+       "url": "https://navan.com/es"
+      },
+      {
+       "snippet": "…Navan Pro es la solución idónea, gestionada por el equipo líder en el sector de Reed & Mackay. / Cambios y cancelaciones sin problemas / Cambios sin engorros. Los viajeros puede…",
+       "url": "https://navan.com/es/productos/viajes-de-negocios"
+      },
+      {
+       "snippet": "…zada de primera para tus viajes? Con Navan Pro te atenderá el equipo experto de Reed & Mackay. / Desde pequeñas empresas hasta multinacionales: todas ahorran con Navan / «Desde …",
+       "url": "https://navan.com/es/soluciones/grandes-empresas"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 11,
+     "pattern": "Reed\\s*(&|and)\\s*Mackay"
+    }
+   ],
+   "id": "NAV-SUP-03",
+   "pages_crawled": 121,
+   "section": "Support model",
+   "site_seen": true,
+   "source": "https://navan.com/travel-support",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": "Navan makes senior human agents standard on all plans."
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "No published human response time or emergency-line metric found on Navan's support pages.",
+   "competitor": "navan",
+   "counter": "We publish a 35-second average to reach a specialist on the emergency line. Ask Navan for theirs.",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…desktop, which can take up to 10 minutes,” says Kushal. “With Navan, it’s maybe 30 seconds. People who have a lot of expenses are saving hours every year.” / 92% mobile ado…",
+       "url": "https://navan.com/resources/case-study/huel"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 1,
+     "pattern": "\\b\\d{1,3}[ -]?(seconds?|secs?)\\b"
+    },
+    {
+     "hits": [],
+     "on_source_page": false,
+     "page_count": 0,
+     "pattern": "average (response|wait|answer) time"
+    }
+   ],
+   "id": "NAV-SUP-04",
+   "pages_crawled": 121,
+   "section": "Support proof",
+   "site_seen": true,
+   "source": "https://navan.com/travel-support",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "needs-research",
+   "trigger": "Navan publishes a response-time metric for human support."
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Navan Edge is positioned as \"The AI travel agent that never sleeps\".",
+   "competitor": "navan",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…ers with: / Your browser does not support the video tag. / The AI travel agent that / never sleeps / Navan Edge turns your plans, preferences, and status into a fully booked trip —…",
+       "url": "https://navan.com/"
+      },
+      {
+       "snippet": "…w we keep your global workforce moving / Enterprise travel demands expertise that never sleeps. With Navan, your global workforce is always the most capable hands. / People pow…",
+       "url": "https://navan.com/solutions/enterprise"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 2,
+     "pattern": "never sleeps"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…? Get up to 12% back on qualifying hotel stays|Learn more / Log in / Your always on / AI travel agent / Navan Edge is your AI agent for work trips, taking care of every preference & d…",
+       "url": "https://navan.com/product/navan-edge"
+      },
+      {
+       "snippet": "…. / Navan Connect partners with: / Your browser does not support the video tag. / The AI travel agent that / never sleeps / Navan Edge turns your plans, preferences, and status into a f…",
+       "url": "https://navan.com/"
+      },
+      {
+       "snippet": "Get startedLog in / 4.7out of5|9K+ reviews / A premium AI travel agent built for businessAn AI travel agent in your team’s pocketA premium AI travel a…",
+       "url": "https://navan.com/solutions/small-business"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 3,
+     "pattern": "AI travel agent"
+    }
+   ],
+   "id": "NAV-AI-01",
+   "pages_crawled": 121,
+   "section": "AI role",
+   "site_seen": true,
+   "source": "https://navan.com/product/navan-edge",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "Public pricing page with Navan Business and Navan Enterprise tiers. FAQ says expense is free for the first 5 monthly expensing users, then $15 per user.",
+   "competitor": "navan",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "… for takeoff with the right plan / Choose the pricing plan that fits your company / Navan BusinessFor companies up to 300 employees / Free / Get started / Travel features / Global travel…",
+       "url": "https://navan.com/pricing"
+      },
+      {
+       "snippet": "…conciliation for finance and accounting teams. / Frequently asked questions about Navan Business Travel / How is Navan different from traditional travel management? / Navan is diff…",
+       "url": "https://navan.com/product/business-travel"
+      },
+      {
+       "snippet": "…itch from your current expense tool. Visit navan.com/pricing to explore plans — Navan Business is free for companies with up to 300 employees, and Enterprise plans include cu…",
+       "url": "https://navan.com/product/expense-management"
+      },
+      {
+       "snippet": "…merica / Headquarters / Fenton, Missouri / Industry / Health and Wellness / Products Used / Navan Business Travel / Get the PDF Copy / 1st Phorm, a sports nutrition brand headquartered in Fe…",
+       "url": "https://navan.com/resources/case-study/1st-phorm"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 38,
+     "pattern": "Navan Business"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ds / Receipt scanning for on-the-go expenses / Seamless integrations with most ERPs / Navan EnterpriseFor large-scale organizations / Let’s talk / Get a price quote / Everything in Navan B…",
+       "url": "https://navan.com/pricing"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "Navan Enterprise"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…to how many trips you can book with Navan Travel. Navan Expense is free for the first 5 monthly expensing users, and then is $15 per user per month. If your company has more t…",
+       "url": "https://navan.com/pricing"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "first 5 monthly"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…vel. Navan Expense is free for the first 5 monthly expensing users, and then is $15 per user per month. If your company has more than 300 employees, request a demo…",
+       "url": "https://navan.com/pricing"
+      },
+      {
+       "snippet": "…ing along part of the savings to them. BenchSci employees have earned more than $15,000 in rewards while saving the company 20% on hotel bookings and 15% on car re…",
+       "url": "https://navan.com/resources/case-study/case-study-benchsci"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "\\$15"
+    }
+   ],
+   "id": "NAV-PRC-01",
+   "pages_crawled": 121,
+   "section": "Pricing model",
+   "site_seen": true,
+   "source": "https://navan.com/pricing",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "needs-research",
+   "trigger": "Navan changes its pricing tiers or publishes European (EUR) pricing."
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "Spanish-language site at navan.com/es. An English-language Netherlands landing page at navan.com/nl. No Italian site (navan.com/it returns 404).",
+   "competitor": "navan",
+   "counter": "BizAway serves Italy, Spain and the Netherlands in local languages with in-house local teams. Navan has no Italian site.",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "4.7de5|9,000+ reseñas / Gestión de gastos y viajes de negocios. Sin problemas. / Descubre Navan: un software empresarial con los usuarios en el …",
+       "url": "https://navan.com/es"
+      },
+      {
+       "snippet": "… / Your browser does not support the video tag. / Centraliza la gestión de gastos y viajes de negocios / Gracias a un catálogo global, políticas proactivas y una asistencia al usuario …",
+       "url": "https://navan.com/es/productos/gestion-de-gastos"
+      },
+      {
+       "snippet": "…» / Christelle ValdiviaAccounts Payable Manager / Centraliza la gestión de gastos y viajes de negocios / Gracias a un catálogo global, políticas proactivas y una asistencia al usuario …",
+       "url": "https://navan.com/es/productos/reuniones-y-eventos"
+      },
+      {
+       "snippet": "Viajes de negocios sin dolores de cabeza / Crea y gestiona tus programas de viaje con facilidad. Con…",
+       "url": "https://navan.com/es/productos/viajes-de-negocios"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 6,
+     "pattern": "viajes de negocios"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…wn / work trip / Book my own / work trip / Get started / Watch a demo video / Go to Navan → / Trusted by Europe's top companies / Experience the all-in-one travel and expense platform / From team offsites to dea…",
+       "url": "https://navan.com/nl"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 1,
+     "pattern": "Trusted by Europe's top companies"
+    }
+   ],
+   "id": "NAV-MKT-01",
+   "pages_crawled": 121,
+   "section": "Markets and localisation",
+   "site_seen": true,
+   "source": "https://navan.com/es",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": "Navan launches an Italian site, or localises navan.com/nl into Dutch."
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "4th largest travel management company in Europe by 2025 gross sales (about €3.18bn), per BTN Europe 2026. Several European agency acquisitions, including Reed & Mackay (UK, 2021).",
+   "competitor": "navan",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "… crisis. Want a premium, high-touch service for your travel needs? Our seasoned Reed & Mackay agents are available with Navan Pro. / From small businesses to global enterprise…",
+       "url": "https://navan.com/"
+      },
+      {
+       "snippet": "…zada de primera para tus viajes? Con Navan Pro te atenderá el equipo experto de Reed & Mackay. / Desde pequeñas empresas hasta multinacionales: todas ahorran con Navan / «Desde …",
+       "url": "https://navan.com/es"
+      },
+      {
+       "snippet": "…Navan Pro es la solución idónea, gestionada por el equipo líder en el sector de Reed & Mackay. / Cambios y cancelaciones sin problemas / Cambios sin engorros. Los viajeros puede…",
+       "url": "https://navan.com/es/productos/viajes-de-negocios"
+      },
+      {
+       "snippet": "…zada de primera para tus viajes? Con Navan Pro te atenderá el equipo experto de Reed & Mackay. / Desde pequeñas empresas hasta multinacionales: todas ahorran con Navan / «Desde …",
+       "url": "https://navan.com/es/soluciones/grandes-empresas"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 11,
+     "pattern": "Reed\\s*(&|and)\\s*Mackay"
+    }
+   ],
+   "id": "NAV-MKT-02",
+   "pages_crawled": 121,
+   "section": "Scale and proof",
+   "site_seen": true,
+   "source": "https://www.businesstravelnewseurope.com/Europes-leading-TMCs/2026/Navan",
+   "source_in_crawl": false,
+   "source_status": null,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Homepage proof bar: \"4.7 out of 5 | 9K+ reviews\".",
+   "competitor": "navan",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "Log In / Log InLog In / 4.7out of5|9K+ reviews / Business travel & expense management. Solved. / Welcome back to Navan / What would …",
+       "url": "https://navan.com/"
+      },
+      {
+       "snippet": "Log In / Log InLog In / 4.7out of5|9K+ reviews / Corporate travel & expense management. Solved. / Welcome back to Navan / What would…",
+       "url": "https://navan.com/nl"
+      },
+      {
+       "snippet": "Log In / Log InLog In / 4.7out of5|9K+ reviews / Get ready for takeoff with the right plan / Choose the pricing plan that fits you…",
+       "url": "https://navan.com/pricing"
+      },
+      {
+       "snippet": "…lp you decide the best fit for your team’s unique needs. / Get started / 4.7out of5|9K+ reviews / People Love Us / Navan (formerly TripActions) Alternatives and Comparisons / In a s…",
+       "url": "https://navan.com/resources/compare"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 7,
+     "pattern": "9K\\+ reviews"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "Log In / Log InLog In / 4.7out of5|9K+ reviews / Business travel & expense management. Solved. / Welcome back to Navan…",
+       "url": "https://navan.com/"
+      },
+      {
+       "snippet": "Log In / Log InLog In / 4.7out of5|9K+ reviews / Corporate travel & expense management. Solved. / Welcome back to Nava…",
+       "url": "https://navan.com/nl"
+      },
+      {
+       "snippet": "Log In / Log InLog In / 4.7out of5|9K+ reviews / Get ready for takeoff with the right plan / Choose the pricing plan t…",
+       "url": "https://navan.com/pricing"
+      },
+      {
+       "snippet": "…sfaction with Navan is exceptionally high, with a current satisfaction score of 4.7 out of 5. “Navan’s customer support has been excellent,” said Aiello. “We currently have…",
+       "url": "https://navan.com/resources/case-study/straumann-usa"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 8,
+     "pattern": "4\\.7\\s*out of\\s*5"
+    }
+   ],
+   "id": "NAV-PROOF-01",
+   "pages_crawled": 121,
+   "section": "Scale and proof",
+   "site_seen": true,
+   "source": "https://navan.com/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "Security page lists certifications (to confirm: SOC 2, ISO 27001, PCI DSS, GDPR).",
+   "competitor": "navan",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…dad e integridad de los datos de nuestros clientes, entre ellos: SOC 1 Type II, SOC 2 Type II, ISO 27001, PCI DSS (Estándar de Seguridad de Datos para la Industria d…",
+       "url": "https://navan.com/es/productos/gestion-de-gastos"
+      },
+      {
+       "snippet": "…dad e integridad de los datos de nuestros clientes, entre ellos: SOC 1 Type II, SOC 2 Type II, ISO 27001, PCI DSS (Estándar de Seguridad de Datos para la Industria d…",
+       "url": "https://navan.com/es/productos/reuniones-y-eventos"
+      },
+      {
+       "snippet": "…ls, and compliance with data protection regulations. Navan holds SOC 1 Type II, SOC 2 Type II, ISO 27001, and PCI DSS certifications, and is compliant with GDPR. Ful…",
+       "url": "https://navan.com/product/business-travel"
+      },
+      {
+       "snippet": "…urity and compliance certifications does Navan have? / Navan holds SOC 1 Type II, SOC 2 Type II, ISO 27001, and PCI DSS certifications, and is compliant with GDPR and …",
+       "url": "https://navan.com/product/expense-management"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 4,
+     "pattern": "SOC\\s?2"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…d de los datos de nuestros clientes, entre ellos: SOC 1 Type II, SOC 2 Type II, ISO 27001, PCI DSS (Estándar de Seguridad de Datos para la Industria de Tarjeta de Pago).…",
+       "url": "https://navan.com/es/productos/gestion-de-gastos"
+      },
+      {
+       "snippet": "…d de los datos de nuestros clientes, entre ellos: SOC 1 Type II, SOC 2 Type II, ISO 27001, PCI DSS (Estándar de Seguridad de Datos para la Industria de Tarjeta de Pago).…",
+       "url": "https://navan.com/es/productos/reuniones-y-eventos"
+      },
+      {
+       "snippet": "…nce with data protection regulations. Navan holds SOC 1 Type II, SOC 2 Type II, ISO 27001, and PCI DSS certifications, and is compliant with GDPR. Full details are avail…",
+       "url": "https://navan.com/product/business-travel"
+      },
+      {
+       "snippet": "…iance certifications does Navan have? / Navan holds SOC 1 Type II, SOC 2 Type II, ISO 27001, and PCI DSS certifications, and is compliant with GDPR and GoBD. These certifi…",
+       "url": "https://navan.com/product/expense-management"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 4,
+     "pattern": "ISO[\\s/-]?(IEC\\s?)?27001"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…tos de nuestros clientes, entre ellos: SOC 1 Type II, SOC 2 Type II, ISO 27001, PCI DSS (Estándar de Seguridad de Datos para la Industria de Tarjeta de Pago). Navan cu…",
+       "url": "https://navan.com/es/productos/gestion-de-gastos"
+      },
+      {
+       "snippet": "…tos de nuestros clientes, entre ellos: SOC 1 Type II, SOC 2 Type II, ISO 27001, PCI DSS (Estándar de Seguridad de Datos para la Industria de Tarjeta de Pago). Navan cu…",
+       "url": "https://navan.com/es/productos/reuniones-y-eventos"
+      },
+      {
+       "snippet": "…rotection regulations. Navan holds SOC 1 Type II, SOC 2 Type II, ISO 27001, and PCI DSS certifications, and is compliant with GDPR. Full details are available at navan…",
+       "url": "https://navan.com/product/business-travel"
+      },
+      {
+       "snippet": "…tions does Navan have? / Navan holds SOC 1 Type II, SOC 2 Type II, ISO 27001, and PCI DSS certifications, and is compliant with GDPR and GoBD. These certifications ensur…",
+       "url": "https://navan.com/product/expense-management"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 4,
+     "pattern": "PCI[\\s-]?DSS"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…II, SOC 2 Type II, ISO 27001, and PCI DSS certifications, and is compliant with GDPR. Full details are available at navan.com/security. Admins can manage user permi…",
+       "url": "https://navan.com/product/business-travel"
+      },
+      {
+       "snippet": "…II, SOC 2 Type II, ISO 27001, and PCI DSS certifications, and is compliant with GDPR and GoBD. These certifications ensure the security and integrity of company fin…",
+       "url": "https://navan.com/product/expense-management"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 2,
+     "pattern": "\\bGDPR\\b"
+    }
+   ],
+   "id": "NAV-CMP-01",
+   "pages_crawled": 121,
+   "section": "Compliance",
+   "site_seen": true,
+   "source": "https://navan.com/security",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "needs-research",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Headline: \"Automate travel, expenses, and policies in one platform\". \"One policy layer, one data layer, one AI across travel, spend, and events\".",
+   "competitor": "perk",
+   "counter": "Perk sells automation across spend. BizAway sells a travel partner: technology plus in-house people when it matters.",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…eutsch (CH) / Español / Français / Nederlands / Italiano / Book a demo / Get started / Log in / Automate travel, expenses, and policies in one platform / +2,060 reviews / Book a demoExplore our product / Trusted by 1,000s…",
+       "url": "https://www.perk.com/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "Automate travel, expenses,? and policies"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…lobal teams / One platform. / 200,000225,000200,000* hours saved. / One policy layer, one data layer, one AI across travel, spend, and events. Every hour that used to disappear bet…",
+       "url": "https://www.perk.com/"
+      },
+      {
+       "snippet": "…0 seconds. / All your data. / One source of truth. / Travel, spend, and events run on one data layer. Bookings flow into expenses, expenses into reporting, with no manual handoffs.…",
+       "url": "https://www.perk.com/platform/"
+      },
+      {
+       "snippet": "…ve your program with easy-to-use reporting built around how your company works. / One data layer / All your travel and spend data lives in one place, so you can connect the dots …",
+       "url": "https://www.perk.com/platform/reporting/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 3,
+     "pattern": "one data layer"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…platform. / 200,000225,000200,000* hours saved. / One policy layer, one data layer, one AI across travel, spend, and events. Every hour that used to disappear between systems, n…",
+       "url": "https://www.perk.com/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "one AI across"
+    }
+   ],
+   "id": "PRK-POS-01",
+   "pages_crawled": 325,
+   "section": "Positioning",
+   "site_seen": true,
+   "source": "https://www.perk.com/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": "Perk puts human service at the top of its homepage."
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Claims human support: \"24/7, 7-star support from real humans\" (agency page); homepage says \"24/7 travel support\".",
+   "competitor": "perk",
+   "counter": "Everyone now claims humans. Ours are in-house, local-language and on a measured emergency line.",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…nventoryHands-on, always-on customer support: receive 24/7, 7-star support from real humans with a 15-second target response timeBuilt-in travel policies: seamlessly integ…",
+       "url": "https://www.perk.com/travel-solutions/business-travel-agency/"
+      },
+      {
+       "snippet": "…mense travel inventory including budget airlines / 24/7 chat & phone support from real humans / Egencia / Egencia is a corporate travel management platform targeted to help busi…",
+       "url": "https://www.perk.com/perk-vs-egencia/"
+      },
+      {
+       "snippet": "…nute. / Best-in-class business travel assistance / Receive 24/7 in-app support from real humans. Our team operates at a target 1-minute response time—and we’re on hand to help…",
+       "url": "https://www.perk.com/travel-solutions/corporate-travel-assistance/"
+      },
+      {
+       "snippet": "… into an all-in-one platform / 24/7 support: receive round-the-clock support from real humans working at a target 15-second response time / Online booking: a one-stop search t…",
+       "url": "https://www.perk.com/travel-solutions/corporate-travel-services/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 7,
+     "pattern": "real humans"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…try-leading travel inventoryHands-on, always-on customer support: receive 24/7, 7-star support from real humans with a 15-second target response timeBuilt-in travel p…",
+       "url": "https://www.perk.com/travel-solutions/business-travel-agency/"
+      },
+      {
+       "snippet": "…fe sent her a big thank you for bringing him home safely and on-time. / \"This was 7-star support in action. Felicia was hustling all night - booking last minute trains,…",
+       "url": "https://www.perk.com/case-studies/kantox/"
+      },
+      {
+       "snippet": "…, and post travel. The team operates at a target 15-second response time, has a 7-star rating, and often wins compliments from customers for being extremely prompt an…",
+       "url": "https://www.perk.com/perk-vs-amex-gbt/"
+      },
+      {
+       "snippet": "… model. No hidden costs, ever. / Target 15-second response time / Perk offers 24/7, 7-star customer support, with target response times measured in seconds. / A truly compr…",
+       "url": "https://www.perk.com/perk-vs-bcd-travel/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 14,
+     "pattern": "7-star"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…employees to engage with each other.” / Additionally, CM employees know they have 24/7 travel support to help with any unexpected issues. “Luckily, it hasn’t come to the point where…",
+       "url": "https://www.perk.com/case-studies/cm/"
+      },
+      {
+       "snippet": "…ed trust and transparency across the company / Perk’s duty of care features, like 24/7 travel support, provide Lucanet with the peace of mind of knowing exactly where their traveler…",
+       "url": "https://www.perk.com/case-studies/lucanet/"
+      },
+      {
+       "snippet": "…ditional charges for trip modifications or cancellations, account management or 24/7 travel support. / Offrite una demo della piattaforma Perk per viaggi e spese? / Sì. Nella maggior …",
+       "url": "https://www.perk.com/it/piani/"
+      },
+      {
+       "snippet": "…ditional charges for trip modifications or cancellations, account management or 24/7 travel support. / Do you provide a demo of the Perk Travel & Spend Platform? / Yes. In most cases,…",
+       "url": "https://www.perk.com/pricing/"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 5,
+     "pattern": "24/7 travel support"
+    }
+   ],
+   "id": "PRK-SUP-01",
+   "pages_crawled": 325,
+   "section": "Support model",
+   "site_seen": true,
+   "source": "https://www.perk.com/travel-solutions/business-travel-agency/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": "Perk claims in-house or local-language support."
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Publishes response targets: \"15-second target response time\" (agency page) and a \"1 minute\" target (assistance page).",
+   "competitor": "perk",
+   "counter": "Perk publishes a target. BizAway publishes an achieved average (35 seconds to a specialist on the emergency line). Ask which one is measured.",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…lways-on customer support: receive 24/7, 7-star support from real humans with a 15-second target response timeBuilt-in travel policies: seamlessly integrate your company…",
+       "url": "https://www.perk.com/travel-solutions/business-travel-agency/"
+      },
+      {
+       "snippet": "…onized the support received during trips. With an average response time of just 15 seconds, any incident can be resolved immediately without calls or emails to agencies …",
+       "url": "https://www.perk.com/case-studies/university-of-vic/"
+      },
+      {
+       "snippet": "…Perk, customer service agents aim to start answering travelers' queries in just 15 seconds. This way, Manuela and Raffaella's team can focus on other tasks while Perk ta…",
+       "url": "https://www.perk.com/case-studies/werfen/"
+      },
+      {
+       "snippet": "…e per il team di assistenza clienti disponibile H24 con un tasso di risposta di 15 secondi. / Caratteristiche principali in evidenza / Un catalogo globale ricchissimo / Tariff…",
+       "url": "https://www.perk.com/it/perk-vs-amex-gbt/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 55,
+     "pattern": "15[- ]second"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ustomer support: receive 24/7, 7-star support from real humans with a 15-second target response timeBuilt-in travel policies: seamlessly integrate your company travel policy for sm…",
+       "url": "https://www.perk.com/travel-solutions/business-travel-agency/"
+      },
+      {
+       "snippet": "… / Target 15-second response time / Perk offers 24/7, 7-star customer support, with target response times measured in seconds. / A truly comprehensive travel inventory / Perk boasts an ext…",
+       "url": "https://www.perk.com/perk-vs-bcd-travel/"
+      },
+      {
+       "snippet": "…upport remains unchallenged / The Perk Customer Care team operates at a 15-second target response time. This means your travelers are never more than a couple of clicks or a few seco…",
+       "url": "https://www.perk.com/perk-vs-clarity/"
+      },
+      {
+       "snippet": "…7 customer service / Perk’s responsive 24/7 customer support team—with a 1 minute target response time—is a breath of fresh air for businesses. Our expert team is on hand whatever ha…",
+       "url": "https://www.perk.com/perk-vs-concur/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 9,
+     "pattern": "target response time"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…sh / Why Perk / Instant / travel platform set-up / 95% / average travel policy compliance / 1 minute / customer care response time / 80%* / minimum refund on trips canceled with FlexiTra…",
+       "url": "https://www.perk.com/travel-solutions/business-travel-agency/"
+      },
+      {
+       "snippet": "…ay / Rimborso minimo: 80%* / FlexiTravel ti rimborsa i soldi dei viaggi cancellati. / 1-minute response timeRisposte in 1 minuto / Il nostro servizio clienti è a disposizione 2…",
+       "url": "https://www.perk.com/it/soluzioni/viaggiatore/"
+      },
+      {
+       "snippet": "….” / Why Perk / Instant / travel platform set-up / 95% / average travel policy compliance / 1 minute / customer care response time / 80%* / minimum refund on trips canceled with FlexiTra…",
+       "url": "https://www.perk.com/perk-vs-amex-gbt/"
+      },
+      {
+       "snippet": "…d! / Why Perk / Instant / travel platform set-up / 95% / average travel policy compliance / 1 minute / customer care response time / 80%* / minimum refund on trips canceled with FlexiTra…",
+       "url": "https://www.perk.com/perk-vs-bcd-travel/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 41,
+     "pattern": "1[- ]minute"
+    }
+   ],
+   "id": "PRK-SUP-02",
+   "pages_crawled": 325,
+   "section": "Support proof",
+   "site_seen": true,
+   "source": "https://www.perk.com/travel-solutions/business-travel-agency/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": "Perk publishes an achieved average rather than a target, or a target below 35 seconds for the emergency line."
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Support level is tiered by plan: free Starter talks to the \"core team\"; paid plans get a \"senior team\" and an account manager.",
+   "competitor": "perk",
+   "counter": "At Perk, senior support and an account manager depend on the plan. Every BizAway client gets a dedicated account manager.",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…mer care from anywhere / Starter / Speak to our core team / Premium / Get access to our senior team / Pro / Get access to our senior team / Live traveler maps and office updates / Starter…",
+       "url": "https://www.perk.com/pricing/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "senior team"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ium / Included / Pro / Included / 24/7 customer care from anywhere / Starter / Speak to our core team / Premium / Get access to our senior team / Pro / Get access to our senior team / Live tr…",
+       "url": "https://www.perk.com/pricing/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "core team"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…Export File and ERP connectors / Single sign-on (SSO) / HR integrations / A dedicated account manager / Access to Perk Events / Compare featuresCompare features / With Pro, you get: / Unlim…",
+       "url": "https://www.perk.com/pricing/"
+      },
+      {
+       "snippet": "…n the Perk app. Account admins can request access to further logs through their account manager when incidents occur, according to their contract. / Hosting and sub-processors / P…",
+       "url": "https://developers.perk.com/docs/perk-mcp-security-and-data-handling"
+      },
+      {
+       "snippet": "…per has been using Perk, the team has developed strong relationships with their account managers. Andrea meets biweekly with her account manager, Tanguy, to address questions …",
+       "url": "https://www.perk.com/case-studies/beekeeper/"
+      },
+      {
+       "snippet": "…lt’s work travel / Since the beginning of Bolt's partnership with Perk, dedicated account managers have been on hand to support their journey. From providing training to actioni…",
+       "url": "https://www.perk.com/case-studies/bolt/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 54,
+     "pattern": "account manager"
+    }
+   ],
+   "id": "PRK-SUP-03",
+   "pages_crawled": 325,
+   "section": "Support model",
+   "site_seen": true,
+   "source": "https://www.perk.com/pricing/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": "Perk gives every plan an account manager."
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Published tiers: Starter $0 platform fee plus 5% per booking; Premium and Pro $99 and $299 a month plus 3% per booking.",
+   "competitor": "perk",
+   "counter": "Perk charges a percentage of every booking on top of a subscription for paid tiers. BizAway charges a fixed fee per booking with no subscription.",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "… / Change currency / USD / GBP / CAD / EUR / CHF / AUD / SGD / Starter / No platform fee / $0 /month / +5% /booking* / Make travel for work simpler and smarter with the platform everyone c…",
+       "url": "https://www.perk.com/pricing/"
+      },
+      {
+       "snippet": "…rate of anytime return tickets, the most expensive ticket category, from 12% to 5%, saving approximately 33% on costs. / Maintain control over first-class bookings …",
+       "url": "https://www.perk.com/case-studies/first-group/"
+      },
+      {
+       "snippet": "…nali ed internazionali / Porta la tua carta — qualunque flusso di carte / Fino al 4,5% di rimborso sulle prenotazioni alberghiere idonee*** / Nessun costo per i connett…",
+       "url": "https://www.perk.com/it/piani/"
+      },
+      {
+       "snippet": "…ro, è possibile ridurre il costo del viaggio di una percentuale compresa tra il 5% e il 25%. Il meccanismo di recupero dell'IVA estera è diverso da quello dell'IV…",
+       "url": "https://www.perk.com/it/soluzioni/iva/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 5,
+     "pattern": "\\b5%"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…time only. / Talk to sales today / Premium / Starting at / $6 /month / per active user* / + 3% / booking** / Get all the core tools you need to manage travel and spend so you c…",
+       "url": "https://www.perk.com/pricing/"
+      },
+      {
+       "snippet": "… / Aesop is on a path to reach net-zero emissions. Currently, travel represents 4.3% of Aesop’s global yearly carbon footprint (excluding consumer use of products).…",
+       "url": "https://www.perk.com/case-studies/aesop/"
+      },
+      {
+       "snippet": "…ess travel by First Bus. / raise the adoption of online bookings from c.80% to 99.3%. / reduce the booking rate of anytime return tickets, the most expensive ticket c…",
+       "url": "https://www.perk.com/case-studies/first-group/"
+      },
+      {
+       "snippet": "…oggi con il team di vendita / Premium / A partire da / 6 € /mese / per utente attivo* / + 3% / prenotazione** / Ottieni tutti gli strumenti essenziali per gestire viaggi e sp…",
+       "url": "https://www.perk.com/it/piani/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 4,
+     "pattern": "\\b3%"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…smarter with the platform everyone can use. / Sign upSign up / Premium / Platform fee / $99 /month / +3% /booking* / Save time and control costs with additional resources and …",
+       "url": "https://www.perk.com/pricing/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "\\$99"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…tra support—from onboarding to booking. / Book a demoBook a demo / Pro / Platform fee / $299 /month / +3% /booking* / Optimize your travel program with custom insights, corpora…",
+       "url": "https://www.perk.com/pricing/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "\\$299"
+    }
+   ],
+   "id": "PRK-PRC-01",
+   "pages_crawled": 325,
+   "section": "Pricing model",
+   "site_seen": true,
+   "source": "https://www.perk.com/pricing/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": "Perk moves to a fixed fee per booking or drops the subscription."
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Disruptions: travelers are \"automatically re-booked or re-routed\".",
+   "competitor": "perk",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…? / What disruption? / When something goes wrong, Perk already knows. Travelers are automatically re-booked or re-routed. You just get the notification that it's handled. / Read more / Approv…",
+       "url": "https://www.perk.com/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "automatically re-?booked"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ething goes wrong, Perk already knows. Travelers are automatically re-booked or re-routed. You just get the notification that it's handled. / Read more / Approval context / Ap…",
+       "url": "https://www.perk.com/"
+      },
+      {
+       "snippet": "…something goes wrong, Perk’s AI knows before you do. Travelers are re-booked or re-routed automatically. With one click, everything is handled. / Read more / Personalization…",
+       "url": "https://www.perk.com/platform/travel/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "re-?routed"
+    }
+   ],
+   "id": "PRK-AI-01",
+   "pages_crawled": 325,
+   "section": "AI role",
+   "site_seen": true,
+   "source": "https://www.perk.com/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "FlexiTravel: a flexible-cancellation product (refund terms to confirm).",
+   "competitor": "perk",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…el trips in a few clicks. / No questions asked. / Trusted by 1,000s of global teams / FlexiTravel keeps business on track—even when plans change / Use refunds on any future trip / G…",
+       "url": "https://www.perk.com/travel-solutions/flexitravel/"
+      },
+      {
+       "snippet": "…ous service providers, cancellations were often complicated and expensive. With FlexiTravel, they have now found a solution that allows them to easily cancel their trips a…",
+       "url": "https://www.perk.com/case-studies/endiprev/"
+      },
+      {
+       "snippet": "…g with its old travel agent. / More flexible travel with refunds of up to 80% / The FlexiTravel program is so profitable for the EU Business School that they contracted the se…",
+       "url": "https://www.perk.com/case-studies/eu-business-school/"
+      },
+      {
+       "snippet": "…hange travel. / Working closely with Perk, GetYourGuide helped develop the unique FlexiTravel feature, a solution to this very problem. With FlexiTravel, employees can now c…",
+       "url": "https://www.perk.com/case-studies/get-your-guide/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 100,
+     "pattern": "FlexiTravel"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "… of global teams / FlexiTravel keeps business on track—even when plans change / Use refunds on any future trip / Get credit back quickly and easily to use on our platform f…",
+       "url": "https://www.perk.com/travel-solutions/flexitravel/"
+      },
+      {
+       "snippet": "…solution that allows them to easily cancel their trips and get 80% of the costs refunded. This enables travelers to remain flexible and adjust their plans at any time…",
+       "url": "https://www.perk.com/case-studies/endiprev/"
+      },
+      {
+       "snippet": "… Business School needs to save more and cancel trips at the last minute, with a refund in 7 days. / I don’t have to wait anymore because I can book trips far in advance…",
+       "url": "https://www.perk.com/case-studies/eu-business-school/"
+      },
+      {
+       "snippet": "…hanges, ad hoc requests, and the fallout from cancellations, postponements, and refunds. And because not everyone followed the approval process, getting an accurate v…",
+       "url": "https://www.perk.com/case-studies/fabletics/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 54,
+     "pattern": "refund"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…eutsch (CH) / Español / Français / Nederlands / Italiano / Book a demo / Get started / Log in / Cancel trips in a few clicks. / No questions asked. / Trusted by 1,000s of global teams / Fl…",
+       "url": "https://www.perk.com/travel-solutions/flexitravel/"
+      },
+      {
+       "snippet": "…xpenses. It can't complete or pay for a booking, modify a confirmed booking, or cancel a travel booking. You finish checkout in the Perk web app. / Data storage: Perk M…",
+       "url": "https://developers.perk.com/docs/perk-mcp-security-and-data-handling"
+      },
+      {
+       "snippet": "…otels matching a started search, with filters for policy compliance, breakfast, cancellation, and loyalty programs. / trips:write / hotels_start_hotel_rates / Starts fetchi…",
+       "url": "https://developers.perk.com/docs/perk-mcp-tools-reference"
+      },
+      {
+       "snippet": "…ense management, reporting is straightforward, and flexible travel options make cancellations and changes less of a burden. In one year alone, Perk helped Breitling s…",
+       "url": "https://www.perk.com/case-studies/breitling/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 134,
+     "pattern": "cancel"
+    }
+   ],
+   "id": "PRK-FLEX-01",
+   "pages_crawled": 325,
+   "section": "Flexible cancellation",
+   "site_seen": true,
+   "source": "https://www.perk.com/travel-solutions/flexitravel/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "needs-research",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "Renamed from TravelPerk to Perk on 4 Nov 2025. Headquarters now Boston and London (founded in Barcelona). Localised sites in Spanish, Italian and Dutch.",
+   "competitor": "perk",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…nualized revenue and doubles down on global expansion with dual headquarters in Boston and London / Boston and London, 04 November 2025 - TravelPerk today announced its…",
+       "url": "https://www.perk.com/uk/press-release/travelperk-rebrands-to-perk-the-intelligent-platform-powering-real-work/"
+      },
+      {
+       "snippet": "…es / Barcelona / View open roles / Chicago / View open roles / Birmingham / View open roles / Boston / Headquarter / View open roles / Edinburgh / View open roles / Miami / View open roles / Ber…",
+       "url": "https://www.perk.com/"
+      },
+      {
+       "snippet": "…ine adoption98% / fare savings10% / Industry / Construction / Employees / 50 / Headquarters / Boston, MA / AE Ventures finds that their travelers love using AmTrav Gather / Connecting …",
+       "url": "https://www.perk.com/case-studies/ae-ventures/"
+      },
+      {
+       "snippet": "…ing / 15%Travel savings / Industry / Educational Software / Employees / 500+ / Headquarters / Boston, MA / Perk AmTrav helps Jenzabar team members travel smarter and faster, so they …",
+       "url": "https://www.perk.com/case-studies/jenzabar/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 7,
+     "pattern": "Boston"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…venue and doubles down on global expansion with dual headquarters in Boston and London / Boston and London, 04 November 2025 - TravelPerk today announced its rebrand to…",
+       "url": "https://www.perk.com/uk/press-release/travelperk-rebrands-to-perk-the-intelligent-platform-powering-real-work/"
+      },
+      {
+       "snippet": "…uldn't have to. / Switch to PerkSwitch to Perk / Founded in 2015 • 1,800+ employees / London / Headquarter / View open roles / Barcelona / View open roles / Chicago / View open roles / B…",
+       "url": "https://www.perk.com/"
+      },
+      {
+       "snippet": "…onal offices / Industry / Luxury cosmetics / Employees / 3000+ / Headquarters / Melbourne / London / How Perk is helping Aesop reach its net zero targets with a sustainable travel …",
+       "url": "https://www.perk.com/case-studies/aesop/"
+      },
+      {
+       "snippet": "… It had been previously assumed that people would be spending more on hotels in London. However, the data revealed that this was not the case. Based on these insights…",
+       "url": "https://www.perk.com/case-studies/ampa/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 23,
+     "pattern": "London"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…eutsch (CH) / Español / Français / Nederlands / Italiano / Book a demo / Get started / Log in / TravelPerk rebrands to Perk, the intelligent platform powering real work / 5 MIN READ / Press …",
+       "url": "https://www.perk.com/uk/press-release/travelperk-rebrands-to-perk-the-intelligent-platform-powering-real-work/"
+      },
+      {
+       "snippet": "…os costes de viaje—todo de forma sencilla para tu empresa. / Contacto: joan.casas@travelperk.com / Elegido por líderes del retail / Reserva, gestiona y optimiza tus viajes corp…",
+       "url": "https://www.perk.com/es/soluciones/retail-travel-management-repa/"
+      },
+      {
+       "snippet": "… has cansado de que esa agencia de viajes no pueda seguir tu ritmo? Mira lo que travelPerk puede hacer por ti. / Viajes avanzados para empresas avanzadas / Únete a las miles …",
+       "url": "https://www.perk.com/es/soluciones/viajes-corporativos/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 3,
+     "pattern": "TravelPerk"
+    }
+   ],
+   "id": "PRK-MKT-01",
+   "pages_crawled": 325,
+   "section": "Markets and localisation",
+   "site_seen": true,
+   "source": "https://www.perk.com/uk/press-release/travelperk-rebrands-to-perk-the-intelligent-platform-powering-real-work/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-03",
+   "claim": "10,000+ companies; 5th largest travel management company in Europe by 2025 gross sales (about €2bn), per BTN Europe 2026.",
+   "competitor": "perk",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…lets you focus on the job in hand. / Make travel and spend effortless / 10,00012,00010,000+ real businesses, / getting real work done / Show case study 1 / How Lush reimagined w…",
+       "url": "https://www.perk.com/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 1,
+     "pattern": "10,000\\+"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…ntreren op de huidige taak. / Reizen en uitgaven regelen zonder gedoe / 10.00012.00010.000+ echte bedrijven / die echt werk gedaan krijgen / Show case study 1 / Hoe Breitling ve…",
+       "url": "https://www.perk.com/nl/"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 1,
+     "pattern": "10\\.000\\+"
+    },
+    {
+     "hits": [],
+     "on_source_page": false,
+     "page_count": 0,
+     "pattern": "10k\\+"
+    }
+   ],
+   "id": "PRK-MKT-02",
+   "pages_crawled": 325,
+   "section": "Scale and proof",
+   "site_seen": true,
+   "source": "https://www.perk.com/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "current",
+   "trigger": ""
+  },
+  {
+   "as_of": "2026-12-06",
+   "claim": "Security and compliance pages list certifications (to confirm: SOC 2, ISO 27001, PCI DSS, GDPR).",
+   "competitor": "perk",
+   "counter": "",
+   "evidence": [
+    {
+     "hits": [
+      {
+       "snippet": "…urity / Our service is hosted in AWS data center in Ireland. AWS is ISO 27001 and SOC2 certified, extremely high availability and built/maintained with resilience, co…",
+       "url": "https://www.perk.com/security/"
+      },
+      {
+       "snippet": "…rvizio è ospitato nel data center AWS in Irlanda. AWS è certificato ISO 27001 e SOC2, offre un'altissima disponibilità ed è progettato e gestito con particolare att…",
+       "url": "https://www.perk.com/it/sicurezza/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 2,
+     "pattern": "SOC\\s?2"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…e aligned with recognised global best practices in information security such as ISO 27001, SOC Type 2 and cyber essentials and provide strategic direction to maintaining…",
+       "url": "https://www.perk.com/security/"
+      },
+      {
+       "snippet": "…l / Français / Nederlands / Italiano / Book a demo / Get started / Log in / Compliance Center / ISO 27001, ISO 9001, and ISO 14001 certified. GDPR compliant. / Trusted by 1,000s of global…",
+       "url": "https://www.perk.com/compliance-center/"
+      },
+      {
+       "snippet": "…protección de datos, y nos sometemos a auditorías periódicas, incluyendo las de ISO 27001, ISO 9001 y PCI-DSS. / ",
+       "url": "https://www.perk.com/es/platform/"
+      },
+      {
+       "snippet": "… come il GDPR e lo Swiss Data Protection Act, ed effettuiamo regolari audit per ISO 27001, ISO 9001, PCI-DSS e altri. / ",
+       "url": "https://www.perk.com/it/platform/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 10,
+     "pattern": "ISO[\\s/-]?(IEC\\s?)?27001"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "… nos sometemos a auditorías periódicas, incluyendo las de ISO 27001, ISO 9001 y PCI-DSS. / ",
+       "url": "https://www.perk.com/es/platform/"
+      },
+      {
+       "snippet": "…iss Data Protection Act, ed effettuiamo regolari audit per ISO 27001, ISO 9001, PCI-DSS e altri. / ",
+       "url": "https://www.perk.com/it/platform/"
+      },
+      {
+       "snippet": "…arnaast ondergaan wij regelmatige audits, waaronder voor ISO 27001, ISO 9001 en PCI-DSS. / ",
+       "url": "https://www.perk.com/nl/platform/"
+      },
+      {
+       "snippet": "…s Data Protection Act plus regular audits including for ISO 27001, ISO 9001 and PCI-DSS. / ",
+       "url": "https://www.perk.com/platform/"
+      }
+     ],
+     "on_source_page": false,
+     "page_count": 4,
+     "pattern": "PCI[\\s-]?DSS"
+    },
+    {
+     "hits": [
+      {
+       "snippet": "…variety of measures, including 24/7 security guards and CCTV. / Data Protection & GDPR / We have a thorough compliance program in place. Please see an overview of our d…",
+       "url": "https://www.perk.com/security/"
+      },
+      {
+       "snippet": "… started / Log in / Compliance Center / ISO 27001, ISO 9001, and ISO 14001 certified. GDPR compliant. / Trusted by 1,000s of global teams / Country compliance / Stay up-to-date…",
+       "url": "https://www.perk.com/compliance-center/"
+      },
+      {
+       "snippet": "…erabilidades de nuestra plataforma. Cumplimos con las regulaciones locales como GDPR en la UE o la Ley Federal de Protección de Datos de Suiza, para ofrecer los mej…",
+       "url": "https://www.perk.com/es/platform/tarjetas-de-empresa/"
+      },
+      {
+       "snippet": "…onservati e per quelli in transito. Aderiamo anche a regolamenti locali come il GDPR e lo Swiss Data Protection Act, ed effettuiamo regolari audit per ISO 27001, IS…",
+       "url": "https://www.perk.com/it/platform/"
+      }
+     ],
+     "on_source_page": true,
+     "page_count": 10,
+     "pattern": "\\bGDPR\\b"
+    }
+   ],
+   "id": "PRK-CMP-01",
+   "pages_crawled": 325,
+   "section": "Compliance",
+   "site_seen": true,
+   "source": "https://www.perk.com/security/",
+   "source_in_crawl": true,
+   "source_status": 200,
+   "status": "needs-research",
+   "trigger": ""
+  }
+ ],
+ "for_analysis": {
+  "T1": [],
+  "T2": []
+ },
+ "generated": "2026-12-06T20:31:25+00:00",
+ "mode": "baseline",
+ "run_id": "2026-12-06",
+ "sites": {
+  "bizaway": {
+   "baseline": true,
+   "health": {
+    "blocked": false,
+    "by_host": {
+     "docs.bizaway.com": {
+      "errors": 0,
+      "read": 1,
+      "robots_skipped": 0,
+      "short": 1
+     },
+     "help.bizaway.com": {
+      "errors": 0,
+      "read": 1,
+      "robots_skipped": 0,
+      "short": 1
+     },
+     "www.bizaway.com": {
+      "errors": 0,
+      "read": 198,
+      "robots_skipped": 0,
+      "short": 0
+     }
+    },
+    "docs_hosts": [
+     "docs.bizaway.com",
+     "help.bizaway.com"
+    ],
+    "errors": 0,
+    "fetched": 200,
+    "finished": "2026-12-06T20:21:27+00:00",
+    "home_status": 200,
+    "ok_pages": 200,
+    "over_cap": 0,
+    "reasons": [],
+    "requests": 204,
+    "robots_skipped": 0,
+    "robots_skipped_urls": [],
+    "robots_status": 200,
+    "robots_status_by_host": {
+     "docs.bizaway.com": 200,
+     "help.bizaway.com": 200,
+     "www.bizaway.com": 200
+    },
+    "short_extracts": [
+     "https://docs.bizaway.com/",
+     "https://help.bizaway.com/"
+    ],
+    "started": "2026-12-06T20:16:26+00:00"
+   },
+   "inventory": {
+    "case_study": 100,
+    "comparison": 26,
+    "compliance": 4,
+    "docs": 2,
+    "home": 4,
+    "pricing": 4,
+    "product": 36,
+    "solutions": 16,
+    "support": 8
+   },
+   "key_pages": [
+    "https://www.bizaway.com/en",
+    "https://www.bizaway.com/en/bizaway-vs-amexgbt",
+    "https://www.bizaway.com/en/bizaway-vs-bcdtravel",
+    "https://www.bizaway.com/en/bizaway-vs-cwt",
+    "https://www.bizaway.com/en/bizaway-vs-navan",
+    "https://www.bizaway.com/en/bizaway-vs-perk",
+    "https://www.bizaway.com/en/bizaway-vs-sapconcur",
+    "https://www.bizaway.com/en/bizzy",
+    "https://www.bizaway.com/en/bizzyflex",
+    "https://www.bizaway.com/en/bizzypay",
+    "https://www.bizaway.com/en/global-travel-api",
+    "https://www.bizaway.com/en/platform",
+    "https://www.bizaway.com/en/pricing",
+    "https://www.bizaway.com/en/product/accommodations",
+    "https://www.bizaway.com/en/product/corporate-car-rental",
+    "https://www.bizaway.com/en/product/corporate-rail",
+    "https://www.bizaway.com/en/product/corporate-travel-support",
+    "https://www.bizaway.com/en/product/flights",
+    "https://www.bizaway.com/en/security",
+    "https://www.bizaway.com/en/solutions/cfo-and-procurement",
+    "https://www.bizaway.com/en/solutions/for-enteprise",
+    "https://www.bizaway.com/en/solutions/travel-manager",
+    "https://www.bizaway.com/en/solutions/traveler",
+    "https://www.bizaway.com/en/soporte-viajes-corporativos",
+    "https://www.bizaway.com/es",
+    "https://www.bizaway.com/es/bizaway-vs-amexgbt",
+    "https://www.bizaway.com/es/bizaway-vs-bcdtravel",
+    "https://www.bizaway.com/es/bizaway-vs-cwt",
+    "https://www.bizaway.com/es/bizaway-vs-navan",
+    "https://www.bizaway.com/es/bizaway-vs-perk",
+    "https://www.bizaway.com/es/bizaway-vs-sapconcur",
+    "https://www.bizaway.com/es/bizzy",
+    "https://www.bizaway.com/es/bizzyflex",
+    "https://www.bizaway.com/es/bizzypay",
+    "https://www.bizaway.com/es/global-travel-api",
+    "https://www.bizaway.com/es/platform",
+    "https://www.bizaway.com/es/pricing",
+    "https://www.bizaway.com/es/product/accommodations",
+    "https://www.bizaway.com/es/product/corporate-car-rental",
+    "https://www.bizaway.com/es/product/corporate-rail",
+    "https://www.bizaway.com/es/product/corporate-travel-support",
+    "https://www.bizaway.com/es/product/flights",
+    "https://www.bizaway.com/es/security",
+    "https://www.bizaway.com/es/solutions/cfo-and-procurement",
+    "https://www.bizaway.com/es/solutions/for-enteprise",
+    "https://www.bizaway.com/es/solutions/travel-manager",
+    "https://www.bizaway.com/es/solutions/traveler",
+    "https://www.bizaway.com/es/soporte-viajes-corporativos",
+    "https://www.bizaway.com/it",
+    "https://www.bizaway.com/it/bizaway-vs-amexgbt",
+    "https://www.bizaway.com/it/bizaway-vs-bcdtravel",
+    "https://www.bizaway.com/it/bizaway-vs-cwt",
+    "https://www.bizaway.com/it/bizaway-vs-navan",
+    "https://www.bizaway.com/it/bizaway-vs-perk",
+    "https://www.bizaway.com/it/bizaway-vs-sapconcur",
+    "https://www.bizaway.com/it/bizzy",
+    "https://www.bizaway.com/it/bizzyflex",
+    "https://www.bizaway.com/it/bizzypay",
+    "https://www.bizaway.com/it/global-travel-api",
+    "https://www.bizaway.com/it/platform",
+    "https://www.bizaway.com/it/pricing",
+    "https://www.bizaway.com/it/product/accommodations",
+    "https://www.bizaway.com/it/product/corporate-car-rental",
+    "https://www.bizaway.com/it/product/corporate-rail",
+    "https://www.bizaway.com/it/product/corporate-travel-support",
+    "https://www.bizaway.com/it/product/flights",
+    "https://www.bizaway.com/it/resources/le-migliori-soluzioni-per-gestire-i-viaggi-di-lavoro-online-travel-agencies-e-travel-management-companies-a-confronto",
+    "https://www.bizaway.com/it/security",
+    "https://www.bizaway.com/it/solutions/cfo-and-procurement",
+    "https://www.bizaway.com/it/solutions/for-enteprise",
+    "https://www.bizaway.com/it/solutions/travel-manager",
+    "https://www.bizaway.com/it/solutions/traveler",
+    "https://www.bizaway.com/it/soporte-viajes-corporativos",
+    "https://www.bizaway.com/nl",
+    "https://www.bizaway.com/nl/bizaway-vs-amexgbt",
+    "https://www.bizaway.com/nl/bizaway-vs-bcdtravel",
+    "https://www.bizaway.com/nl/bizaway-vs-cwt",
+    "https://www.bizaway.com/nl/bizaway-vs-navan",
+    "https://www.bizaway.com/nl/bizaway-vs-perk",
+    "https://www.bizaway.com/nl/bizaway-vs-sapconcur",
+    "https://www.bizaway.com/nl/bizzy",
+    "https://www.bizaway.com/nl/bizzyflex",
+    "https://www.bizaway.com/nl/bizzypay",
+    "https://www.bizaway.com/nl/global-travel-api",
+    "https://www.bizaway.com/nl/platform",
+    "https://www.bizaway.com/nl/pricing",
+    "https://www.bizaway.com/nl/product/accommodations",
+    "https://www.bizaway.com/nl/product/corporate-car-rental",
+    "https://www.bizaway.com/nl/product/corporate-rail",
+    "https://www.bizaway.com/nl/product/corporate-travel-support",
+    "https://www.bizaway.com/nl/product/flights",
+    "https://www.bizaway.com/nl/resources/le-migliori-soluzioni-per-gestire-i-viaggi-di-lavoro-online-travel-agencies-e-travel-management-companies-a-confronto",
+    "https://www.bizaway.com/nl/security",
+    "https://www.bizaway.com/nl/solutions/cfo-and-procurement",
+    "https://www.bizaway.com/nl/solutions/for-enteprise",
+    "https://www.bizaway.com/nl/solutions/travel-manager",
+    "https://www.bizaway.com/nl/solutions/traveler",
+    "https://www.bizaway.com/nl/soporte-viajes-corporativos"
+   ],
+   "name": "BizAway",
+   "pages_in_state": 200,
+   "role": "self",
+   "seen": true,
+   "sitemap": {
+    "fallback_used": false,
+    "sitemap_files": 1,
+    "sitemap_urls": 1080
+   },
+   "watch_urls": {}
+  },
+  "navan": {
+   "baseline": true,
+   "health": {
+    "blocked": false,
+    "by_host": {
+     "developer.navan.com": {
+      "errors": 0,
+      "read": 0,
+      "robots_skipped": 1,
+      "short": 0
+     },
+     "docs.navan.com": {
+      "errors": 0,
+      "read": 0,
+      "robots_skipped": 1,
+      "short": 0
+     },
+     "navan.com": {
+      "errors": 4,
+      "read": 121,
+      "robots_skipped": 0,
+      "short": 0
+     }
+    },
+    "docs_hosts": [
+     "developer.navan.com",
+     "docs.navan.com"
+    ],
+    "errors": 0,
+    "fetched": 125,
+    "finished": "2026-12-06T20:19:55+00:00",
+    "home_status": 200,
+    "ok_pages": 121,
+    "over_cap": 0,
+    "reasons": [],
+    "requests": 138,
+    "robots_skipped": 2,
+    "robots_skipped_urls": [
+     "https://developer.navan.com/",
+     "https://docs.navan.com/"
+    ],
+    "robots_status": 200,
+    "robots_status_by_host": {
+     "developer.navan.com": 200,
+     "docs.navan.com": 200,
+     "navan.com": 200
+    },
+    "short_extracts": [],
+    "started": "2026-12-06T20:16:26+00:00"
+   },
+   "inventory": {
+    "case_study": 92,
+    "comparison": 1,
+    "compliance": 3,
+    "home": 2,
+    "other": 1,
+    "pricing": 1,
+    "product": 8,
+    "solutions": 11,
+    "support": 2
+   },
+   "key_pages": [
+    "https://navan.com/",
+    "https://navan.com/es",
+    "https://navan.com/es/productos/gestion-de-gastos",
+    "https://navan.com/es/productos/reuniones-y-eventos",
+    "https://navan.com/es/productos/viajes-de-negocios",
+    "https://navan.com/es/security",
+    "https://navan.com/es/soluciones/grandes-empresas",
+    "https://navan.com/es/soluciones/pymes",
+    "https://navan.com/global-operations-and-service-team",
+    "https://navan.com/pricing",
+    "https://navan.com/product/business-travel",
+    "https://navan.com/product/expense-management",
+    "https://navan.com/product/meetings-and-events",
+    "https://navan.com/product/navan-edge",
+    "https://navan.com/product/payments",
+    "https://navan.com/resources/compare",
+    "https://navan.com/resources/sustainability",
+    "https://navan.com/security",
+    "https://navan.com/solutions/accounting",
+    "https://navan.com/solutions/delegates",
+    "https://navan.com/solutions/enterprise",
+    "https://navan.com/solutions/finance",
+    "https://navan.com/solutions/mid-market",
+    "https://navan.com/solutions/procurement",
+    "https://navan.com/solutions/small-business",
+    "https://navan.com/solutions/travel-managers",
+    "https://navan.com/solutions/travelers",
+    "https://navan.com/travel-support"
+   ],
+   "name": "Navan",
+   "pages_in_state": 121,
+   "role": "competitor",
+   "seen": true,
+   "sitemap": {
+    "fallback_used": false,
+    "sitemap_files": 10,
+    "sitemap_urls": 1849
+   },
+   "watch_urls": {
+    "https://navan.com/it": 404
+   }
+  },
+  "perk": {
+   "baseline": true,
+   "health": {
+    "blocked": false,
+    "by_host": {
+     "developers.perk.com": {
+      "errors": 0,
+      "read": 3,
+      "robots_skipped": 0,
+      "short": 0
+     },
+     "support.perk.com": {
+      "errors": 3,
+      "read": 0,
+      "refused": 3,
+      "refused_skipped": 15,
+      "robots_skipped": 0,
+      "short": 0
+     },
+     "www.perk.com": {
+      "errors": 0,
+      "read": 322,
+      "robots_skipped": 0,
+      "short": 0
+     }
+    },
+    "docs_hosts": [
+     "developers.perk.com",
+     "support.perk.com"
+    ],
+    "errors": 3,
+    "fetched": 328,
+    "finished": "2026-12-06T20:31:14+00:00",
+    "home_status": 200,
+    "ok_pages": 325,
+    "over_cap": 0,
+    "reasons": [],
+    "requests": 364,
+    "robots_skipped": 0,
+    "robots_skipped_urls": [],
+    "robots_status": 200,
+    "robots_status_by_host": {
+     "developers.perk.com": 200,
+     "support.perk.com": 200,
+     "www.perk.com": 200
+    },
+    "short_extracts": [],
+    "started": "2026-12-06T20:22:12+00:00"
+   },
+   "inventory": {
+    "case_study": 96,
+    "comparison": 50,
+    "compliance": 3,
+    "docs": 3,
+    "home": 4,
+    "press": 1,
+    "pricing": 2,
+    "product": 79,
+    "solutions": 85,
+    "support": 2
+   },
+   "key_pages": [
+    "https://www.perk.com/",
+    "https://www.perk.com/compliance-center/",
+    "https://www.perk.com/es/",
+    "https://www.perk.com/es/perk-vs-amex-gbt/",
+    "https://www.perk.com/es/perk-vs-bcd-travel/",
+    "https://www.perk.com/es/perk-vs-concur/",
+    "https://www.perk.com/es/perk-vs-cwt/",
+    "https://www.perk.com/es/perk-vs-egencia/",
+    "https://www.perk.com/es/perk-vs-navan/",
+    "https://www.perk.com/es/perk-vs-travelbank/",
+    "https://www.perk.com/es/platform/",
+    "https://www.perk.com/es/platform/disenador-de-flujos-de-trabajo/",
+    "https://www.perk.com/es/platform/events/",
+    "https://www.perk.com/es/platform/procesamiento-de-gastos/",
+    "https://www.perk.com/es/platform/reporting/",
+    "https://www.perk.com/es/platform/spend/",
+    "https://www.perk.com/es/platform/tarjetas-de-empresa/",
+    "https://www.perk.com/es/platform/travel/",
+    "https://www.perk.com/es/soluciones/",
+    "https://www.perk.com/es/soluciones/agencia-viajes-eventos/",
+    "https://www.perk.com/es/soluciones/agencia-viajes-negocios/",
+    "https://www.perk.com/es/soluciones/alojamiento/",
+    "https://www.perk.com/es/soluciones/alquiler-de-coches/",
+    "https://www.perk.com/es/soluciones/aplicacion-viajes-corporativos/",
+    "https://www.perk.com/es/soluciones/asistencia-viajes-corporativos/",
+    "https://www.perk.com/es/soluciones/consultoria-gestion-viajes/",
+    "https://www.perk.com/es/soluciones/duty-of-care/",
+    "https://www.perk.com/es/soluciones/facturacion-centralizada/",
+    "https://www.perk.com/es/soluciones/flexitravel/",
+    "https://www.perk.com/es/soluciones/gestion-de-gastos/",
+    "https://www.perk.com/es/soluciones/gestion-viajes-pyme/",
+    "https://www.perk.com/es/soluciones/green-trip/",
+    "https://www.perk.com/es/soluciones/informes-gestion-viajes/",
+    "https://www.perk.com/es/soluciones/integraciones-de-gastos-en-europa/",
+    "https://www.perk.com/es/soluciones/interempresas-manufacturing-travel-management/",
+    "https://www.perk.com/es/soluciones/iva/",
+    "https://www.perk.com/es/soluciones/mcp/",
+    "https://www.perk.com/es/soluciones/perfil-equipo-financiero/",
+    "https://www.perk.com/es/soluciones/perfil-gestor-de-viajes/",
+    "https://www.perk.com/es/soluciones/perfil-responsables-operaciones/",
+    "https://www.perk.com/es/soluciones/perfil-viajeros/",
+    "https://www.perk.com/es/soluciones/politicas-y-aprobaciones/",
+    "https://www.perk.com/es/soluciones/procesamiento-de-gastos/",
+    "https://www.perk.com/es/soluciones/proyectos-compensacion/",
+    "https://www.perk.com/es/soluciones/rastreador-viajes-corporativos/",
+    "https://www.perk.com/es/soluciones/reserva-de-viajes-corporativos/",
+    "https://www.perk.com/es/soluciones/reserva-de-vuelos/",
+    "https://www.perk.com/es/soluciones/reservas-de-grupo/",
+    "https://www.perk.com/es/soluciones/retail-travel-management-repa/",
+    "https://www.perk.com/es/soluciones/trenes/",
+    "https://www.perk.com/es/soluciones/viajes-corporativos-vip/",
+    "https://www.perk.com/es/soluciones/viajes-corporativos/",
+    "https://www.perk.com/es/solutions-overview/",
+    "https://www.perk.com/es/travel-solutions/entry-ready/",
+    "https://www.perk.com/es/travel-solutions/medical-baggage-insurance/",
+    "https://www.perk.com/es/travelperk-vs-bizaway/",
+    "https://www.perk.com/it/",
+    "https://www.perk.com/it/perk-vs-amex-gbt/",
+    "https://www.perk.com/it/perk-vs-bcd-travel/",
+    "https://www.perk.com/it/perk-vs-concur/",
+    "https://www.perk.com/it/perk-vs-corporate-traveler/",
+    "https://www.perk.com/it/perk-vs-ctm/",
+    "https://www.perk.com/it/perk-vs-cwt/",
+    "https://www.perk.com/it/perk-vs-egencia/",
+    "https://www.perk.com/it/perk-vs-fcm-travel/",
+    "https://www.perk.com/it/perk-vs-navan/",
+    "https://www.perk.com/it/perk-vs-travelbank/",
+    "https://www.perk.com/it/piani/",
+    "https://www.perk.com/it/platform/",
+    "https://www.perk.com/it/platform/carte-aziendali/",
+    "https://www.perk.com/it/platform/events/",
+    "https://www.perk.com/it/platform/gestione-spese/",
+    "https://www.perk.com/it/platform/politiche-approvazioni/",
+    "https://www.perk.com/it/platform/reporting/",
+    "https://www.perk.com/it/platform/spend/",
+    "https://www.perk.com/it/platform/travel/",
+    "https://www.perk.com/it/platform/workflow-designer/",
+    "https://www.perk.com/it/sicurezza/",
+    "https://www.perk.com/it/solutions-overview/",
+    "https://www.perk.com/it/soluzioni/",
+    "https://www.perk.com/it/soluzioni/alloggi-aziendali/",
+    "https://www.perk.com/it/soluzioni/app-gestione-viaggi-aziendali/",
+    "https://www.perk.com/it/soluzioni/assistenza-viaggi-aziendali/",
+    "https://www.perk.com/it/soluzioni/duty-of-care/",
+    "https://www.perk.com/it/soluzioni/elaborazione-spese/",
+    "https://www.perk.com/it/soluzioni/flexitravel/",
+    "https://www.perk.com/it/soluzioni/gestione-vip-viaggi-lavoro/",
+    "https://www.perk.com/it/soluzioni/gestioni-viaggi-pmi/",
+    "https://www.perk.com/it/soluzioni/green-trip/",
+    "https://www.perk.com/it/soluzioni/iva/",
+    "https://www.perk.com/it/soluzioni/mcp/",
+    "https://www.perk.com/it/soluzioni/noleggio-auto-aziendali/",
+    "https://www.perk.com/it/soluzioni/persona-responsabile-operations/",
+    "https://www.perk.com/it/soluzioni/persona-responsabile-viaggi/",
+    "https://www.perk.com/it/soluzioni/persona-team-finanziario/",
+    "https://www.perk.com/it/soluzioni/politiche-approvazioni/",
+    "https://www.perk.com/it/soluzioni/prenotazioni-viaggi/",
+    "https://www.perk.com/it/soluzioni/team-finanziari/",
+    "https://www.perk.com/it/soluzioni/travel-manager/",
+    "https://www.perk.com/it/soluzioni/viaggi-aziendali-treno/",
+    "https://www.perk.com/it/soluzioni/viaggiatore/",
+    "https://www.perk.com/it/soluzioni/voli-aziendali/",
+    "https://www.perk.com/it/travel-solutions/entry-ready/",
+    "https://www.perk.com/it/travel-solutions/group-bookings/",
+    "https://www.perk.com/it/travel-solutions/medical-baggage-insurance/",
+    "https://www.perk.com/it/travelperk-vs-bizaway/",
+    "https://www.perk.com/it/travelperk-vs-combtas/",
+    "https://www.perk.com/it/travelperk-vs-routespring/",
+    "https://www.perk.com/lola-alternative/",
+    "https://www.perk.com/nl/",
+    "https://www.perk.com/nl/oplossingen/",
+    "https://www.perk.com/nl/oplossingen/app-zakenreisbeheer/",
+    "https://www.perk.com/nl/oplossingen/artificial-intelligence/",
+    "https://www.perk.com/nl/oplossingen/beheer-vip-zakenreizen/",
+    "https://www.perk.com/nl/oplossingen/beleidsrichtlijnen-goedkeuringen/",
+    "https://www.perk.com/nl/oplossingen/boekingstool/",
+    "https://www.perk.com/nl/oplossingen/btw-terugvordering/",
+    "https://www.perk.com/nl/oplossingen/financiele-teams/",
+    "https://www.perk.com/nl/oplossingen/flexitravel/",
+    "https://www.perk.com/nl/oplossingen/green-trip/",
+    "https://www.perk.com/nl/oplossingen/mcp/",
+    "https://www.perk.com/nl/oplossingen/persona-financiele-teams/",
+    "https://www.perk.com/nl/oplossingen/persona-operationeel-manager/",
+    "https://www.perk.com/nl/oplossingen/persona-reisbeheerders/",
+    "https://www.perk.com/nl/oplossingen/reisbeheerders/",
+    "https://www.perk.com/nl/oplossingen/reisoplossingen-kleine-bedrijven/",
+    "https://www.perk.com/nl/oplossingen/reizigers/",
+    "https://www.perk.com/nl/oplossingen/uitgavenverwerking/",
+    "https://www.perk.com/nl/oplossingen/zakelijke-treinreizen/",
+    "https://www.perk.com/nl/oplossingen/zakelijke-vluchten/",
+    "https://www.perk.com/nl/oplossingen/zakenreishulp/",
+    "https://www.perk.com/nl/perk-vs-amex-gbt/",
+    "https://www.perk.com/nl/perk-vs-bcd-travel/",
+    "https://www.perk.com/nl/perk-vs-concur/",
+    "https://www.perk.com/nl/perk-vs-corporate-traveler/",
+    "https://www.perk.com/nl/perk-vs-ctm/",
+    "https://www.perk.com/nl/perk-vs-cwt/",
+    "https://www.perk.com/nl/perk-vs-egencia/",
+    "https://www.perk.com/nl/perk-vs-fcm-travel/",
+    "https://www.perk.com/nl/perk-vs-navan/",
+    "https://www.perk.com/nl/perk-vs-travelbank/",
+    "https://www.perk.com/nl/platform/",
+    "https://www.perk.com/nl/platform/beleidsrichtlijnen-goedkeuringen/",
+    "https://www.perk.com/nl/platform/events/",
+    "https://www.perk.com/nl/platform/mcp/",
+    "https://www.perk.com/nl/platform/reporting/",
+    "https://www.perk.com/nl/platform/slimme-bedrijfskaarten/",
+    "https://www.perk.com/nl/platform/spend/",
+    "https://www.perk.com/nl/platform/travel/",
+    "https://www.perk.com/nl/platform/uitgavenverwerking/",
+    "https://www.perk.com/nl/platform/workflow-designer/",
+    "https://www.perk.com/nl/solutions-overview/",
+    "https://www.perk.com/nl/travel-solutions/entry-ready/",
+    "https://www.perk.com/nl/travel-solutions/group-bookings/",
+    "https://www.perk.com/nl/travel-solutions/medical-baggage-insurance/",
+    "https://www.perk.com/nl/travelperk-vs-bizaway/",
+    "https://www.perk.com/nl/travelperk-vs-combtas/",
+    "https://www.perk.com/nl/travelperk-vs-routespring/",
+    "https://www.perk.com/perk-vs-amex-gbt/",
+    "https://www.perk.com/perk-vs-bcd-travel/",
+    "https://www.perk.com/perk-vs-clarity/",
+    "https://www.perk.com/perk-vs-concur/",
+    "https://www.perk.com/perk-vs-corporate-traveler/",
+    "https://www.perk.com/perk-vs-ctm/",
+    "https://www.perk.com/perk-vs-cwt/",
+    "https://www.perk.com/perk-vs-diversity/",
+    "https://www.perk.com/perk-vs-egencia/",
+    "https://www.perk.com/perk-vs-fcm-travel/",
+    "https://www.perk.com/perk-vs-navan/",
+    "https://www.perk.com/perk-vs-travelbank/",
+    "https://www.perk.com/platform/",
+    "https://www.perk.com/platform/corporate-cards/",
+    "https://www.perk.com/platform/events/",
+    "https://www.perk.com/platform/expense-processing/",
+    "https://www.perk.com/platform/mcp/",
+    "https://www.perk.com/platform/policies-approvals/",
+    "https://www.perk.com/platform/reporting/",
+    "https://www.perk.com/platform/spend/",
+    "https://www.perk.com/platform/travel/",
+    "https://www.perk.com/platform/workflow-designer/",
+    "https://www.perk.com/pricing/",
+    "https://www.perk.com/security/",
+    "https://www.perk.com/solutions-overview/",
+    "https://www.perk.com/solutions/persona-finance-team/",
+    "https://www.perk.com/solutions/persona-operations-manager/",
+    "https://www.perk.com/solutions/persona-travel-manager/",
+    "https://www.perk.com/solutions/persona-traveler/",
+    "https://www.perk.com/spend-solutions/",
+    "https://www.perk.com/spend-solutions/artificial-intelligence/",
+    "https://www.perk.com/travel-and-spend-platform/",
+    "https://www.perk.com/travel-solutions/business-travel-agency/",
+    "https://www.perk.com/travel-solutions/business-travel-procurement/",
+    "https://www.perk.com/travel-solutions/business-travel-training/",
+    "https://www.perk.com/travel-solutions/centralized-invoicing/",
+    "https://www.perk.com/travel-solutions/corporate-accommodation/",
+    "https://www.perk.com/travel-solutions/corporate-accommodation/serviced-apartments/",
+    "https://www.perk.com/travel-solutions/corporate-accommodation/short-term-rentals/",
+    "https://www.perk.com/travel-solutions/corporate-car-rental/",
+    "https://www.perk.com/travel-solutions/corporate-flights/",
+    "https://www.perk.com/travel-solutions/corporate-rail/",
+    "https://www.perk.com/travel-solutions/corporate-travel-app/",
+    "https://www.perk.com/travel-solutions/corporate-travel-assistance/",
+    "https://www.perk.com/travel-solutions/corporate-travel-services/",
+    "https://www.perk.com/travel-solutions/corporate-travel-tracker/",
+    "https://www.perk.com/travel-solutions/duty-of-care/",
+    "https://www.perk.com/travel-solutions/enterprise-travel-management/",
+    "https://www.perk.com/travel-solutions/entry-ready/",
+    "https://www.perk.com/travel-solutions/events-meetings-management/",
+    "https://www.perk.com/travel-solutions/executive-experience/",
+    "https://www.perk.com/travel-solutions/flexitravel/",
+    "https://www.perk.com/travel-solutions/global-corporate-travel-solutions/",
+    "https://www.perk.com/travel-solutions/green-trip/",
+    "https://www.perk.com/travel-solutions/group-bookings/",
+    "https://www.perk.com/travel-solutions/marketplace/",
+    "https://www.perk.com/travel-solutions/medical-baggage-insurance/",
+    "https://www.perk.com/travel-solutions/offsetting-projects/",
+    "https://www.perk.com/travel-solutions/small-business-travel-management/",
+    "https://www.perk.com/travel-solutions/travel-booking/",
+    "https://www.perk.com/travel-solutions/travel-management-consulting/",
+    "https://www.perk.com/travel-solutions/travel-management-portal/",
+    "https://www.perk.com/travel-solutions/travel-safety-advice/",
+    "https://www.perk.com/travel-solutions/vat/",
+    "https://www.perk.com/travelperk-vs-bizaway/",
+    "https://www.perk.com/travelperk-vs-combtas/",
+    "https://www.perk.com/travelperk-vs-routespring/"
+   ],
+   "name": "Perk",
+   "pages_in_state": 325,
+   "role": "competitor",
+   "seen": true,
+   "sitemap": {
+    "fallback_used": false,
+    "sitemap_files": 33,
+    "sitemap_urls": 1722
+   },
+   "watch_urls": {}
+  }
+ },
+ "tripwires": [
+  {
+   "battlecard_lines": [],
+   "competitor": "navan",
+   "description": "Competitor names BizAway on its own site (comparison page, ad copy, customer story)",
+   "fired": false,
+   "hits": [],
+   "id": "TW-BIZAWAY-NAMED",
+   "linked_claims": [],
+   "page_count": 0,
+   "pages_checked": 121,
+   "severity": "critical",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "navan",
+   "description": "Competitor names Uniglobe (BizAway's Dutch acquisition): possible play for its clients",
+   "fired": false,
+   "hits": [],
+   "id": "TW-UNIGLOBE-NAMED",
+   "linked_claims": [],
+   "page_count": 0,
+   "pages_checked": 121,
+   "severity": "critical",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [
+    "NAV-BC-05"
+   ],
+   "competitor": "navan",
+   "description": "Navan publishes a response-time figure for human support",
+   "fired": false,
+   "hits": [],
+   "id": "TW-HUMAN-METRIC",
+   "linked_claims": [
+    "NAV-SUP-04"
+   ],
+   "page_count": 0,
+   "pages_checked": 25,
+   "severity": "critical",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [
+    "NAV-BC-02",
+    "PRK-BC-02"
+   ],
+   "competitor": "navan",
+   "description": "Competitor claims in-house support agents (BizAway's differentiator)",
+   "fired": true,
+   "hits": [
+    {
+     "snippet": "…g / Weather. Political events. Strikes. Navan offers round-the-clock personalized support from specialized, in-house travel agents backed by a proprietary platform designed to help your travelers …",
+     "url": "https://navan.com/product/business-travel"
+    },
+    {
+     "snippet": "…ts to make a great impression. / 24/7 VIP support / Available via chat or call, our in-house expert travel agents can help with everything from travel requests to crisis management. / Get started…",
+     "url": "https://navan.com/solutions/delegates"
+    },
+    {
+     "snippet": "…tep of the way / Navan Support / No more fielding late-night requests. Let our 24/7 in-house travel experts handle traveler questions and changes. Available instantly via chat or call, th…",
+     "url": "https://navan.com/solutions/travel-managers"
+    },
+    {
+     "snippet": "…taps. / 24/7 support for any travel need / Get help in minutes, not hours, from our in-house travel experts. Connect instantly via chat or call, any time of day. / 24/7 support for any trav…",
+     "url": "https://navan.com/solutions/travelers"
+    }
+   ],
+   "id": "TW-IN-HOUSE-SUPPORT",
+   "linked_claims": [
+    "NAV-SUP-01",
+    "PRK-SUP-01"
+   ],
+   "page_count": 4,
+   "pages_checked": 25,
+   "severity": "critical",
+   "status": "true-at-baseline"
+  },
+  {
+   "battlecard_lines": [
+    "NAV-BC-04",
+    "PRK-BC-02"
+   ],
+   "competitor": "navan",
+   "description": "Competitor claims support in Italian, Spanish or Dutch, or local-language support",
+   "fired": false,
+   "hits": [],
+   "id": "TW-LOCAL-LANGUAGE-SUPPORT",
+   "linked_claims": [
+    "NAV-MKT-01"
+   ],
+   "page_count": 0,
+   "pages_checked": 25,
+   "severity": "critical",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [
+    "NAV-BC-04"
+   ],
+   "competitor": "navan",
+   "description": "Navan publishes Italian-language content (market entry into Italy)",
+   "fired": false,
+   "hits": [],
+   "id": "TW-NAVAN-ITALIAN-CONTENT",
+   "linked_claims": [
+    "NAV-MKT-01"
+   ],
+   "page_count": 0,
+   "pages_checked": 121,
+   "severity": "critical",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "navan",
+   "description": "Navan publishes prices in euros",
+   "fired": false,
+   "hits": [],
+   "id": "TW-EUR-PRICING",
+   "linked_claims": [
+    "NAV-PRC-01"
+   ],
+   "page_count": 0,
+   "pages_checked": 1,
+   "severity": "normal",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "navan",
+   "description": "Competitor campaigns to move companies off traditional or legacy travel agencies",
+   "fired": false,
+   "hits": [],
+   "id": "TW-LEGACY-AGENCY-SWITCH",
+   "linked_claims": [],
+   "page_count": 0,
+   "pages_checked": 25,
+   "severity": "normal",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "navan",
+   "description": "Competitor targets SMEs in Spanish or Italian (pymes / PMI)",
+   "fired": true,
+   "hits": [
+    {
+     "snippet": "… usar Navan? / Navan es la solución idónea para empresas de cualquier tamaño. Las pymes de hasta 200 empleados pueden empezar a usar Navan de forma gratuita para gesti…",
+     "url": "https://navan.com/es/productos/viajes-de-negocios"
+    }
+   ],
+   "id": "TW-SME-SPAIN-ITALY",
+   "linked_claims": [],
+   "page_count": 1,
+   "pages_checked": 7,
+   "severity": "normal",
+   "status": "true-at-baseline"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "navan",
+   "description": "Competitor claims B Corp certification (BizAway has held it since 2022)",
+   "fired": false,
+   "hits": [],
+   "id": "TW-B-CORP",
+   "linked_claims": [
+    "BIZ-CMP-01"
+   ],
+   "page_count": 0,
+   "pages_checked": 24,
+   "severity": "normal",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "navan",
+   "description": "Navan launches a flexible-cancellation product (compare BizzyFlex)",
+   "fired": false,
+   "hits": [],
+   "id": "TW-FLEX-CANCELLATION",
+   "linked_claims": [
+    "BIZ-FLEX-01"
+   ],
+   "page_count": 0,
+   "pages_checked": 22,
+   "severity": "normal",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "perk",
+   "description": "Competitor names BizAway on its own site (comparison page, ad copy, customer story)",
+   "fired": true,
+   "hits": [
+    {
+     "snippet": "…aliano / Pide una demo / Empieza ya / Iniciar sesión / ¿Por qué elegir Perk en lugar de BizAway? / ¿Buscas una nueva solución de gestión de viajes de negocios que se adapte a la…",
+     "url": "https://www.perk.com/es/travelperk-vs-bizaway/"
+    },
+    {
+     "snippet": "…ds / Italiano / Prenota una demo / Inizia qui / Accedi / Perché scegliere Perk rispetto a Bizaway? / Cerchi una nuova soluzione per la gestione dei viaggi di lavoro in grado di so…",
+     "url": "https://www.perk.com/it/travelperk-vs-bizaway/"
+    },
+    {
+     "snippet": "…aliano / Boek een demo / Aan de slag / Inloggen / Waarom voor Perk kiezen in plaats van BizAway? / Op zoek naar een nieuwe zakenreisbeheeroplossing die voldoet aan je bedrijfsbe…",
+     "url": "https://www.perk.com/nl/travelperk-vs-bizaway/"
+    },
+    {
+     "snippet": "…rançais / Nederlands / Italiano / Book a demo / Get started / Log in / Why choose Perk over Bizaway? / Looking for a new corporate travel management solution to meet your business n…",
+     "url": "https://www.perk.com/travelperk-vs-bizaway/"
+    }
+   ],
+   "id": "TW-BIZAWAY-NAMED",
+   "linked_claims": [],
+   "page_count": 4,
+   "pages_checked": 325,
+   "severity": "critical",
+   "status": "true-at-baseline"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "perk",
+   "description": "Competitor names Uniglobe (BizAway's Dutch acquisition): possible play for its clients",
+   "fired": false,
+   "hits": [],
+   "id": "TW-UNIGLOBE-NAMED",
+   "linked_claims": [],
+   "page_count": 0,
+   "pages_checked": 325,
+   "severity": "critical",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [
+    "PRK-BC-02"
+   ],
+   "competitor": "perk",
+   "description": "Perk publishes an achieved average response time (not a target)",
+   "fired": false,
+   "hits": [],
+   "id": "TW-ACHIEVED-AVERAGE",
+   "linked_claims": [
+    "PRK-SUP-02"
+   ],
+   "page_count": 0,
+   "pages_checked": 222,
+   "severity": "critical",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [
+    "NAV-BC-02",
+    "PRK-BC-02"
+   ],
+   "competitor": "perk",
+   "description": "Competitor claims in-house support agents (BizAway's differentiator)",
+   "fired": true,
+   "hits": [
+    {
+     "snippet": "…? Accepteer een offerte en leg de prijs vast. En voor het geval dat, staan onze in-house experts voor je klaar met ondersteuning. / Lees meer / Evenementen / Transparante uitgaven / Se…",
+     "url": "https://www.perk.com/nl/platform/events/"
+    },
+    {
+     "snippet": "…(including low-cost carriers), rail, hotels, serviced apartments, and more / 24/7 in-house support: fast, human help when trips change, whatever the time zone / Real-time control: …",
+     "url": "https://www.perk.com/perk-vs-concur/"
+    },
+    {
+     "snippet": "… budget, Perk triumphs. / Top-notch customer support / Perk provides rapid customer support from an in-house team, determined to go the extra mile when trips take an unexpected turn. / A boo…",
+     "url": "https://www.perk.com/perk-vs-corporate-traveler/"
+    },
+    {
+     "snippet": "…s & trains schedules.” / Perk wins with its highest-rated customer support / Perk’s in-house customer support team is on-hand every minute of the day to help your team overcome anything that may…",
+     "url": "https://www.perk.com/perk-vs-egencia/"
+    },
+    {
+     "snippet": "…t in your end-of-month invoice. / Access top-rated, 24/7 support with Perk / Perk’s in-house customer service team gives them 360° control over the care they have on hand for your travelers and …",
+     "url": "https://www.perk.com/perk-vs-fcm-travel/"
+    }
+   ],
+   "id": "TW-IN-HOUSE-SUPPORT",
+   "linked_claims": [
+    "NAV-SUP-01",
+    "PRK-SUP-01"
+   ],
+   "page_count": 10,
+   "pages_checked": 222,
+   "severity": "critical",
+   "status": "true-at-baseline"
+  },
+  {
+   "battlecard_lines": [
+    "NAV-BC-04",
+    "PRK-BC-02"
+   ],
+   "competitor": "perk",
+   "description": "Competitor claims support in Italian, Spanish or Dutch, or local-language support",
+   "fired": false,
+   "hits": [],
+   "id": "TW-LOCAL-LANGUAGE-SUPPORT",
+   "linked_claims": [
+    "NAV-MKT-01"
+   ],
+   "page_count": 0,
+   "pages_checked": 222,
+   "severity": "critical",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [
+    "PRK-BC-03"
+   ],
+   "competitor": "perk",
+   "description": "Perk moves to a fixed fee per booking or drops the subscription",
+   "fired": false,
+   "hits": [],
+   "id": "TW-FIXED-FEE",
+   "linked_claims": [
+    "PRK-PRC-01"
+   ],
+   "page_count": 0,
+   "pages_checked": 2,
+   "severity": "normal",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "perk",
+   "description": "Competitor campaigns to move companies off traditional or legacy travel agencies",
+   "fired": false,
+   "hits": [],
+   "id": "TW-LEGACY-AGENCY-SWITCH",
+   "linked_claims": [],
+   "page_count": 0,
+   "pages_checked": 222,
+   "severity": "normal",
+   "status": "quiet"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "perk",
+   "description": "Competitor targets SMEs in Spanish or Italian (pymes / PMI)",
+   "fired": true,
+   "hits": [
+    {
+     "snippet": "…tacadas principales / Amplio catálogo de viajes / Enfoque especial en la atención a pymes / Informes en tiempo real y facturación consolidada / Servicio de atención al clien…",
+     "url": "https://www.perk.com/es/perk-vs-concur/"
+    },
+    {
+     "snippet": "…segundos. / Características más destacadas: / Informes en tiempo real / Perfecta para pymes en rápido crecimiento / Un catálogo inmenso de viajes, que incluye aerolíneas de …",
+     "url": "https://www.perk.com/es/perk-vs-egencia/"
+    },
+    {
+     "snippet": "…plataforma para pequeñas y medianas empresas? / Perk es la solución perfecta para pymes. Es superfácil de configurar y poner en marcha. Hemos seleccionado cuidadosamen…",
+     "url": "https://www.perk.com/es/soluciones/"
+    },
+    {
+     "snippet": "…etivo de nuestro equipo de asistencia es de 15 segundos. / Gestión de viajes para pymes / cualquier empresa puede beneficiarse de los viajes de negocios, da igual su tam…",
+     "url": "https://www.perk.com/es/soluciones/consultoria-gestion-viajes/"
+    },
+    {
+     "snippet": "…sa reservan sus viajes fácil y rápidamente. / Servicios de gestión de viajes para pymes / ¿Por qué Perk es la herramienta de gestión de viajes más adecuada para tu peque…",
+     "url": "https://www.perk.com/es/soluciones/gestion-viajes-pyme/"
+    }
+   ],
+   "id": "TW-SME-SPAIN-ITALY",
+   "linked_claims": [],
+   "page_count": 10,
+   "pages_checked": 106,
+   "severity": "normal",
+   "status": "true-at-baseline"
+  },
+  {
+   "battlecard_lines": [],
+   "competitor": "perk",
+   "description": "Competitor claims B Corp certification (BizAway has held it since 2022)",
+   "fired": false,
+   "hits": [],
+   "id": "TW-B-CORP",
+   "linked_claims": [
+    "BIZ-CMP-01"
+   ],
+   "page_count": 0,
+   "pages_checked": 172,
+   "severity": "normal",
+   "status": "quiet"
+  }
+ ]
+}

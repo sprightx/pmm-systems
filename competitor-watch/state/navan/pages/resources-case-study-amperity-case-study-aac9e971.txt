@@ -1,0 +1,75 @@
+Log In
+Log InLog In
+Amperity
+3 minute read
+Amperity Reduces Admin Work with Navan’s Unified T&E Solution
+Results
+90%
+CSAT
+40%
+less time spent reviewing expenses
+22%
+savings on flights
+Region
+NORAM: North America
+Headquarters
+Seattle, Washington
+Industry
+Tech
+Products Used
+Navan Business Travel
+Navan Expense
+Navan Travel Payments
+Previous Solutions
+SAP Concur, Expensify
+Get the PDF Copy
+Headquartered in Seattle, Washington, Amperity is a leading customer data platform that helps enterprises unify, analyze, and activate their customer data. As the company continues to grow, employee travel plays a critical role in supporting sales, customer engagement, and internal collaboration.
+Michael Corazzini, senior procurement manager at Amperity, oversees travel and expense operations in partnership with the accounting team, ensuring company spend is efficient, visible, and easy to manage.
+Before Navan
+Before adopting Navan, Amperity relied on Concur for travel bookings and Expensify for expense management. Managing two separate systems created friction for both employees and administrators.
+The user experience in both platforms was challenging — booking travel in Concur and submitting expenses in Expensify felt cumbersome and outdated. At the same time, Corazzini’s team faced operational hurdles behind the scenes.
+“From an administrative standpoint, it was hard to quickly change policies. There wasn’t much flexibility,” Corazzini explained. Reporting was another major gap. The team lacked robust dashboards and struggled to get a complete, real-time picture of travel spend.
+The disconnected workflows made policy enforcement inconsistent and limited Amperity’s ability to proactively monitor spend. Reporting was manual, reconciliation was time-consuming, and as the company scaled, the process became increasingly difficult to manage.
+“
+Navan gave us one place to manage travel and expenses without sacrificing visibility or policy enforcement.
+Michael Corazzini
+Senior Procurement Manager
+Why Navan
+Amperity chose Navan to simplify travel and expense management by bringing everything into one connected platform. For Corazzini and his team, Navan’s combination of ease of use and financial control stood out.
+“Navan gave us one place to manage travel and expenses without sacrificing visibility or policy enforcement,” said Corazzini. “It was intuitive for employees, but still gave our teams the guardrails and insights we needed.”
+By centralizing travel and expense data, Amperity reduced manual work, improved compliance, and delivered a smoother booking and submission experience for employees — all while strengthening oversight of company spend.
+Results with Navan
+Since implementing Navan, Amperity has transformed how teams plan and manage travel at scale.
+Each February, the company uses Navan to coordinate travel for its company-wide kickoff. Employees can book flights and hotels within policy through a single, centralized platform, making large-scale travel coordination significantly easier than it had been prior to Navan.
+Navan’s reporting capabilities have also given Corazzini and his team deeper, more actionable insight into travel spend.
+“Navan’s reporting capabilities are super-beneficial,” Corazzini shared. “I can see what’s being spent within policy and can even get a breakdown by carriers, hotels, and more. It really helps our finance leaders who handle budgeting.”
+On the expense management side, automation has delivered meaningful efficiency gains. Thanks to features like auto-approvals and built-in policy enforcement, Corazzini says the Amperity finance team spends around 40% less time reviewing expenses with Navan than with Expensify. The extra bandwidth enables them to focus on higher-value financial planning and analysis.
+“
+The ease of use of the platform, the visibility into spend, and the ability to find competitive pricing have made a real difference for our team.
+Michael Corazzini
+Senior Procurement Manager
+Future with Navan
+By replacing Concur and Expensify with Navan, Amperity consolidated its travel and expense program into one seamless solution — improving visibility, reducing manual work, and enhancing the employee experience.
+“We look forward to continuing our partnership with Navan,” Corazzini said. “The ease of use of the platform, the visibility into spend, and the ability to find competitive pricing have made a real difference for our team.”
+With Navan, Amperity now has a travel and expense solution built to support its growth today — and scale alongside the business in the future.
+Challenges Before Navan:
+Limited ability to customize policies
+Cumbersome user experience
+Inefficient reporting and dashboards
+Results with Navan:
+Consolidated travel and expenses into one unified platform
+More intuitive experience for employees
+Actionable reporting
+See how Navan can help your company
+Request a Demo
+Share this article
+More content you might like
+Case Study
+Euronet Worldwide brings travel into view across a global business
+Case Study
+Snap drives fast adoption with Navan
+Case Study
+Okta simplifies new-hire onboarding with Navan Travel Payments
+See where Navan
+will take your company
+Get started

@@ -1,0 +1,140 @@
+# Competitor registry: which sites to read and how.
+#
+# Scope choice: English plus the locales of BizAway's markets (Spain, Italy,
+# Netherlands/Benelux). Other locales are excluded to keep the crawl small;
+# a competitor *launching* one of BizAway's locales is a watched URL instead.
+#
+# Paths in include/exclude/page_types are Python regexes matched against the
+# URL path. Page types are tried in order; first match wins.
+
+[defaults]
+user_agent = "competitor-watch/0.1 (public-page research crawler; respects robots.txt; +https://github.com/sprightx/pmm-systems)"
+delay_seconds = 1.5   # per host
+max_pages = 1500      # per site per run
+min_chars = 200       # below this an extract is flagged as short
+# Only these page types are read (hubs, seeds and watched URLs are always read).
+# Sales-relevant pages only: capabilities, service levels, pricing, docs,
+# solutions, case studies, security/compliance, plus comparison pages.
+crawl_types = ["home", "pricing", "product", "solutions", "support", "compliance",
+               "case_study", "docs", "comparison"]
+noise_lines = [
+  '^(©|Copyright)\s*(©\s*)?\d{4}',
+  '^© ?\d{4}',
+]
+page_types = [
+  { type = "blog",       pattern = '(?i)(/blog/|/\d{4}/\d{2}/)' },
+  { type = "comparison", pattern = '(?i)(-vs-|/vs/|/compare(/|$)|alternative|comparativa|confronto)' },
+  { type = "pricing",    pattern = '(?i)/(pricing|precios|prezzi|tariffe|plans|planes|piani|prijzen)(/|$)' },
+  { type = "case_study", pattern = '(?i)/(case-stud(y|ies)|customer-stories|customers|clients|casos-de-exito|casi-di-successo|clienti|klanten)(/|$)' },
+  { type = "compliance", pattern = '(?i)/(security|compliance|compliance-center|trust|seguridad|sicurezza|gdpr|sustainability)(/|$)' },
+  { type = "support",    pattern = '(?i)(travel-support|corporate-travel-support|corporate-travel-assistance|global-operations-and-service-team|/support(/|$)|/soporte|/assistenza|/help-center)' },
+  { type = "product",    pattern = '(?i)/(product|products|productos|prodotti|producten|platform|plataforma|piattaforma|travel-solutions|spend-solutions|travel-and-spend-platform|global-travel-api|bizzy\w*)(/|$)' },
+  { type = "solutions",  pattern = '(?i)/(solutions?|soluciones|soluzioni|oplossingen|solutions-overview)(/|$)' },
+  { type = "partner",    pattern = '(?i)(/partners?(/|$)|/partnership/|/integrations?(/|$)|-integration$|/marketplace)' },
+  { type = "press",      pattern = '(?i)/(press|press-release|media|newsroom|news|prensa|stampa)(/|$)' },
+  { type = "about",      pattern = '(?i)/(about|about-us|company|quienes-somos|chi-siamo|over-ons|leadership|global|global-operations-and-service-team)(/|$)' },
+  { type = "careers",    pattern = '(?i)/(careers?|careers-sales|empleo|jobs|lavora-con-noi|vacatures|candidate-resources|recursos-para-candidatos)(/|$)' },
+  { type = "legal",      pattern = '(?i)/(legal|terms(-of-use)?|privacy|cookies?|condiciones|termini|aviso-legal)(/|$)' },
+  { type = "resources",  pattern = '(?i)/(resources|recursos|risorse|guides?|ebooks?|reports?|templates|webinars?|events?|calculators?|research)(/|$)' },
+]
+
+[competitors.bizaway]
+name = "BizAway"
+role = "self"   # our own site: read for claims governance, not as a competitor
+base = "https://www.bizaway.com/en"
+hosts = ["www.bizaway.com", "bizaway.com"]
+home_paths = ["/en", "/es", "/it", "/nl"]
+include = ['^/(en|es|it|nl)(/|$)']
+exclude = ['(?i)thank-?you', '(?i)richiesta-demo', '(?i)/demo-request']
+hubs = [
+  "https://www.bizaway.com/en",
+  "https://www.bizaway.com/es",
+  "https://www.bizaway.com/it",
+  "https://www.bizaway.com/nl",
+]
+# Help centre and docs are JavaScript apps: seeded so the report records that
+# they can't be read without a browser.
+docs_hosts = { "help.bizaway.com" = '.*', "docs.bizaway.com" = '.*' }
+seed_urls = ["https://help.bizaway.com/", "https://docs.bizaway.com/"]
+watch_urls = []
+
+[competitors.navan]
+name = "Navan"
+role = "competitor"
+base = "https://navan.com/"
+hosts = ["navan.com", "www.navan.com"]
+home_paths = ["/", "/es"]
+exclude = [
+  '^/(de|fr|uk|en-gb|de-de|fr-fr|en-ca|en-au)(/|$)',
+  '^/hotel-choices/',
+  '^/resources/glossary/',
+  '^/get-started',
+  '^/tripactions-',
+  '(?i)thank-?you',
+]
+exclude_sitemaps = ['hotel-choices-sitemap', 'glossary-sitemap']
+hubs = [
+  "https://navan.com/",
+  "https://navan.com/es",
+]
+# Developer docs: robots.txt disallows all crawling (checked 6 Dec 2026).
+# Seeded so the report records that, rather than silently skipping them.
+docs_hosts = { "docs.navan.com" = '.*', "developer.navan.com" = '.*' }
+# navan.com/nl already exists (an English-language landing page, seen 6 Dec 2026),
+# so it's a seed, not a watched URL. An Italian site would be market entry.
+seed_urls = ["https://navan.com/nl", "https://docs.navan.com/", "https://developer.navan.com/"]
+watch_urls = ["https://navan.com/it"]
+
+[competitors.perk]
+name = "Perk"
+role = "competitor"
+base = "https://www.perk.com/"
+hosts = ["www.perk.com", "perk.com"]
+home_paths = ["/", "/es", "/it", "/nl"]
+exclude = [
+  '^/(en-us|en-ca|uk|de|de-ch|fr)(/|$)',
+  '(?i)thank-you',
+  '^/us-waitlist',
+  '/search/',
+  '^/(es|it|nl)/(case-studies|clienti|klanten)(/|$)',  # case studies: English only
+]
+exclude_sitemaps = ['^/(en-ca|uk|de|de-ch|fr)/']
+hubs = [
+  "https://www.perk.com/",
+  "https://www.perk.com/es/",
+  "https://www.perk.com/it/",
+  "https://www.perk.com/nl/",
+]
+# Docs are a fixed, reviewed list (seeds only; '(?!)' means nothing else on
+# these hosts is ever discovered): help-centre articles on support and
+# disruption handling, and the main Perk MCP articles. 712 English help-centre
+# articles exist; most are booking how-tos and are deliberately not read.
+docs_hosts = { "support.perk.com" = '(?!)', "developers.perk.com" = '(?!)' }
+seed_urls = [
+  # Getting help: support model
+  "https://support.perk.com/hc/en-us/articles/21925996847900-Contact-us",
+  "https://support.perk.com/hc/en-us/articles/21926032065692-Submit-a-complaint-to-Perk",
+  "https://support.perk.com/hc/en-us/articles/21926034538780-Filing-a-personal-complaint",
+  "https://support.perk.com/hc/en-us/articles/27403498690588-Use-the-Support-Center-to-view-and-reply-to-your-support-tickets",
+  "https://support.perk.com/hc/en-us/articles/25691582015004-Data-processing-security-certifications-and-data-retention-policy-for-Perk",
+  # Managing existing travel: disruption handling
+  "https://support.perk.com/hc/en-us/articles/21926007838364-Manage-canceled-flights",
+  "https://support.perk.com/hc/en-us/articles/23533993107612-Manage-delayed-flights",
+  "https://support.perk.com/hc/en-us/articles/23557599807388-Managing-missed-flights-and-connections",
+  "https://support.perk.com/hc/en-us/articles/23582552985116-Manage-canceled-trains-and-hotels",
+  "https://support.perk.com/hc/en-us/articles/29424945884444-Track-travel-disruptions-in-real-time",
+  "https://support.perk.com/hc/en-us/articles/21926011340828-Change-or-cancel-a-trip",
+  "https://support.perk.com/hc/en-us/articles/21926031981468-Request-a-refund-for-a-trip",
+  # Perk MCP: help centre section
+  "https://support.perk.com/hc/en-us/articles/28593327231900-About-the-Perk-MCP",
+  "https://support.perk.com/hc/en-us/articles/28613855811228-Connect-your-AI-assistant-to-Perk",
+  "https://support.perk.com/hc/en-us/articles/28614071528604-What-you-can-do-with-Perk-MCP",
+  "https://support.perk.com/hc/en-us/articles/28614970778268-Ask-Perk-your-first-question-with-your-AI-assistant",
+  "https://support.perk.com/hc/en-us/articles/28615182224412-Troubleshoot-Perk-MCP-issues",
+  "https://support.perk.com/hc/en-us/articles/30816291830044-Perk-MCP-security-and-privacy",
+  # Perk MCP: developer docs
+  "https://developers.perk.com/docs/perk-mcp",
+  "https://developers.perk.com/docs/perk-mcp-tools-reference",
+  "https://developers.perk.com/docs/perk-mcp-security-and-data-handling",
+]
+watch_urls = []

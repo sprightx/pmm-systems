@@ -1,0 +1,126 @@
+Solutions
+Product
+PricingClients
+Company
+Login
+Book a demo
+Login
+Book a demo
+Choose the plan that
+best suits your company
+Only pay when you travel.
+No subscriptions, no hidden fees, just a flexible pricing model designed to give you full control over costs while supporting even the most complex travel operations.
+Always included
+No matter the plan
+Pay-per-booking model, no subscription fees
+Access to the full travel booking platform
+Transparent pricing with no hidden costs
+Ongoing platform updates and improvements
+Dedicated multilingual support
+Secure and compliant infrastructure
+See full feature list
+Travel with peace of mind!
+Advanced
+Most popular
+Only a fixed fee
+/ booking
+Best for:
+Growing companies that need more control and efficiency
+Supplier agreements management
+Custom fields management
+Implementation of travel policy and approval workflows
+Availability of different payment systems
+Travel risk management (ISOS and Crisis 24)
+Book a demo
+Enterprise
+Let's talk!
+Best for:
+Organizations managing complex, multi-entity travel operations
+Get an entirely customised plan to fit your company
+Integrate with existing finance and HR systems
+Access dedicated support and tailored solutions
+Get your quote
+Full feature list
+Advanced
+Enterprise
+Booking
+TED hours
+Working days: from Monday to Friday
+TED is our local in-house human support service for all kinds of bookings, and platform assistance.
+The TED services are available based on the TED service plans of your account.
+Emergency Service
+Available 24/7
+Channels
+Enterprise Standard API
+With BizAway's API system, you can create native integrations with your ERP, HCM, and other systems. Please note that any integration will come with an additional cost.
+VIP service
+A personalized travel experience with dedicated communication channels and Travel Experts who anticipate your needs and provide comprehensive support throughout your journey.
+Extended out of hours TED
+Support for non-emergency travel requests outside Advance TED operating hours, when included in your plan. Additional charges may apply depending on your company’s agreement.
+Direct agreements acceptance
+Accommodations
+Custom rates
+Pay at hotel
+BizzyFlex
+Trains
+Carnet Trenitalia
+With BizAway's API system, you can create native integrations with your ERP, HCM, and other systems. Please note that any integration will come with an additional cost.
+BizzyFlex
+Flights
+NDC fares
+NDC (New Distribution Capability) fares are exclusive rates offered by airlines on their own website and not universally accessible by all booking systems. BizAway allows you to access this exclusive global inventory.
+Full GDS Inventory
+All Low-Cost Carriers
+Pay at the Airline
+Flights intermediate fares
+International SOS
+Crisis 24
+BizzyFlex
+Car Rentals
+Prepaid Public Fares
+Voucher Full credit
+Full-Credit rates provide several advantages to the company, including exclusive fare and not having to leave a credit card as a guarantee when picking up the vehicle.
+The inclusion of Full Credit rates can be requested by offering specific contractual guarantees.
+BizzyFlex
+General
+Personal bookings
+BizzyFlex Always On
+Deferred payment (SEPA SDD domiciliation)
+PayPal payment method
+Credit cards
+Personal credit cards
+AMEX BTA
+Centralized payment system that allows for proper expense reconciliation.
+Airplus Company Account
+Centralized payment system that allows for proper expense reconciliation.
+Single Sign-On (SSO)
+Advanced HRMS integrations
+ERP integrations
+Unlimited legal entities
+Roles and permissions
+Custom roles allow for configurable access to limit the visibility of certain sections of the platform to specific users. For example, creating a &quot;Accounting&quot; role with access to only invoices.
+Company policies
+Custom fields
+Custom fields are fields that can be configured independently, allowing for accurate tracking of bookings and detailed reporting, such as cost centers, projects, order numbers, etc.
+Consolidated periodical invoice
+Invoice reports
+Travel policy management
+Advanced approval workflows
+Duty of care
+Travel risk management
+Travel Risk Management is a system developed in collaboration with Riskline, which allows real-time control of country risk globally (both during booking and while traveling). In addition, it is possible to view the location of travelers on a dynamic map based on travel data.
+Real time reporting
+Advanced reporting
+AI Features
+AI Assistant
+MCP connector
+Working days 8 am - 10 pm
+Phone, Chat
+Paid service
+With guarantee
+Custom
+Phone, Chat, Whatsapp
+Pro
+Ready to book a demo?
+An all-in-one solution to book and manage your business trips with just one click — and save time for the things that matter.
+Book a demo

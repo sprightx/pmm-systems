@@ -1,0 +1,87 @@
+¿Estás en el lugar correcto? Elige tu idioma para ver contenido específico para tu ubicación.
+Español
+English
+English (CA)
+English (UK)
+Deutsch (DE)
+Deutsch (CH)
+Español
+Français
+Nederlands
+Italiano
+Siguiente
+English
+English (CA)
+English (UK)
+Deutsch (DE)
+Deutsch (CH)
+Español
+Français
+Nederlands
+Italiano
+Prenota una demo
+Inizia qui
+Accedi
+La tua sicurezza viene prima di tutto
+Le aziende si fidano di noi perché ci impegniamo costantemente nella protezione dei loro dati.
+Sicurezza delle applicazioni
+Crittografia dei dati a riposo
+Crittografia dei dati durante il transito
+Scansione frequente delle vulnerabilità
+Test di penetrazione semestrale
+Programma bug bounty
+Rilevamento avanzato delle minacce tramite AWS GuardDuty
+Supporto SSO basato su SAML
+E altro ancora...
+Crittografia dei dati a riposo
+Crittografia dei dati durante il transito
+Scansione frequente delle vulnerabilità
+Test di penetrazione semestrale
+Programma bug bounty
+Rilevamento avanzato delle minacce tramite AWS GuardDuty
+Supporto SSO basato su SAML
+E altro ancora...
+Crittografia dei dati a riposo
+Crittografia dei dati durante il transito
+Scansione frequente delle vulnerabilità
+Test di penetrazione semestrale
+Programma bug bounty
+Rilevamento avanzato delle minacce tramite AWS GuardDuty
+Supporto SSO basato su SAML
+E altro ancora...
+Crittografia dei dati a riposo
+Crittografia dei dati durante il transito
+Scansione frequente delle vulnerabilità
+Test di penetrazione semestrale
+Programma bug bounty
+Rilevamento avanzato delle minacce tramite AWS GuardDuty
+Supporto SSO basato su SAML
+E altro ancora...
+Sicurezza organizzativa
+Le nostre misure di sicurezza vanno ben oltre la semplice protezione delle nostre applicazioni. Disponiamo di diverse misure di sicurezza in tutta l'azienda, sviluppate secondo le migliori pratiche e personalizzate per l'ambiente di Perk. Consulta il nostro Centro di fiducia per la sicurezza e la privacy di Perk per informazioni più dettagliate.
+Centro fiduciario
+Squadra
+Disponiamo di un team di sicurezza dedicato, impegnato a proteggere la nostra attività e i nostri clienti. Oltre a investire in formazione specialistica, siamo anche membri istituzionali del Chartered Institute of Information Security (CIIS), per garantire che il nostro team sviluppi costantemente competenze e conoscenze.
+Politiche di sicurezza e buone pratiche
+Manteniamo una serie di policy, tra cui una Policy sulla Sicurezza delle Informazioni, come parte del nostro Sistema di Gestione della Sicurezza delle Informazioni (ISMS). Queste policy sono allineate alle migliori pratiche globali riconosciute in materia di sicurezza delle informazioni, come ISO 27001, SOC Tipo 2 e Cyber Essentials, e forniscono una direzione strategica per il mantenimento del nostro ISMS.
+Sicurezza del centro dati
+Il nostro servizio è ospitato nel data center AWS in Irlanda. AWS è certificato ISO 27001 e SOC2, offre un'altissima disponibilità ed è progettato e gestito con particolare attenzione a resilienza, continuità e disaster recovery.
+Programma di sensibilizzazione dei dipendenti
+Crediamo nel miglioramento dei comportamenti, non solo nel sottoporci a una verifica di conformità con una formazione online annuale. Per questo motivo, forniamo corsi di formazione interni, specifici per ruolo, a tutti i dipendenti, ai nuovi assunti e ai collaboratori esterni.Utilizziamo anche simulazioni di phishing, poster di sensibilizzazione personalizzati, eventi in stile "Cattura la bandiera" e altro ancora.
+Controllo degli accessi
+In Perk implementiamo un controllo degli accessi basato sui ruoli. Ciò significa che solo un numero limitato di dipendenti ha accesso ai tuoi dati, in base al ruolo ricoperto.
+Continuità aziendale
+Sia i nostri servizi applicativi che quelli di supporto adottano una serie di misure volte a garantire la fornitura di un servizio ad alta disponibilità.
+Fornitori terzi
+Eseguiamo un audit di sicurezza approfondito e una successiva valutazione dei rischi su tutti i fornitori che ospiteranno dati aziendali o dei clienti riservati. Utilizziamo inoltre un monitoraggio continuo della sicurezza per tenere traccia dei nostri fornitori.
+Sicurezza tecnica
+Come prevedibile, disponiamo di un'ampia gamma di misure di sicurezza tecnica, che vanno dall'Endpoint Detection & Response (EDR) avanzato alla sicurezza e al monitoraggio del cloud.
+Sicurezza fisica
+Tutti i nostri uffici sono protetti da una serie di misure, tra cui guardie di sicurezza 24 ore su 24, 7 giorni su 7 e videosorveglianza.
+Protezione dei dati e GDPR
+Disponiamo di un programma di conformità completo. Per una panoramica delle nostre misure di protezione dei dati.
+Certificazioni
+Attualmente possediamo le seguenti certificazioni:
+Vuoi personalizzare il tuo piano?
+Nessun problema. Consulta il nostro Centro Fiducia e Sicurezza di Perk o invia le tue domande al tuo rappresentante commerciale Perk: ti aiuteremo con ulteriore documentazione disponibile sotto NDA.
+Centro fiduciarioCentro fiduciario

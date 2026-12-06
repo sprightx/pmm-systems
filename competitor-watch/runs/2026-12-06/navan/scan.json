@@ -1,0 +1,686 @@
+{
+ "baseline": true,
+ "changes": {
+  "added": [
+   {
+    "type": "home",
+    "url": "https://navan.com/",
+    "via": "seed"
+   },
+   {
+    "type": "home",
+    "url": "https://navan.com/es",
+    "via": "seed"
+   },
+   {
+    "type": "pricing",
+    "url": "https://navan.com/pricing",
+    "via": "seed"
+   },
+   {
+    "type": "product",
+    "url": "https://navan.com/product/navan-edge",
+    "via": "seed"
+   },
+   {
+    "type": "support",
+    "url": "https://navan.com/travel-support",
+    "via": "seed"
+   },
+   {
+    "type": "compliance",
+    "url": "https://navan.com/security",
+    "via": "seed"
+   },
+   {
+    "type": "other",
+    "url": "https://navan.com/nl",
+    "via": "seed"
+   },
+   {
+    "type": "comparison",
+    "url": "https://navan.com/resources/compare",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://navan.com/es/productos/gestion-de-gastos",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://navan.com/es/productos/reuniones-y-eventos",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://navan.com/es/productos/viajes-de-negocios",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://navan.com/product/business-travel",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://navan.com/product/expense-management",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://navan.com/product/meetings-and-events",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://navan.com/product/payments",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/es/soluciones/grandes-empresas",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/es/soluciones/pymes",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/solutions/accounting",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/solutions/delegates",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/solutions/enterprise",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/solutions/finance",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/solutions/mid-market",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/solutions/procurement",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/solutions/small-business",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/solutions/travel-managers",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://navan.com/solutions/travelers",
+    "via": "link"
+   },
+   {
+    "type": "support",
+    "url": "https://navan.com/global-operations-and-service-team",
+    "via": "sitemap"
+   },
+   {
+    "type": "compliance",
+    "url": "https://navan.com/es/security",
+    "via": "sitemap"
+   },
+   {
+    "type": "compliance",
+    "url": "https://navan.com/resources/sustainability",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/1st-phorm",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/amperity-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/anaplan-bets-on-future-with-navan-and-wins",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/apptegy-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/box-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/campus-life-and-style",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/canva-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/canva-case-study-1",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/carta-excels-by-leveraging-all-in-one-travel-expense-solution",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-1e",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-adient",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-aircall",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-amobee",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-ancestry",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-apco-worldwide",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-article-student-living",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-asana",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-benchsci",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-branch",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-bystronic",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-dywidag",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-fever-tree",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-flock-safety",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-fusion-consulting",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-gamestop",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-hellofresh",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-hertha-bsc",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-leapwork",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-letgo",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-lgc",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-lime",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-literati",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-luck-grove",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-obsess",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-path-robotics",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-patreon",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-payfit",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-paysafe",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-pluralsight",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-relayr",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-seismic",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-shop-apotheke",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-solina",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-sono-bello",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-soundcloud",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-sumup",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-surveymonkey",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-tinuiti",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-tronox",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-united-e-and-c",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-vaynermedia",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-veterinary-emergency-group",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-zoom",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/case-study-zoom-travel",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/cognite",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/commify",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/connectwise-finds-scalable-unified-travel-and-expense-t-and-e-solution-in-navan",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/cornerstone-caregiving",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/csc-serviceworks",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/deputy-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/doximity",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/duolingo-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/entertainment-technology-partners",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/epicor",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/gipper-small-business-wins",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/huel",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/informa-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/inspira-and-enthuse",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/iterable",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/lime-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/lyft-navan-expense",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/modern-treasury",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/muck-rack-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/navan-helps-spikeball-upgrade-its-expense-game",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/nilfisk-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/nulo-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/penn-group-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/pennymac",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/persona",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/procore-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/quickbase-saves-time-and-money-with-navan",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/rapha",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/replatforming-global-travel",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/scorpion-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/standish-management-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/straumann-usa",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/trubridge",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/twilio-finds-data-and-insights-it-needs-to-scale",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/zebra-case-study",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/zoom-communications",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://navan.com/resources/case-study/zuora",
+    "via": "sitemap"
+   }
+  ],
+  "changed": [],
+  "meta_changed": [],
+  "not_fetched": [],
+  "removed": [],
+  "resolved": [],
+  "unchanged": 0
+ },
+ "competitor": "navan",
+ "health": {
+  "blocked": false,
+  "by_host": {
+   "developer.navan.com": {
+    "errors": 0,
+    "read": 0,
+    "robots_skipped": 1,
+    "short": 0
+   },
+   "docs.navan.com": {
+    "errors": 0,
+    "read": 0,
+    "robots_skipped": 1,
+    "short": 0
+   },
+   "navan.com": {
+    "errors": 4,
+    "read": 121,
+    "robots_skipped": 0,
+    "short": 0
+   }
+  },
+  "docs_hosts": [
+   "developer.navan.com",
+   "docs.navan.com"
+  ],
+  "errors": 0,
+  "fetched": 125,
+  "finished": "2026-12-06T20:19:55+00:00",
+  "home_status": 200,
+  "ok_pages": 121,
+  "over_cap": 0,
+  "reasons": [],
+  "requests": 138,
+  "robots_skipped": 2,
+  "robots_skipped_urls": [
+   "https://developer.navan.com/",
+   "https://docs.navan.com/"
+  ],
+  "robots_status": 200,
+  "robots_status_by_host": {
+   "developer.navan.com": 200,
+   "docs.navan.com": 200,
+   "navan.com": 200
+  },
+  "short_extracts": [],
+  "started": "2026-12-06T20:16:26+00:00"
+ },
+ "inventory": {
+  "case_study": 92,
+  "comparison": 1,
+  "compliance": 3,
+  "home": 2,
+  "other": 1,
+  "pricing": 1,
+  "product": 8,
+  "solutions": 11,
+  "support": 2
+ },
+ "name": "Navan",
+ "run_id": "2026-12-06",
+ "sitemap": {
+  "fallback_used": false,
+  "sitemap_files": 10,
+  "sitemap_urls": 1849
+ },
+ "state_written": true
+}

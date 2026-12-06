@@ -1,0 +1,138 @@
+# Tripwires: regexes taken from the battle cards' "breaks if" lines.
+# Evaluated by the gate on every page in state (case-insensitive by default).
+#
+#   severity = "critical"  first firing is T1 (goes to analysis, top of report)
+#   severity = "normal"    first firing is T2
+#   page_types             only check these page types (keeps blog noise out)
+#   url_pattern            only check paths matching this regex
+#
+# Rule from the article: prefer a pattern that misses a soft mention over one
+# that fires on noise. Tune here, never in code.
+
+[[tripwire]]
+id = "TW-BIZAWAY-NAMED"
+competitors = ["navan", "perk"]
+severity = "critical"
+description = "Competitor names BizAway on its own site (comparison page, ad copy, customer story)"
+pattern = '\bbiz\s?away\b'
+claims = []
+battlecard_lines = []
+
+[[tripwire]]
+id = "TW-UNIGLOBE-NAMED"
+competitors = ["navan", "perk"]
+severity = "critical"
+description = "Competitor names Uniglobe (BizAway's Dutch acquisition): possible play for its clients"
+pattern = '\buniglobe\b'
+claims = []
+battlecard_lines = []
+
+[[tripwire]]
+id = "TW-HUMAN-METRIC"
+competitors = ["navan"]
+severity = "critical"
+description = "Navan publishes a response-time figure for human support"
+pattern = '\b\d{1,3}[ -]?(seconds?|secs?)\b[^.\n]{0,60}\b(respon\w*|answer\w*|connect\w*|reach\w*|pick\w* up)\b|\b(response|answer|wait)\s+times?\b[^.\n]{0,40}\b\d{1,3}[ -]?(seconds?|secs?)\b'
+page_types = ["home", "support", "product", "pricing", "solutions", "comparison"]
+claims = ["NAV-SUP-04"]
+battlecard_lines = ["NAV-BC-05"]
+
+[[tripwire]]
+id = "TW-ACHIEVED-AVERAGE"
+competitors = ["perk"]
+severity = "critical"
+description = "Perk publishes an achieved average response time (not a target)"
+pattern = '\baverage\b[^.\n]{0,40}\b\d{1,3}[ -]?(seconds?|secs?)\b|\b\d{1,3}[ -]?(seconds?|secs?)\b[^.\n]{0,20}\bon average\b'
+page_types = ["home", "support", "product", "pricing", "solutions", "comparison"]
+claims = ["PRK-SUP-02"]
+battlecard_lines = ["PRK-BC-02"]
+
+[[tripwire]]
+id = "TW-IN-HOUSE-SUPPORT"
+competitors = ["navan", "perk"]
+severity = "critical"
+description = "Competitor claims in-house support agents (BizAway's differentiator)"
+pattern = '\bin-house\b[^.\n]{0,40}\b(support|agents?|team|experts?|specialists?)\b|\b(support|agents?|experts?|specialists?)\b[^.\n]{0,20}\bin-house\b'
+page_types = ["home", "support", "product", "pricing", "solutions", "comparison"]
+claims = ["NAV-SUP-01", "PRK-SUP-01"]
+battlecard_lines = ["NAV-BC-02", "PRK-BC-02"]
+
+[[tripwire]]
+id = "TW-LOCAL-LANGUAGE-SUPPORT"
+competitors = ["navan", "perk"]
+severity = "critical"
+description = "Competitor claims support in Italian, Spanish or Dutch, or local-language support"
+pattern = '\b(italian|spanish|dutch)[- ]speaking\b|\bsupport in (italian|spanish|dutch)\b|\blocal[- ]language (support|agents?|team)\b|\bassistenza in italiano\b|\bsoporte en (español|castellano)\b|\bondersteuning in het nederlands\b'
+page_types = ["home", "support", "product", "pricing", "solutions", "comparison"]
+claims = ["NAV-MKT-01"]
+battlecard_lines = ["NAV-BC-04", "PRK-BC-02"]
+
+[[tripwire]]
+id = "TW-NAVAN-ITALIAN-CONTENT"
+competitors = ["navan"]
+severity = "critical"
+description = "Navan publishes Italian-language content (market entry into Italy)"
+pattern = "\\b(viaggi d'affari|trasferte aziendali|note spese|gestione delle spese)\\b"
+claims = ["NAV-MKT-01"]
+battlecard_lines = ["NAV-BC-04"]
+
+[[tripwire]]
+id = "TW-FIXED-FEE"
+competitors = ["perk"]
+severity = "normal"
+description = "Perk moves to a fixed fee per booking or drops the subscription"
+pattern = '\bfixed fee\b|\bflat fee per (booking|trip)\b|\bno subscription\b'
+page_types = ["pricing"]
+claims = ["PRK-PRC-01"]
+battlecard_lines = ["PRK-BC-03"]
+
+[[tripwire]]
+id = "TW-EUR-PRICING"
+competitors = ["navan"]
+severity = "normal"
+description = "Navan publishes prices in euros"
+pattern = '€\s?\d|\d\s?€|\bEUR\s?\d'
+page_types = ["pricing"]
+claims = ["NAV-PRC-01"]
+battlecard_lines = []
+
+[[tripwire]]
+id = "TW-LEGACY-AGENCY-SWITCH"
+competitors = ["navan", "perk"]
+severity = "normal"
+description = "Competitor campaigns to move companies off traditional or legacy travel agencies"
+pattern = '\b(switch\w*|mov\w*|migrat\w*|transition\w*)\s+(away\s+)?from\s+(your\s+|a\s+|an\s+)?(traditional|legacy|old|offline)\b[^.\n]{0,25}\b(agenc\w*|TMCs?)\b'
+page_types = ["home", "support", "product", "pricing", "solutions", "comparison", "resources"]
+claims = []
+battlecard_lines = []
+
+[[tripwire]]
+id = "TW-SME-SPAIN-ITALY"
+competitors = ["navan", "perk"]
+severity = "normal"
+description = "Competitor targets SMEs in Spanish or Italian (pymes / PMI)"
+pattern = '\bpymes?\b|\bPMI\b'
+ignore_case = false
+url_pattern = '^/(es|it)(/|$)'
+claims = []
+battlecard_lines = []
+
+[[tripwire]]
+id = "TW-B-CORP"
+competitors = ["navan", "perk"]
+severity = "normal"
+description = "Competitor claims B Corp certification (BizAway has held it since 2022)"
+pattern = '\bB\s?Corp\b|\bcertified B Corporation\b'
+page_types = ["home", "about", "compliance", "press", "product", "solutions"]
+claims = ["BIZ-CMP-01"]
+battlecard_lines = []
+
+[[tripwire]]
+id = "TW-FLEX-CANCELLATION"
+competitors = ["navan"]
+severity = "normal"
+description = "Navan launches a flexible-cancellation product (compare BizzyFlex)"
+pattern = '\bflexible (cancellation|refunds?)\b|\bcancel for any reason\b|\brefundable (fare|booking) (add-on|option)\b'
+page_types = ["home", "product", "pricing", "solutions"]
+claims = ["BIZ-FLEX-01"]
+battlecard_lines = []

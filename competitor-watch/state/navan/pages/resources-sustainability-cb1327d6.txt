@@ -1,0 +1,81 @@
+Log In
+Log InLog In
+Travel Sustainably
+The all-in-one travel and expense solution that moves companies closer
+to sustainability goals
+Travel Sustainably
+The all-in-one travel and expense solution that moves companies closer
+to sustainability goals
+Navan’s Commitment to Sustainable Travel
+Understanding the environmental impact of travel is essential for modern businesses. Navan is dedicated to providing customers with a platform that educates, informs, and helps companies reach business travel environmental goals.
+Navan’s comprehensive suite of sustainability offerings — designed to track and measure carbon emissions — equips our customers with the tools to make informed decisions and comply with environmental regulations.
+In doing so, Navan aims to operate at the forefront of corporate travel sustainability.
+Get started
+Navan’s Sustainability Products and Features
+Companies of all sizes share carbon emission data with investors, board members, and the public. Partnering with Navan makes it easy to access the accurate and actionable insights necessary to understand a company’s travel CO2 emissions.
+Navan identifies three pillars to help customers achieve their sustainability goals:
+Track travel emissions using third-party-audited emission factor sets
+Manage avoidable carbon emissions
+Report progress and identify which travel sources produce the highest emissions
+With Navan’s sustainability features, organizations can track, measure, and manage travel-related carbon emissions:
+Carbon Emissions Calculator
+Customers can utilize three globally recognized carbon calculating methodologies to ensure data congruence: DEFRA, ICAO, and TREMOD. All sustainability data in the Navan platform can be exported via API to ensure complete data access.
+CO2 Dashboard
+Navan offers real-time visibility and actionable insights backed by exceptional data at a granular level, including passenger name, department, airport, booking or travel date, or region.
+Emissions Visibility Integrated Into Flight Shopping
+Travelers can see the carbon emissions associated with each flight option; tangible examples of environmental impact drive informed choices.
+Rail Alternative Pop-up
+Navan nudges travelers to consider rail routes instead of flights for journeys less than 650 kilometers / 400 miles.
+Individual Emissions Section
+Track your CO2 emissions, including distance traveled and cost per tonne of emissions generated.
+Navan Compensate
+Optimise and compensate for unavoidable emissions through access to quality carbon credits.
+Sustainability Partnerships
+Navan's sustainability strategy thrives on collaboration with companies that are global experts in the field
+Neste
+Navan and Neste support customers with access to sustainable aviation fuel — a pivotal technology for addressing and claiming Scope 3 emissions, which refer to any emissions generated from business travel.
+Neste Sustainable Aviation Fuel, derived from food waste and residual materials, decreases greenhouse gas emissions by up to 80% compared to fossil fuels.
+Learn more
+“Navan and Neste seek to revolutionize the industry by driving widespread adoption of sustainable aviation fuel as a key lever to reduce aviation-related emissions. Navan is an ideal partner to encourage business travelers to start including sustainable aviation fuel in their travel activities and take responsibility to reduce their aviation-related emissions.”
+Susanne Bouma
+Head of Customer Experience & Offering at Neste
+SQUAKE
+In partnership with SQUAKE, Navan offers a carbon compensation service that facilitates access to quality carbon credits through a meticulously crafted five-step process.
+Navan Compensate streamlines the otherwise inefficient and opaque process of engaging with multiple stakeholders and suppliers to compensate for emissions.
+Learn more
+“The partnership between Navan and SQUAKE enables customers to mitigate unavoidable emissions via high quality, certified carbon projects, such as Direct Air Capture, Biochar, or similar, with a strong focus on carbon removal.”
+Philipp von Lamezan
+CEO and co-founder of SQUAKE
+Taking Action
+Transparency is at the heart of our sustainability strategy. Along with our customers, Navan is learning how to manage the company's emissions without missing out on the magic of in-person connections.
+Navan’s independently verified analysis of our Fiscal Year 2025 greenhouse gas emissions underscores our commitment to continuous improvement and accountability of our environmental performance.
+Here are the steps Navan’s leaders are taking:
+United Nations Global Compact (UNGC)
+Navan signed the United Nations Global Compact (UNGC) in April 2024 and pledges to uphold the organization’s Ten Principles across human rights, labor, environment, and anti-corruption.
+Establish Environmental, Social, and Governance (ESG) Policy
+Introduce an ESG policy, which will serve as a guiding principle for conducting business aligned with our ethical, social, and environmental goals and values.
+Identify Risks
+Conduct materiality analysis and engage stakeholders to identify short- and long-term risks so we can better prioritize sustainability efforts and allocate resources.
+CO2 reduction strategy
+Outline a comprehensive CO2 reduction strategy aligned with scientific principles and informed by our most recent carbon footprint analysis, which have been audited against ISO 14064-3 standards.
+EcoVadis certification
+Achieved EcoVadis certification, a globally recognized standard for evaluating and improving sustainability performance across supply chains.
+Navan’s CO2 Emissions
+Navan's carbon emissions are calculated annually in accordance with the official guidelines set forth by the GHG Protocol. Our FY'26 footprint- which this year includes the emissions of our subsidiary company, Reed & Mackay- was independently verified against ISO 14064 standards and accounted for 32,335.24 tonnes of CO2e.
+Scope 1 (Direct emissions):
+1.1% of Navan's FY’26 global carbon footprint
+Main source: Boiler-generated heating in select office spaces
+Scope 2 (Indirect energy emissions):
+5.7% of Navan’s FY’26 global carbon footprint
+Main sources: Purchased electricity, purchased heating, and cooling equipment for all global office spaces
+Scope 3 (Other indirect emissions):
+93.2% of Navan’s FY’26 global carbon footprint
+Main sources: Purchased goods and services, employee commuting and homeworking, and business travel
+Given the majority of Navan's total footprint derived from Scope 3, this category will be the primary focus of our decarbonization efforts in 2027.
+Read on to find out more
+Blog
+Checklists for your first corporate managed travel program
+Guide
+Why NDC’s future in corporate travel is now
+Case Study
+How Lime Manages Global Corporate Travel with Navan

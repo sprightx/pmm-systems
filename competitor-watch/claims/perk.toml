@@ -1,0 +1,121 @@
+# Perk (formerly TravelPerk) claim store. Source of truth for the Perk column of matrix.md.
+# Seeded 6 Dec 2026 from public sources (company website, press). Every claim has
+# a source and an as-of date. `evidence` regexes are what the gate searches for
+# in the crawl; `counter` is the sales counter-message the claim supports;
+# `trigger` is what would break it.
+# Edit through `python -m watch apply` (or by hand + `validate` + `render`).
+
+competitor = "perk"
+name = "Perk"
+role = "competitor"
+
+[[claims]]
+id = "PRK-POS-01"
+section = "Positioning"
+claim = "Headline: \"Automate travel, expenses, and policies in one platform\". \"One policy layer, one data layer, one AI across travel, spend, and events\"."
+as_of = "2026-12-03"
+status = "current"
+source = "https://www.perk.com/"
+evidence = ["Automate travel, expenses,? and policies", "one data layer", "one AI across"]
+counter = "Perk sells automation across spend. BizAway sells a travel partner: technology plus in-house people when it matters."
+trigger = "Perk puts human service at the top of its homepage."
+
+[[claims]]
+id = "PRK-SUP-01"
+section = "Support model"
+claim = "Claims all support is in-house: \"Perk handles all customer support in-house\", with support hubs in Spain, the USA, the Philippines and Colombia; \"24/7, 7-star support from real humans\"; 24/7 support in Spanish on Spanish pages."
+as_of = "2026-12-06"
+status = "current"
+source = "https://www.perk.com/travel-solutions/business-travel-agency/"
+evidence = ["real humans", "7-star", "24/7 travel support"]
+counter = "Perk now says its support is in-house too, so don't contrast on 'in-house'. Don't compete on seconds either: Perk publishes a 15-second target and a 15-second average in a customer case study, and those aren't measured the same way as our 35 seconds to reach a specialist on the emergency line. Contrast on locality where it's true: BizAway has its own teams in Italy and Spain and, since the Uniglobe Alliance Travel acquisition in July 2026, in the Netherlands. Perk lists its support hubs in Spain, the USA, the Philippines and Colombia."
+trigger = "Perk claims in-house or local-language support."
+trigger_status = "fired 2026-12-06: TW-IN-HOUSE-SUPPORT true at baseline (F03)."
+
+[[claims]]
+id = "PRK-SUP-02"
+section = "Support proof"
+claim = "Publishes response targets: \"15-second target response time\" (agency page) and a \"1 minute\" target (assistance page)."
+as_of = "2026-12-03"
+status = "current"
+source = "https://www.perk.com/travel-solutions/business-travel-agency/"
+evidence = ["15[- ]second", "target response time", "1[- ]minute"]
+counter = "Perk publishes a target. BizAway publishes an achieved average (35 seconds to a specialist on the emergency line). Ask which one is measured."
+trigger = "Perk publishes an achieved average rather than a target, or a target below 35 seconds for the emergency line."
+
+[[claims]]
+id = "PRK-SUP-03"
+section = "Support model"
+claim = "Support level is tiered by plan: free Starter talks to the \"core team\"; paid plans get a \"senior team\" and an account manager."
+as_of = "2026-12-03"
+status = "current"
+source = "https://www.perk.com/pricing/"
+evidence = ["senior team", "core team", "account manager"]
+counter = "At Perk, senior support and an account manager depend on the plan. Every BizAway client gets a dedicated account manager."
+trigger = "Perk gives every plan an account manager."
+
+[[claims]]
+id = "PRK-PRC-01"
+section = "Pricing model"
+claim = "Travel plans: Starter $0 platform fee plus 5% per booking; Premium $99 and Pro $299 a month plus 3% per booking; booking fees have minimum and maximum thresholds. A Travel and Spend bundle is priced per active user (from $6 a month) plus 3% per booking."
+as_of = "2026-12-06"
+status = "current"
+source = "https://www.perk.com/pricing/"
+evidence = ["\\b5%", "\\b3%", "\\$99", "\\$299"]
+counter = "Perk charges a percentage of every booking on top of a subscription for paid tiers. BizAway charges a fixed fee per booking with no subscription."
+trigger = "Perk moves to a fixed fee per booking or drops the subscription."
+
+[[claims]]
+id = "PRK-AI-01"
+section = "AI role"
+claim = "Disruptions: travelers are \"automatically re-booked or re-routed\"."
+as_of = "2026-12-03"
+status = "current"
+source = "https://www.perk.com/"
+evidence = ["automatically re-?booked", "re-?routed"]
+counter = ""
+trigger = ""
+
+[[claims]]
+id = "PRK-FLEX-01"
+section = "Flexible cancellation"
+claim = "FlexiTravel (also called FlexiPerk on some pages): cancel any trip and get 80% back, \"guaranteed\" (pricing page). The product page says refunds are used on future trips (platform credit)."
+as_of = "2026-12-06"
+status = "current"
+source = "https://www.perk.com/travel-solutions/flexitravel/"
+evidence = ["FlexiTravel", "refund", "cancel"]
+counter = ""
+trigger = ""
+
+[[claims]]
+id = "PRK-MKT-01"
+section = "Markets and localisation"
+claim = "Renamed from TravelPerk to Perk on 4 Nov 2025. Headquarters now Boston and London (founded in Barcelona). Localised sites in Spanish, Italian and Dutch."
+as_of = "2026-12-03"
+status = "current"
+source = "https://www.perk.com/uk/press-release/travelperk-rebrands-to-perk-the-intelligent-platform-powering-real-work/"
+evidence = ["Boston", "London", "TravelPerk"]
+counter = ""
+trigger = ""
+
+[[claims]]
+id = "PRK-MKT-02"
+section = "Scale and proof"
+claim = "10,000+ companies; 5th largest travel management company in Europe by 2025 gross sales (about €2bn), per BTN Europe 2026."
+as_of = "2026-12-03"
+status = "current"
+source = "https://www.perk.com/"
+evidence = ["10,000\\+", "10\\.000\\+", "10k\\+"]
+counter = ""
+trigger = ""
+
+[[claims]]
+id = "PRK-CMP-01"
+section = "Compliance"
+claim = "Compliance Center: ISO 27001, ISO 9001 and ISO 14001 certified, GDPR compliant; Spanish and Italian platform pages cite PCI-DSS audits. The SOC 2 mention on the security page refers to AWS hosting, not Perk."
+as_of = "2026-12-06"
+status = "current"
+source = "https://www.perk.com/compliance-center/"
+evidence = ["SOC\\s?2", "ISO[\\s/-]?(IEC\\s?)?27001", "PCI[\\s-]?DSS", "\\bGDPR\\b"]
+counter = ""
+trigger = ""

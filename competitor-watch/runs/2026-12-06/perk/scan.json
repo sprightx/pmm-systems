@@ -1,0 +1,1706 @@
+{
+ "baseline": true,
+ "changes": {
+  "added": [
+   {
+    "type": "home",
+    "url": "https://www.perk.com/",
+    "via": "seed"
+   },
+   {
+    "type": "pricing",
+    "url": "https://www.perk.com/pricing/",
+    "via": "seed"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/business-travel-agency/",
+    "via": "seed"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/flexitravel/",
+    "via": "seed"
+   },
+   {
+    "type": "compliance",
+    "url": "https://www.perk.com/security/",
+    "via": "seed"
+   },
+   {
+    "type": "docs",
+    "url": "https://developers.perk.com/docs/perk-mcp",
+    "via": "seed"
+   },
+   {
+    "type": "docs",
+    "url": "https://developers.perk.com/docs/perk-mcp-security-and-data-handling",
+    "via": "seed"
+   },
+   {
+    "type": "docs",
+    "url": "https://developers.perk.com/docs/perk-mcp-tools-reference",
+    "via": "seed"
+   },
+   {
+    "type": "press",
+    "url": "https://www.perk.com/uk/press-release/travelperk-rebrands-to-perk-the-intelligent-platform-powering-real-work/",
+    "via": "seed"
+   },
+   {
+    "type": "home",
+    "url": "https://www.perk.com/es/",
+    "via": "hub"
+   },
+   {
+    "type": "home",
+    "url": "https://www.perk.com/it/",
+    "via": "hub"
+   },
+   {
+    "type": "home",
+    "url": "https://www.perk.com/nl/",
+    "via": "hub"
+   },
+   {
+    "type": "pricing",
+    "url": "https://www.perk.com/it/piani/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/es/perk-vs-amex-gbt/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/es/perk-vs-bcd-travel/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/es/perk-vs-concur/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/es/perk-vs-cwt/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/es/perk-vs-egencia/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/es/perk-vs-navan/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/es/perk-vs-travelbank/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/es/travelperk-vs-bizaway/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/perk-vs-amex-gbt/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/perk-vs-bcd-travel/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/perk-vs-concur/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/perk-vs-corporate-traveler/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/perk-vs-ctm/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/perk-vs-cwt/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/perk-vs-egencia/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/perk-vs-fcm-travel/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/perk-vs-navan/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/perk-vs-travelbank/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/travelperk-vs-bizaway/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/travelperk-vs-combtas/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/it/travelperk-vs-routespring/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/lola-alternative/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/perk-vs-amex-gbt/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/perk-vs-bcd-travel/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/perk-vs-concur/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/perk-vs-corporate-traveler/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/perk-vs-ctm/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/perk-vs-cwt/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/perk-vs-egencia/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/perk-vs-fcm-travel/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/perk-vs-navan/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/perk-vs-travelbank/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/travelperk-vs-bizaway/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/travelperk-vs-combtas/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/nl/travelperk-vs-routespring/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-amex-gbt/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-bcd-travel/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-clarity/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-concur/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-corporate-traveler/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-ctm/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-cwt/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-diversity/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-egencia/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-fcm-travel/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-navan/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/perk-vs-travelbank/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/travelperk-vs-bizaway/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/travelperk-vs-combtas/",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.perk.com/travelperk-vs-routespring/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/es/platform/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/es/platform/disenador-de-flujos-de-trabajo/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/es/platform/events/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/es/platform/procesamiento-de-gastos/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/es/platform/reporting/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/es/platform/spend/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/es/platform/tarjetas-de-empresa/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/es/platform/travel/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/es/travel-solutions/entry-ready/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/es/travel-solutions/medical-baggage-insurance/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/platform/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/platform/carte-aziendali/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/platform/events/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/platform/gestione-spese/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/platform/politiche-approvazioni/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/platform/reporting/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/platform/spend/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/platform/travel/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/platform/workflow-designer/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/travel-solutions/entry-ready/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/travel-solutions/group-bookings/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/it/travel-solutions/medical-baggage-insurance/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/platform/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/platform/beleidsrichtlijnen-goedkeuringen/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/platform/events/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/platform/mcp/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/platform/reporting/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/platform/slimme-bedrijfskaarten/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/platform/spend/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/platform/travel/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/platform/uitgavenverwerking/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/platform/workflow-designer/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/travel-solutions/entry-ready/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/travel-solutions/group-bookings/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/nl/travel-solutions/medical-baggage-insurance/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/platform/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/platform/corporate-cards/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/platform/events/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/platform/expense-processing/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/platform/mcp/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/platform/policies-approvals/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/platform/reporting/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/platform/spend/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/platform/travel/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/platform/workflow-designer/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/spend-solutions/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/spend-solutions/artificial-intelligence/",
+    "via": "link"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-and-spend-platform/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/business-travel-procurement/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/business-travel-training/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/centralized-invoicing/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/corporate-accommodation/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/corporate-accommodation/serviced-apartments/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/corporate-accommodation/short-term-rentals/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/corporate-car-rental/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/corporate-flights/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/corporate-rail/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/corporate-travel-app/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/corporate-travel-services/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/corporate-travel-tracker/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/duty-of-care/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/enterprise-travel-management/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/entry-ready/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/events-meetings-management/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/executive-experience/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/global-corporate-travel-solutions/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/green-trip/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/group-bookings/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/marketplace/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/medical-baggage-insurance/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/offsetting-projects/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/small-business-travel-management/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/travel-booking/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/travel-management-consulting/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/travel-management-portal/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/travel-safety-advice/",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.perk.com/travel-solutions/vat/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/agencia-viajes-eventos/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/agencia-viajes-negocios/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/alojamiento/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/alquiler-de-coches/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/aplicacion-viajes-corporativos/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/asistencia-viajes-corporativos/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/consultoria-gestion-viajes/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/duty-of-care/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/facturacion-centralizada/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/flexitravel/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/gestion-de-gastos/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/gestion-viajes-pyme/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/green-trip/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/informes-gestion-viajes/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/integraciones-de-gastos-en-europa/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/interempresas-manufacturing-travel-management/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/iva/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/mcp/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/perfil-equipo-financiero/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/perfil-gestor-de-viajes/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/perfil-responsables-operaciones/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/perfil-viajeros/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/politicas-y-aprobaciones/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/procesamiento-de-gastos/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/proyectos-compensacion/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/rastreador-viajes-corporativos/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/reserva-de-viajes-corporativos/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/reserva-de-vuelos/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/reservas-de-grupo/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/retail-travel-management-repa/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/trenes/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/viajes-corporativos-vip/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/soluciones/viajes-corporativos/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/es/solutions-overview/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/solutions-overview/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/alloggi-aziendali/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/app-gestione-viaggi-aziendali/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/duty-of-care/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/elaborazione-spese/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/flexitravel/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/gestione-vip-viaggi-lavoro/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/gestioni-viaggi-pmi/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/green-trip/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/iva/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/mcp/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/noleggio-auto-aziendali/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/persona-responsabile-operations/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/persona-responsabile-viaggi/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/persona-team-finanziario/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/politiche-approvazioni/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/prenotazioni-viaggi/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/team-finanziari/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/travel-manager/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/viaggi-aziendali-treno/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/viaggiatore/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/it/soluzioni/voli-aziendali/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/app-zakenreisbeheer/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/artificial-intelligence/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/beheer-vip-zakenreizen/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/beleidsrichtlijnen-goedkeuringen/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/boekingstool/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/btw-terugvordering/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/financiele-teams/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/flexitravel/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/green-trip/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/mcp/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/persona-financiele-teams/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/persona-operationeel-manager/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/persona-reisbeheerders/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/reisbeheerders/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/reisoplossingen-kleine-bedrijven/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/reizigers/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/uitgavenverwerking/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/zakelijke-treinreizen/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/zakelijke-vluchten/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/oplossingen/zakenreishulp/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/nl/solutions-overview/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/solutions-overview/",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/solutions/persona-finance-team/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/solutions/persona-operations-manager/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/solutions/persona-travel-manager/",
+    "via": "link"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.perk.com/solutions/persona-traveler/",
+    "via": "link"
+   },
+   {
+    "type": "support",
+    "url": "https://www.perk.com/it/soluzioni/assistenza-viaggi-aziendali/",
+    "via": "link"
+   },
+   {
+    "type": "support",
+    "url": "https://www.perk.com/travel-solutions/corporate-travel-assistance/",
+    "via": "sitemap"
+   },
+   {
+    "type": "compliance",
+    "url": "https://www.perk.com/compliance-center/",
+    "via": "sitemap"
+   },
+   {
+    "type": "compliance",
+    "url": "https://www.perk.com/it/sicurezza/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/ae-ventures/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/aesop/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/ameropa/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/ampa/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/autoscout24/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/bawag/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/baywa-re/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/beekeeper/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/bellikon/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/bitpanda/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/bolt/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/breitling/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/buhler/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/cabify/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/canton-basel-stadt/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/case-study-beekeeper-expense-process-yokoy/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/caudalie/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/cerruti/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/ch-media/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/cm/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/comparis/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/creative-dock/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/crisp/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/desigual/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/dmi/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/do-co/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/ecovis/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/emma-sleep/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/endiprev/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/etak-events/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/eu-business-school/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/fabletics/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/fc-basel/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/ficofi/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/fieldin/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/first-group/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/fischer-homes/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/freenow/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/freepik/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/frontify/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/fujifilm/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/get-your-guide/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/gmg-envirosafe/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/gocardless/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/gvb/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/helexia/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/heritage-auctions/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/hgc/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/hi-lite/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/holoplot/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/hubersuhner/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/hungerrush/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/intelletec/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/ita/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/jenzabar/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/kagi-sohne/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/kantox/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/landing-jobs/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/laserhub/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/lifeway-christian-resources/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/linde/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/lucanet/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/lush/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/manomano/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/mci-group/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/medskin/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/moca-logistics/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/murphy/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/netcentric/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/network-connex/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/nord-security/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/nortal/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/on-running/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/outfittery/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/phenogy/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/planted/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/playtomic/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/puregym/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/red-cross-austria/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/sherpany/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/shopware/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/skycell/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/society-for-science/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/southampton-city-council/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/stadler/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/storyblok/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/toggl/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/tommy-s-express/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/tx-group/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/umb/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/university-of-vic/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/velsera/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/vicio/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/werfen/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/case-studies/ykone/",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.perk.com/customers/",
+    "via": "sitemap"
+   }
+  ],
+  "changed": [],
+  "meta_changed": [],
+  "not_fetched": [],
+  "removed": [],
+  "resolved": [],
+  "unchanged": 0
+ },
+ "competitor": "perk",
+ "health": {
+  "blocked": false,
+  "by_host": {
+   "developers.perk.com": {
+    "errors": 0,
+    "read": 3,
+    "robots_skipped": 0,
+    "short": 0
+   },
+   "support.perk.com": {
+    "errors": 3,
+    "read": 0,
+    "refused": 3,
+    "refused_skipped": 15,
+    "robots_skipped": 0,
+    "short": 0
+   },
+   "www.perk.com": {
+    "errors": 0,
+    "read": 322,
+    "robots_skipped": 0,
+    "short": 0
+   }
+  },
+  "docs_hosts": [
+   "developers.perk.com",
+   "support.perk.com"
+  ],
+  "errors": 3,
+  "fetched": 328,
+  "finished": "2026-12-06T20:31:14+00:00",
+  "home_status": 200,
+  "ok_pages": 325,
+  "over_cap": 0,
+  "reasons": [],
+  "requests": 364,
+  "robots_skipped": 0,
+  "robots_skipped_urls": [],
+  "robots_status": 200,
+  "robots_status_by_host": {
+   "developers.perk.com": 200,
+   "support.perk.com": 200,
+   "www.perk.com": 200
+  },
+  "short_extracts": [],
+  "started": "2026-12-06T20:22:12+00:00"
+ },
+ "inventory": {
+  "case_study": 96,
+  "comparison": 50,
+  "compliance": 3,
+  "docs": 3,
+  "home": 4,
+  "press": 1,
+  "pricing": 2,
+  "product": 79,
+  "solutions": 85,
+  "support": 2
+ },
+ "name": "Perk",
+ "run_id": "2026-12-06",
+ "sitemap": {
+  "fallback_used": false,
+  "sitemap_files": 33,
+  "sitemap_urls": 1722
+ },
+ "state_written": true
+}

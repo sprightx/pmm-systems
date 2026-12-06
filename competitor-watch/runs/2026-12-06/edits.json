@@ -1,0 +1,162 @@
+{
+ "edits": [
+  {
+   "decision": "applied",
+   "field": "claim",
+   "id": "E01",
+   "new": "Support is AI and human: homepage \"Instant help from our 24/7 AI and human support agents\"; product and solution pages also claim \"24/7 in-house travel support agents\".",
+   "old": "Support is AI and human together: \"Instant help from our 24/7 AI and human support agents\". AI handles routine changes and disruptions first.",
+   "op": "replace_text",
+   "reason": "F21: product pages claim in-house agents.",
+   "target": "NAV-SUP-01"
+  },
+  {
+   "decision": "applied",
+   "field": "counter",
+   "id": "E02",
+   "new": "Navan now says its agents are in-house too, so don't contrast on 'in-house'. Contrast on what's published: BizAway publishes the time it takes to reach a person on our 24/7 emergency line, 35 seconds on average. On its support page, Navan publishes a satisfaction score for its human agents and a response time for its AI assistant, Ava, but no time to reach a human.",
+   "old": "With Navan the AI answers first. With BizAway an in-house person is on the emergency line, and we publish how fast.",
+   "op": "replace_text",
+   "reason": "F02, F21: the old counter relied on Navan being AI-first and not in-house.",
+   "review": {
+    "by": "enablement-review-agent",
+    "note": "First draft revised: Navan does publish human-agent CSAT, so 'nothing for its people' overreached; the 35 seconds must stay scoped to the emergency line because routine support runs on weekdays only. The text above is the reviewer's wording.",
+    "verdict": "pass"
+   },
+   "target": "NAV-SUP-01"
+  },
+  {
+   "decision": "applied",
+   "field": "claim",
+   "id": "E03",
+   "new": "Premium human service is a paid tier: \"Our seasoned Reed & Mackay agents are available with Navan Pro.\"",
+   "old": "Premium human service is a paid tier: \"Reed & Mackay agents are available with Navan Pro\".",
+   "op": "replace_text",
+   "reason": "F26: quote is on the homepage, not the support page.",
+   "source": "https://navan.com/",
+   "target": "NAV-SUP-03"
+  },
+  {
+   "decision": "applied",
+   "field": "claim",
+   "id": "E04",
+   "new": "No published human response time. The support page shows counters for \"CSAT for our human agents\" and a response time in seconds for Ava (AI), based on 2026 data; the values are drawn by JavaScript and not readable in the HTML.",
+   "old": "No published human response time or emergency-line metric found on Navan's support pages.",
+   "op": "replace_text",
+   "reason": "F23.",
+   "target": "NAV-SUP-04"
+  },
+  {
+   "decision": "applied",
+   "field": "claim",
+   "id": "E05",
+   "new": "Navan Business is free for companies up to 300 employees (Spanish site: SMEs up to 200). Navan Expense is free for the first 5 monthly expensing users, then $15 per user per month. Navan Enterprise on quote.",
+   "old": "Public pricing page with Navan Business and Navan Enterprise tiers. FAQ says expense is free for the first 5 monthly expensing users, then $15 per user.",
+   "op": "replace_text",
+   "reason": "F22, F04: confirmed and sharpened.",
+   "target": "NAV-PRC-01"
+  },
+  {
+   "decision": "applied",
+   "field": "claim",
+   "id": "E06",
+   "new": "Product pages state SOC 1 Type II, SOC 2 Type II, ISO 27001 and PCI DSS certifications, and GDPR compliance.",
+   "old": "Security page lists certifications (to confirm: SOC 2, ISO 27001, PCI DSS, GDPR).",
+   "op": "replace_text",
+   "reason": "F31: confirmed.",
+   "source": "https://navan.com/product/business-travel",
+   "target": "NAV-CMP-01"
+  },
+  {
+   "decision": "applied",
+   "field": "claim",
+   "id": "E07",
+   "new": "Claims all support is in-house: \"Perk handles all customer support in-house\", with support hubs in Spain, the USA, the Philippines and Colombia; \"24/7, 7-star support from real humans\"; 24/7 support in Spanish on Spanish pages.",
+   "old": "Claims human support: \"24/7, 7-star support from real humans\" (agency page); homepage says \"24/7 travel support\".",
+   "op": "replace_text",
+   "reason": "F32, F03, F07.",
+   "target": "PRK-SUP-01"
+  },
+  {
+   "decision": "applied",
+   "field": "counter",
+   "id": "E08",
+   "new": "Perk now says its support is in-house too, so don't contrast on 'in-house'. Don't compete on seconds either: Perk publishes a 15-second target and a 15-second average in a customer case study, and those aren't measured the same way as our 35 seconds to reach a specialist on the emergency line. Contrast on locality where it's true: BizAway has its own teams in Italy and Spain and, since the Uniglobe Alliance Travel acquisition in July 2026, in the Netherlands. Perk lists its support hubs in Spain, the USA, the Philippines and Colombia.",
+   "old": "Everyone now claims humans. Ours are in-house, local-language and on a measured emergency line.",
+   "op": "replace_text",
+   "reason": "F03, F32: the old counter relied on Perk not claiming in-house or local-language support.",
+   "review": {
+    "by": "enablement-review-agent",
+    "note": "First draft revised: a Perk case study quotes an achieved 15-second average, so 'Perk publishes targets' doesn't hold, and the two metrics measure different things; Perk also has a Spanish support hub, so locality isn't an advantage in Spain. The text above is the reviewer's wording.",
+    "verdict": "pass"
+   },
+   "target": "PRK-SUP-01"
+  },
+  {
+   "decision": "applied",
+   "field": "claim",
+   "id": "E09",
+   "new": "FlexiTravel (also called FlexiPerk on some pages): cancel any trip and get 80% back, \"guaranteed\" (pricing page). The product page says refunds are used on future trips (platform credit).",
+   "old": "FlexiTravel: a flexible-cancellation product (refund terms to confirm).",
+   "op": "replace_text",
+   "reason": "F34: confirmed; parity with BizzyFlex on the headline 80%.",
+   "target": "PRK-FLEX-01"
+  },
+  {
+   "decision": "applied",
+   "field": "claim",
+   "id": "E10",
+   "new": "Travel plans: Starter $0 platform fee plus 5% per booking; Premium $99 and Pro $299 a month plus 3% per booking; booking fees have minimum and maximum thresholds. A Travel and Spend bundle is priced per active user (from $6 a month) plus 3% per booking.",
+   "old": "Published tiers: Starter $0 platform fee plus 5% per booking; Premium and Pro $99 and $299 a month plus 3% per booking.",
+   "op": "replace_text",
+   "reason": "F35.",
+   "target": "PRK-PRC-01"
+  },
+  {
+   "decision": "applied",
+   "field": "claim",
+   "id": "E11",
+   "new": "Compliance Center: ISO 27001, ISO 9001 and ISO 14001 certified, GDPR compliant; Spanish and Italian platform pages cite PCI-DSS audits. The SOC 2 mention on the security page refers to AWS hosting, not Perk.",
+   "old": "Security and compliance pages list certifications (to confirm: SOC 2, ISO 27001, PCI DSS, GDPR).",
+   "op": "replace_text",
+   "reason": "F36: confirmed.",
+   "source": "https://www.perk.com/compliance-center/",
+   "target": "PRK-CMP-01"
+  },
+  {
+   "decision": "applied",
+   "id": "E12",
+   "op": "flag_stale",
+   "reason": "F06: Navan's own pages claim 24/7 in-house travel support agents; BizAway's page says chatbot or outsourced desks.",
+   "target": "BIZ-CMPR-01"
+  },
+  {
+   "decision": "applied",
+   "id": "E13",
+   "op": "flag_stale",
+   "reason": "F07: Perk offers 24/7 support in Spanish and claims all support is in-house.",
+   "target": "BIZ-CMPR-03"
+  },
+  {
+   "decision": "applied",
+   "id": "E14",
+   "op": "flag_stale",
+   "reason": "F10: Perk promises 80% back, guaranteed; \"partial platform refund\" undersells it.",
+   "target": "BIZ-CMPR-04"
+  },
+  {
+   "decision": "applied",
+   "id": "E15",
+   "op": "trigger_fired",
+   "reason": "TW-IN-HOUSE-SUPPORT true at baseline (F02).",
+   "target": "NAV-SUP-01"
+  },
+  {
+   "decision": "applied",
+   "id": "E16",
+   "op": "trigger_fired",
+   "reason": "TW-IN-HOUSE-SUPPORT true at baseline (F03).",
+   "target": "PRK-SUP-01"
+  }
+ ]
+}

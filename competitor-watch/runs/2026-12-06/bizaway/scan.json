@@ -1,0 +1,1081 @@
+{
+ "baseline": true,
+ "changes": {
+  "added": [
+   {
+    "type": "home",
+    "url": "https://www.bizaway.com/en",
+    "via": "seed"
+   },
+   {
+    "type": "pricing",
+    "url": "https://www.bizaway.com/en/pricing",
+    "via": "seed"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/en/bizzyflex",
+    "via": "seed"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/en/platform",
+    "via": "seed"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/en/solutions/for-enteprise",
+    "via": "seed"
+   },
+   {
+    "type": "support",
+    "url": "https://www.bizaway.com/en/product/corporate-travel-support",
+    "via": "seed"
+   },
+   {
+    "type": "docs",
+    "url": "https://docs.bizaway.com/",
+    "via": "seed"
+   },
+   {
+    "type": "docs",
+    "url": "https://help.bizaway.com/",
+    "via": "seed"
+   },
+   {
+    "type": "home",
+    "url": "https://www.bizaway.com/es",
+    "via": "hub"
+   },
+   {
+    "type": "home",
+    "url": "https://www.bizaway.com/it",
+    "via": "hub"
+   },
+   {
+    "type": "home",
+    "url": "https://www.bizaway.com/nl",
+    "via": "hub"
+   },
+   {
+    "type": "pricing",
+    "url": "https://www.bizaway.com/es/pricing",
+    "via": "sitemap"
+   },
+   {
+    "type": "pricing",
+    "url": "https://www.bizaway.com/it/pricing",
+    "via": "sitemap"
+   },
+   {
+    "type": "pricing",
+    "url": "https://www.bizaway.com/nl/pricing",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/en/bizaway-vs-amexgbt",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/en/bizaway-vs-bcdtravel",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/en/bizaway-vs-cwt",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/en/bizaway-vs-navan",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/en/bizaway-vs-perk",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/en/bizaway-vs-sapconcur",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/es/bizaway-vs-amexgbt",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/es/bizaway-vs-bcdtravel",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/es/bizaway-vs-cwt",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/es/bizaway-vs-navan",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/es/bizaway-vs-perk",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/es/bizaway-vs-sapconcur",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/it/bizaway-vs-amexgbt",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/it/bizaway-vs-bcdtravel",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/it/bizaway-vs-cwt",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/it/bizaway-vs-navan",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/it/bizaway-vs-perk",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/it/bizaway-vs-sapconcur",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/it/resources/le-migliori-soluzioni-per-gestire-i-viaggi-di-lavoro-online-travel-agencies-e-travel-management-companies-a-confronto",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/nl/bizaway-vs-amexgbt",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/nl/bizaway-vs-bcdtravel",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/nl/bizaway-vs-cwt",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/nl/bizaway-vs-navan",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/nl/bizaway-vs-perk",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/nl/bizaway-vs-sapconcur",
+    "via": "sitemap"
+   },
+   {
+    "type": "comparison",
+    "url": "https://www.bizaway.com/nl/resources/le-migliori-soluzioni-per-gestire-i-viaggi-di-lavoro-online-travel-agencies-e-travel-management-companies-a-confronto",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/en/bizzy",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/en/bizzypay",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/en/global-travel-api",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/en/product/accommodations",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/en/product/corporate-car-rental",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/en/product/corporate-rail",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/en/product/flights",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/es/bizzy",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/es/bizzyflex",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/es/bizzypay",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/es/global-travel-api",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/es/platform",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/es/product/accommodations",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/es/product/corporate-car-rental",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/es/product/corporate-rail",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/es/product/flights",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/it/bizzy",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/it/bizzyflex",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/it/bizzypay",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/it/global-travel-api",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/it/platform",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/it/product/accommodations",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/it/product/corporate-car-rental",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/it/product/corporate-rail",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/it/product/flights",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/nl/bizzy",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/nl/bizzyflex",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/nl/bizzypay",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/nl/global-travel-api",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/nl/platform",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/nl/product/accommodations",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/nl/product/corporate-car-rental",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/nl/product/corporate-rail",
+    "via": "sitemap"
+   },
+   {
+    "type": "product",
+    "url": "https://www.bizaway.com/nl/product/flights",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/en/solutions/cfo-and-procurement",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/en/solutions/travel-manager",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/en/solutions/traveler",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/es/solutions/cfo-and-procurement",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/es/solutions/for-enteprise",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/es/solutions/travel-manager",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/es/solutions/traveler",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/it/solutions/cfo-and-procurement",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/it/solutions/for-enteprise",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/it/solutions/travel-manager",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/it/solutions/traveler",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/nl/solutions/cfo-and-procurement",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/nl/solutions/for-enteprise",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/nl/solutions/travel-manager",
+    "via": "sitemap"
+   },
+   {
+    "type": "solutions",
+    "url": "https://www.bizaway.com/nl/solutions/traveler",
+    "via": "sitemap"
+   },
+   {
+    "type": "support",
+    "url": "https://www.bizaway.com/en/soporte-viajes-corporativos",
+    "via": "sitemap"
+   },
+   {
+    "type": "support",
+    "url": "https://www.bizaway.com/es/product/corporate-travel-support",
+    "via": "sitemap"
+   },
+   {
+    "type": "support",
+    "url": "https://www.bizaway.com/es/soporte-viajes-corporativos",
+    "via": "sitemap"
+   },
+   {
+    "type": "support",
+    "url": "https://www.bizaway.com/it/product/corporate-travel-support",
+    "via": "sitemap"
+   },
+   {
+    "type": "support",
+    "url": "https://www.bizaway.com/it/soporte-viajes-corporativos",
+    "via": "sitemap"
+   },
+   {
+    "type": "support",
+    "url": "https://www.bizaway.com/nl/product/corporate-travel-support",
+    "via": "sitemap"
+   },
+   {
+    "type": "support",
+    "url": "https://www.bizaway.com/nl/soporte-viajes-corporativos",
+    "via": "sitemap"
+   },
+   {
+    "type": "compliance",
+    "url": "https://www.bizaway.com/en/security",
+    "via": "sitemap"
+   },
+   {
+    "type": "compliance",
+    "url": "https://www.bizaway.com/es/security",
+    "via": "sitemap"
+   },
+   {
+    "type": "compliance",
+    "url": "https://www.bizaway.com/it/security",
+    "via": "sitemap"
+   },
+   {
+    "type": "compliance",
+    "url": "https://www.bizaway.com/nl/security",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/ace",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/adsmurai",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/andbank",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/azzurrodigitale",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/bdo-italia",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/casavo",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/cooltra",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/engel-volkers",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/european-cricket-network",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/gruppo-sella",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/imoco-volley",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/klockner",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/menarini",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/mercados-aries-international",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/nhoa-energy",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/perrigo-espana",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/pratic",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/rizzani-de-eccher",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/signaturit",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/talent-garden",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/viessmann-italy",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/weroad",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/wingtra",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/case-studies/worldreader",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/en/clients",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/adsmurai",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/andbank",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/azzurrodigitale",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/bdo-italia",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/casavo",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/cooltra",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/engel-volkers",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/european-cricket-network",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/gruppo-sella",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/imoco-volley",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/klockner",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/menarini",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/mercados-aries-international",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/nhoa-energy",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/perrigo-espana",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/pratic",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/rizzani-de-eccher",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/signaturit",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/talent-garden",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/viessmann-italy",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/weroad",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/wingtra",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/case-studies/worldreader",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/es/clients",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/ace",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/adsmurai",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/andbank",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/azzurrodigitale",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/bdo-italia",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/casavo",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/cooltra",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/engel-volkers",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/european-cricket-network",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/gruppo-sella",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/hoffmann-italia",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/imoco-volley",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/klockner",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/menarini",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/mercados-aries-international",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/nhoa-energy",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/perrigo-espana",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/pratic",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/rizzani-de-eccher",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/signaturit",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/talent-garden",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/viessmann-italy",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/weroad",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/wingtra",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/case-studies/worldreader",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/it/clients",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/ace",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/adsmurai",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/andbank",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/azzurrodigitale",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/bdo-italia",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/casavo",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/cooltra",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/engel-volkers",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/european-cricket-network",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/gruppo-sella",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/imoco-volley",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/klockner",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/menarini",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/mercados-aries-international",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/nhoa-energy",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/perrigo-espana",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/pratic",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/rizzani-de-eccher",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/signaturit",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/talent-garden",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/viessmann-italy",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/weroad",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/wingtra",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/case-studies/worldreader",
+    "via": "sitemap"
+   },
+   {
+    "type": "case_study",
+    "url": "https://www.bizaway.com/nl/clients",
+    "via": "sitemap"
+   }
+  ],
+  "changed": [],
+  "meta_changed": [],
+  "not_fetched": [],
+  "removed": [],
+  "resolved": [],
+  "unchanged": 0
+ },
+ "competitor": "bizaway",
+ "health": {
+  "blocked": false,
+  "by_host": {
+   "docs.bizaway.com": {
+    "errors": 0,
+    "read": 1,
+    "robots_skipped": 0,
+    "short": 1
+   },
+   "help.bizaway.com": {
+    "errors": 0,
+    "read": 1,
+    "robots_skipped": 0,
+    "short": 1
+   },
+   "www.bizaway.com": {
+    "errors": 0,
+    "read": 198,
+    "robots_skipped": 0,
+    "short": 0
+   }
+  },
+  "docs_hosts": [
+   "docs.bizaway.com",
+   "help.bizaway.com"
+  ],
+  "errors": 0,
+  "fetched": 200,
+  "finished": "2026-12-06T20:21:27+00:00",
+  "home_status": 200,
+  "ok_pages": 200,
+  "over_cap": 0,
+  "reasons": [],
+  "requests": 204,
+  "robots_skipped": 0,
+  "robots_skipped_urls": [],
+  "robots_status": 200,
+  "robots_status_by_host": {
+   "docs.bizaway.com": 200,
+   "help.bizaway.com": 200,
+   "www.bizaway.com": 200
+  },
+  "short_extracts": [
+   "https://docs.bizaway.com/",
+   "https://help.bizaway.com/"
+  ],
+  "started": "2026-12-06T20:16:26+00:00"
+ },
+ "inventory": {
+  "case_study": 100,
+  "comparison": 26,
+  "compliance": 4,
+  "docs": 2,
+  "home": 4,
+  "pricing": 4,
+  "product": 36,
+  "solutions": 16,
+  "support": 8
+ },
+ "name": "BizAway",
+ "run_id": "2026-12-06",
+ "sitemap": {
+  "fallback_used": false,
+  "sitemap_files": 1,
+  "sitemap_urls": 1080
+ },
+ "state_written": true
+}

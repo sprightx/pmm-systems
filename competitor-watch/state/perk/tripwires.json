@@ -1,0 +1,56 @@
+{
+ "TW-ACHIEVED-AVERAGE": {
+  "history": {
+   "2026-12-06": false
+  },
+  "page_count": 0
+ },
+ "TW-B-CORP": {
+  "history": {
+   "2026-12-06": false
+  },
+  "page_count": 0
+ },
+ "TW-BIZAWAY-NAMED": {
+  "history": {
+   "2026-12-06": true
+  },
+  "page_count": 4
+ },
+ "TW-FIXED-FEE": {
+  "history": {
+   "2026-12-06": false
+  },
+  "page_count": 0
+ },
+ "TW-IN-HOUSE-SUPPORT": {
+  "history": {
+   "2026-12-06": true
+  },
+  "page_count": 10
+ },
+ "TW-LEGACY-AGENCY-SWITCH": {
+  "history": {
+   "2026-12-06": false
+  },
+  "page_count": 0
+ },
+ "TW-LOCAL-LANGUAGE-SUPPORT": {
+  "history": {
+   "2026-12-06": false
+  },
+  "page_count": 0
+ },
+ "TW-SME-SPAIN-ITALY": {
+  "history": {
+   "2026-12-06": true
+  },
+  "page_count": 10
+ },
+ "TW-UNIGLOBE-NAMED": {
+  "history": {
+   "2026-12-06": false
+  },
+  "page_count": 0
+ }
+}
