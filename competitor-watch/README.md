@@ -6,6 +6,8 @@ It's a working build of the design in [Competitor watch: deterministic detection
 
 **First run (baseline), 6 December 2026:** [report](reports/2026-12-06-baseline.md) · [competitive matrix](matrix.md) · battle cards: [Navan](battlecards/navan.md), [Perk](battlecards/perk.md)
 
+**Also from the same crawl:** [BizAway website contradictions](reports/2026-12-06-bizaway-contradictions.md), eight places where bizaway.com contradicts itself, with links to each page.
+
 646 pages read across the three sites. 36 claims were checked and 41 findings recorded. 16 matrix edits were approved and applied. The headline: both Navan and Perk now claim in-house human support, which was BizAway's stated difference. BizAway's own comparison pages make claims about both competitors that the competitors' sites contradict.
 
 ## How it works
